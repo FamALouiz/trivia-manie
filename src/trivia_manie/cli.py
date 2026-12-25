@@ -11,6 +11,7 @@ from . import (
     league_commands,
     match_commands,
     question_commands,
+    serve_commands,
     standings_commands,
 )
 
@@ -38,6 +39,7 @@ def main(argv: Sequence[str] | None = None) -> int:
     kickoff_commands.register(registry)
     match_commands.register(registry)
     host_commands.register(registry)
+    serve_commands.register(registry)
     args = parser.parse_args(argv)
     handler = cast(Callable[[argparse.Namespace], int] | None, getattr(args, "handler", None))
     if handler is None:

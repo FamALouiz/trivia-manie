@@ -4,6 +4,8 @@ from collections.abc import Callable, Sequence
 from pathlib import Path
 from typing import cast
 
+from . import question_commands
+
 
 class CommandRegistry:
     """Top-level argparse groups, each registered by its feature module."""
@@ -18,7 +20,8 @@ class CommandRegistry:
 def main(argv: Sequence[str] | None = None) -> int:
     parser = argparse.ArgumentParser(prog="trivia-manie", description="Trivia Manie league host")
     parser.add_argument("--db", type=Path, default=Path("trivia-manie.sqlite3"), help="database path")
-    CommandRegistry(parser)
+    registry = CommandRegistry(parser)
+    question_commands.register(registry)
     args = parser.parse_args(argv)
     handler = cast(Callable[[argparse.Namespace], int] | None, getattr(args, "handler", None))
     if handler is None:

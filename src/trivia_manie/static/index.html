@@ -1,31 +1,47 @@
 <!doctype html>
 <html lang="en">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#263dbe">
-  <title>Trivia Manie · Matchday</title>
-  <link rel="icon" href="data:,">
-  <link rel="stylesheet" href="/styles.css">
-  <script type="module" src="/app.js"></script>
-</head>
-<body>
-  <a class="skip" href="#main">Skip to game</a>
-  <header><div class="mast">
-    <button class="brand" data-nav="leagues"><span class="mark" aria-hidden="true"><i></i><i></i><i></i><i></i></span>Trivia Manie</button>
-    <nav id="nav" aria-label="League navigation"></nav>
-    <button class="fullscreen" id="fullscreen">Full screen</button>
-  </div></header>
-  <p id="error" role="alert" hidden></p>
-  <main id="main" tabindex="-1" aria-busy="true"><h1>Loading leagues…</h1></main>
-  <dialog id="dialog" aria-labelledby="dialog-title">
-    <form id="dialog-form"><h2 id="dialog-title"></h2><div id="dialog-fields"></div>
-      <p id="dialog-error" role="alert" hidden></p>
-      <div class="actions"><button type="submit" class="button primary" id="dialog-submit">Save</button>
-        <button type="button" class="button" id="dialog-cancel">Cancel</button></div>
-    </form>
-  </dialog>
-  <div id="announce" class="sr" role="status"></div>
-  <noscript>Enable JavaScript to operate the shared screen.</noscript>
-</body>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#263dbe" />
+    <title>Trivia Manie · Matchday</title>
+    <link rel="icon" href="data:," />
+    <link rel="stylesheet" href="/styles.css" />
+    <script type="module" src="/app.js"></script>
+  </head>
+  <body>
+    <a class="skip" href="#main">Skip to game</a>
+    <header>
+      <div class="mast">
+        <button class="brand" data-nav="leagues">
+          <span class="mark" aria-hidden="true"
+            ><i></i><i></i><i></i><i></i></span
+          >Trivia Manie
+        </button>
+        <nav id="nav" aria-label="League navigation"></nav>
+        <button class="fullscreen" id="fullscreen">Full screen</button>
+      </div>
+    </header>
+    <p id="error" role="alert" hidden></p>
+    <main id="main" tabindex="-1" aria-busy="true">
+      <h1>Loading leagues…</h1>
+    </main>
+    <dialog id="dialog" aria-labelledby="dialog-title">
+      <form id="dialog-form">
+        <h2 id="dialog-title"></h2>
+        <div id="dialog-fields"></div>
+        <p id="dialog-error" role="alert" hidden></p>
+        <div class="actions">
+          <button type="submit" class="button primary" id="dialog-submit">
+            Save
+          </button>
+          <button type="button" class="button" id="dialog-cancel">
+            Cancel
+          </button>
+        </div>
+      </form>
+    </dialog>
+    <div id="announce" class="sr" role="status"></div>
+    <noscript>Enable JavaScript to operate the shared screen.</noscript>
+  </body>
 </html>

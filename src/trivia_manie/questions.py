@@ -2,6 +2,7 @@ import json
 from dataclasses import dataclass, field
 from pathlib import Path
 from typing import Literal, cast
+import random
 
 ChoiceLetter = Literal["A", "B", "C", "D"]
 
@@ -67,10 +68,11 @@ def parse_question_set(value: object, per_team: int) -> tuple[Question, ...]:
     """Return all validated questions before the caller starts a fixture."""
     if type(per_team) is not int or per_team < 1:
         raise ValueError("Questions per team must be a positive whole number.")
-    if not isinstance(value, list) or len(value) != 2 * per_team:
-        raise ValueError(f"Supply a JSON list of exactly {2 * per_team} questions.")
+    if not isinstance(value, list) or len(value) < per_team:
+        raise ValueError(f"Supply a JSON list of at least {per_team} questions.")
     questions: list[Question] = []
     seen: set[str] = set()
+    random.shuffle(value)
     for index, raw in enumerate(value, start=1):
         question = parse_question(raw, f"Question {index}")
         if question.id in seen:

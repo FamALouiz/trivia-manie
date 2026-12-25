@@ -68,7 +68,12 @@ class _Handler(BaseHTTPRequestHandler):
         try:
             with open_database(self.server.database) as db:
                 result = dispatch(
-                    db, self.command, path.removeprefix("/api/").split("/"), data, now
+                    db,
+                    self.command,
+                    path.removeprefix("/api/").split("/"),
+                    data,
+                    now,
+                    display_clock=self.server.clock,
                 )
         except UnknownRoute as exc:
             self._json(404, {"error": str(exc)})

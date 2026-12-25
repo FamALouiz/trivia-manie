@@ -1,7 +1,8 @@
 import json
 import sqlite3
 import time
-from dataclasses import dataclass
+from collections.abc import Callable
+from dataclasses import dataclass, replace
 
 from .attempts import apply_attempt
 from .database import transaction
@@ -109,6 +110,85 @@ def _display_opening(db: sqlite3.Connection, state: MatchState, slot: int, now: 
     transition(db, state, "opening_live", slot=slot, deadline_ms=now + 1000 * state.opening_seconds)
 
 
+def prepare_display(
+    db: sqlite3.Connection,
+    fixture_id: int,
+    action: str,
+    *,
+    slot: int,
+    revision: int,
+    now_ms: int | None = None,
+) -> MatchView:
+    """Reserve one screen revision and return just the material the room will see."""
+    with transaction(db):
+        state = reconcile(db, load_state(db, fixture_id), _host_time(now_ms))
+        if (state.slot, state.revision) != (slot, revision):
+            return _public_view(db, state)
+        if action not in ("show", "next", "start-steal") or action not in _actions(state):
+            raise ValueError(f"Cannot prepare {action} during {state.phase}")
+        steal = action == "start-steal"
+        transition(
+            db,
+            state,
+            "steal_ready" if steal else "ready",
+            slot=slot + int(action == "next"),
+            display_revision=state.revision + 1,
+        )
+        pending = load_state(db, fixture_id)
+        return replace(
+            _public_view(db, pending),
+            phase="presenting_steal" if steal else "presenting_opening",
+            active_team_id=pending.opponent_id if steal else pending.opener_id,
+            prompt=pending.prompt,
+            choices=tuple(json.loads(pending.choices_json)),
+            disabled_choices=(pending.opening_choice,) if steal and pending.opening_choice else (),
+            allowed_actions=(),
+        )
+
+
+def acknowledge_display(
+    db: sqlite3.Connection,
+    fixture_id: int,
+    *,
+    slot: int,
+    revision: int,
+    display_clock: Callable[[], int],
+    action: str | None = None,
+    choice: str | None = None,
+    received_ms: int | None = None,
+) -> MatchView:
+    """Start the clock only for the preparation acknowledged by the visible host."""
+    with transaction(db):
+        state = load_state(db, fixture_id)
+        if action not in (None, "answer", "pass"):
+            raise ValueError("A displayed attempt accepts an answer or pass")
+        now = display_clock()
+        if state.display_revision == revision and (state.slot, state.revision) == (slot, revision):
+            if state.phase == "ready":
+                _display_opening(db, state, slot, now)
+            else:
+                apply_attempt(db, state, "start-steal", None, now)
+            db.execute(
+                "UPDATE matches SET display_revision = ? WHERE fixture_id = ?",
+                (revision, fixture_id),
+            )
+            state = load_state(db, fixture_id)
+        # A visible host can submit its choice while the acknowledgement response
+        # is still in transit. Both requests refer to the same reserved revision.
+        arrived = now if received_ms is None else received_ms
+        state = reconcile(db, state, arrived if action else now)
+        if (
+            action is not None
+            and state.display_revision == revision
+            and state.slot == slot
+            and state.revision == revision + 1
+            and state.phase in ("opening_live", "steal_live")
+        ):
+            apply_attempt(db, state, action, choice, arrived)
+            state = load_state(db, fixture_id)
+        return _public_view(db, state)
+
+
 def act(
     db: sqlite3.Connection,
     fixture_id: int,
@@ -119,6 +199,7 @@ def act(
     choice: str | None = None,
     replacement: object = None,
     now_ms: int | None = None,
+    display_clock: Callable[[], int] | None = None,
 ) -> MatchView:
     """Apply a command to its displayed revision, returning the latest public view on replay."""
     now = _host_time(now_ms)
@@ -131,6 +212,8 @@ def act(
             return _public_view(db, state)
         if action not in _actions(state):
             raise ValueError(f"Cannot {action} during {state.phase}")
+        if action in ("show", "next", "start-steal"):
+            now = display_clock() if display_clock else _host_time(now_ms)
         if action in ("show", "next"):
             _display_opening(db, state, state.slot + int(action == "next"), now)
         elif action in ("answer", "pass", "start-steal"):

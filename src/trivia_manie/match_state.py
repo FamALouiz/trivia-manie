@@ -13,6 +13,7 @@ class MatchState:
     phase: str
     revision: int
     deadline_ms: int | None
+    display_revision: int | None
     team_a_id: int
     team_b_id: int
     starter_id: int
@@ -44,7 +45,8 @@ class MatchState:
 def load_state(db: sqlite3.Connection, fixture_id: int) -> MatchState:
     row = db.execute(
         """SELECT m.fixture_id, f.league_id, l.status AS league_status,
-                  m.slot, m.phase, m.revision, m.deadline_ms, f.team_a_id, f.team_b_id,
+                  m.slot, m.phase, m.revision, m.deadline_ms, m.display_revision,
+                  f.team_a_id, f.team_b_id,
                   f.starter_id, l.questions_per_team, l.opening_seconds, l.steal_seconds,
                   s.question_id, s.prompt, s.choices_json, s.correct_choice,
                   s.opening_choice, s.awarded_team_id
@@ -67,11 +69,19 @@ def transition(
     *,
     deadline_ms: int | None = None,
     slot: int | None = None,
+    display_revision: int | None = None,
 ) -> None:
     db.execute(
-        """UPDATE matches SET phase = ?, deadline_ms = ?, slot = ?, revision = revision + 1
+        """UPDATE matches SET phase = ?, deadline_ms = ?, slot = ?, display_revision = ?,
+                              revision = revision + 1
            WHERE fixture_id = ?""",
-        (phase, deadline_ms, state.slot if slot is None else slot, state.fixture_id),
+        (
+            phase,
+            deadline_ms,
+            state.slot if slot is None else slot,
+            display_revision,
+            state.fixture_id,
+        ),
     )
 
 

@@ -15,6 +15,8 @@ const phases = {
   steal_live: "Steal",
   review: "Question review",
   confirmed: "Confirmed result",
+  presenting_opening: "Opening attempt",
+  presenting_steal: "Steal",
 };
 const hash = new URLSearchParams(location.hash.slice(1));
 const state = {
@@ -26,6 +28,9 @@ const state = {
   generation: 0,
   busy: false,
   polling: false,
+  loading: false,
+  presentation: null,
+  refreshFixturesAfter: null,
   clockOffset: 0,
   dialogAction: null,
   continuity: 0,
@@ -214,6 +219,12 @@ function matchPage() {
   const score = `<section class="score"><h2>Scoreboard</h2><div class="scoreline">${m.teams.map((t) => `<strong>${esc(t.name)}<b>${t.score}</b></strong>`).join("<span>–</span>")}</div></section>`;
   const count = `Question ${m.slot} of ${m.total_slots}`;
   let card;
+  const presenting = m.phase.startsWith("presenting_");
+  const canAnswer =
+    m.allowed_actions.includes("answer") ||
+    (presenting &&
+      state.presentation?.painted &&
+      !state.presentation.submitted);
   if (m.phase === "ready") {
     card = poster(
       `${esc(m.teams[0].name)}<br><i>vs</i> ${esc(m.teams[1].name)}`,
@@ -233,7 +244,7 @@ function matchPage() {
         const letter = letters[i],
           correct = m.correct_choice === letter,
           missed = m.disabled_choices.includes(letter);
-        return `<button class="answer ${correct ? "correct" : missed ? "missed" : ""}" data-token="${token(m)}" data-match="answer" data-choice="${letter}" ${!m.allowed_actions.includes("answer") || missed ? "disabled" : ""}>
+        return `<button class="answer ${correct ? "correct" : missed ? "missed" : ""}" data-token="${token(m)}" data-match="answer" data-choice="${letter}" ${!canAnswer || missed ? "disabled" : ""}>
         <b>${letter}</b><span>${esc(text)}${correct ? "<small>Correct answer</small>" : missed ? "<small>Opening choice · incorrect</small>" : ""}</span></button>`;
       })
       .join("");
@@ -243,7 +254,7 @@ function matchPage() {
         ? teamName(m.teams.find((t) => t.id !== m.opener_id).id)
         : "";
     card = `<section class="panel"><div class="line"><p class="kicker">${count}</p><strong>${phases[m.phase]}</strong></div>
-      <div class="turn">${esc(actor)} ${m.deadline_ms ? '<span class="clock" id="clock" role="timer" aria-label="Time remaining"></span>' : ""}</div>
+      <div class="turn">${esc(actor)} ${m.deadline_ms || presenting ? '<span class="clock" id="clock" role="timer" aria-label="Time remaining"></span>' : ""}</div>
       ${m.prompt ? `<h2 class="question">${esc(m.prompt)}</h2><div class="answers">${answers}</div>` : ""}
       ${
         m.correct_choice
@@ -251,7 +262,7 @@ function matchPage() {
       ${m.next_opener_id ? `Next opener: ${esc(teamName(m.next_opener_id))}.` : ""}</p>`
           : ""
       }
-      <div class="actions">${m.allowed_actions
+      <div class="actions">${presenting && canAnswer ? control("Pass", "pass", m) : ""}${m.allowed_actions
         .filter((a) => a !== "answer")
         .map((a) =>
           control(
@@ -294,6 +305,21 @@ function render() {
 }
 function updateClock() {
   const clock = $("#clock");
+  if (
+    clock &&
+    state.presentation &&
+    state.match?.phase.startsWith("presenting_")
+  ) {
+    const duration =
+      state.match.phase === "presenting_steal"
+        ? league().rules.steal_seconds
+        : league().rules.opening_seconds;
+    const elapsed = state.presentation.painted
+      ? Math.floor((performance.now() - state.presentation.started) / 1000)
+      : 0;
+    clock.textContent = Math.max(0, duration - elapsed) + " s";
+    return;
+  }
   if (clock && state.match?.deadline_ms)
     clock.textContent =
       Math.ceil(
@@ -309,71 +335,168 @@ async function openPage(
 ) {
   const generation = ++state.generation;
   state.continuity++;
-  if (page === "leagues" || !leagueId) {
-    const leagues = await api("leagues");
-    if (generation !== state.generation) return;
-    Object.assign(state, {
-      leagues,
-      bundle: null,
-      match: null,
-      fixtureId: null,
-      page: "leagues",
-    });
-  } else {
-    const bundle = await api(`leagues/${leagueId}`);
-    if (generation !== state.generation) return;
-    state.bundle = bundle;
-    state.page =
-      page ||
-      (activeFixture()
-        ? "match"
-        : league().teams.length < 2
-          ? "setup"
-          : "fixtures");
-    state.fixtureId = bundle.fixtures.some(
-      (f) => f.id === fixtureId && f.status !== "unplayed",
-    )
-      ? fixtureId
-      : (activeFixture()?.id ?? null);
-    state.match = null;
-    if (state.page === "match" && state.fixtureId) {
-      const m = await api(`matches/${state.fixtureId}`);
+  state.presentation = null;
+  state.refreshFixturesAfter = null;
+  state.loading = true;
+  try {
+    if (page === "leagues" || !leagueId) {
+      const leagues = await api("leagues");
       if (generation !== state.generation) return;
-      setMatch(m);
+      Object.assign(state, {
+        leagues,
+        bundle: null,
+        match: null,
+        fixtureId: null,
+        page: "leagues",
+      });
+    } else {
+      const bundle = await api(`leagues/${leagueId}`);
+      if (generation !== state.generation) return;
+      state.bundle = bundle;
+      state.page =
+        page ||
+        (activeFixture()
+          ? "match"
+          : league().teams.length < 2
+            ? "setup"
+            : "fixtures");
+      state.fixtureId = bundle.fixtures.some(
+        (f) => f.id === fixtureId && f.status !== "unplayed",
+      )
+        ? fixtureId
+        : (activeFixture()?.id ?? null);
+      state.match = null;
+      if (state.page === "match" && state.fixtureId) {
+        const m = await api(`matches/${state.fixtureId}`);
+        if (generation !== state.generation) return;
+        setMatch(m);
+      }
+    }
+    remember();
+    render();
+  } finally {
+    if (generation === state.generation) state.loading = false;
+  }
+}
+
+// Two animation frames allow a paint between layout and acknowledgement. If
+// the tab is hidden in between, release the caller without starting its clock.
+function paintedFrame() {
+  return new Promise((resolve) => {
+    let frame;
+    function finish() {
+      cancelAnimationFrame(frame);
+      document.removeEventListener("visibilitychange", finish);
+      resolve();
+    }
+    document.addEventListener("visibilitychange", finish, { once: true });
+    frame = requestAnimationFrame(() => {
+      frame = requestAnimationFrame(finish);
+    });
+  });
+}
+
+async function present(action, source, generation, continuity) {
+  const visible = () =>
+    generation === state.generation &&
+    continuity === state.continuity &&
+    state.page === "match" &&
+    !state.loading &&
+    !document.hidden &&
+    !dialog.open;
+  if (!visible()) return;
+  const payload = await api(`matches/${source.fixture_id}/prepare`, {
+    action,
+    slot: source.slot,
+    revision: source.revision,
+  });
+  if (!visible()) return;
+  if (!payload.phase.startsWith("presenting_")) {
+    await acceptView(payload, source, generation, continuity);
+    return;
+  }
+  const presentation = { painted: false, submitted: false, started: 0 };
+  state.presentation = presentation;
+  setMatch(payload);
+  render();
+  try {
+    await paintedFrame();
+    if (!visible() || state.presentation !== presentation) return;
+    presentation.started = performance.now();
+    presentation.painted = true;
+    render();
+    const live = await api(`matches/${payload.fixture_id}/display`, {
+      slot: payload.slot,
+      revision: payload.revision,
+    });
+    await acceptView(live, payload, generation, continuity);
+  } finally {
+    if (state.presentation === presentation) {
+      state.presentation = null;
+      if (visible() && state.match?.phase.startsWith("presenting_")) {
+        const fresh = await api(`matches/${payload.fixture_id}`);
+        await acceptView(fresh, payload, generation, continuity);
+      }
     }
   }
-  remember();
-  render();
+}
+
+async function submitPresented(view, action, choice) {
+  const presentation = state.presentation;
+  if (!presentation?.painted || presentation.submitted) return;
+  presentation.submitted = true;
+  const generation = state.generation,
+    continuity = state.continuity;
+  try {
+    const result = await api(`matches/${view.fixture_id}/display`, {
+      slot: view.slot,
+      revision: view.revision,
+      action,
+      choice,
+    });
+    await acceptView(result, view, generation, continuity);
+  } catch (error) {
+    showError(error.message);
+  } finally {
+    presentation.submitted = false;
+  }
 }
 
 async function acceptView(m, previous, generation, continuity) {
-  if (generation !== state.generation || state.page !== "match") return;
+  if (
+    generation !== state.generation ||
+    state.page !== "match" ||
+    state.loading
+  )
+    return;
+  if (state.match && m.revision < state.match.revision) return;
   const continuous =
     continuity === state.continuity &&
     !document.hidden &&
     !dialog.open &&
-    previous?.phase === "opening_live" &&
+    (previous?.phase === "opening_live" ||
+      previous?.phase === "presenting_opening") &&
     m.fixture_id === previous.fixture_id &&
     m.slot === previous.slot &&
-    m.revision === previous.revision + 1;
+    m.revision ===
+      previous.revision + (previous.phase === "presenting_opening" ? 2 : 1);
   if (m.phase === "steal_ready" && continuous) {
-    m = await api(`matches/${m.fixture_id}`, {
-      action: "start-steal",
-      slot: m.slot,
-      revision: m.revision,
-    });
-    if (state.generation !== generation) return;
+    setMatch(m);
+    render();
+    await present("start-steal", m, generation, continuity);
+    return;
   }
-  if (state.match && m.revision < state.match.revision) return;
   setMatch(m);
-  if (!previous || previous.revision !== m.revision) {
-    if (m.phase === "confirmed") {
-      const bundle = await api(`leagues/${m.league_id}`);
-      if (generation !== state.generation) return;
-      state.bundle = bundle;
-    }
+  if (
+    !previous ||
+    previous.revision !== m.revision ||
+    previous.phase !== m.phase
+  ) {
     render();
     $("#announce").textContent = `${phases[m.phase]}. Question ${m.slot}.`;
+    if (m.phase === "confirmed") {
+      state.refreshFixturesAfter = Date.now();
+    }
   } else updateClock();
 }
 
@@ -382,16 +505,33 @@ async function poll() {
   if (
     state.busy ||
     state.polling ||
+    state.loading ||
+    state.presentation ||
     document.hidden ||
     state.page !== "match" ||
-    !m ||
-    m.phase === "confirmed"
+    !m
   )
     return;
   state.polling = true;
   const generation = state.generation,
     continuity = state.continuity;
   try {
+    if (m.phase === "confirmed") {
+      if (
+        state.refreshFixturesAfter === null ||
+        Date.now() < state.refreshFixturesAfter
+      )
+        return;
+      state.refreshFixturesAfter = Date.now() + 1500;
+      const bundle = await api(`leagues/${m.league_id}`);
+      if (generation === state.generation) {
+        state.bundle = bundle;
+        state.refreshFixturesAfter = null;
+        showError("");
+        render();
+      }
+      return;
+    }
     const fresh = await api(`matches/${m.fixture_id}`);
     if (!state.busy && generation === state.generation)
       await acceptView(fresh, m, generation, continuity);
@@ -435,6 +575,10 @@ function openDialog(kind, id, m) {
 async function sendMatch(action, view, extra = {}) {
   const generation = state.generation,
     continuity = state.continuity;
+  if (["show", "start-steal", "next"].includes(action)) {
+    await present(action, view, generation, continuity);
+    return;
+  }
   const m = await api(`matches/${view.fixture_id}`, {
     action,
     slot: view.slot,
@@ -550,7 +694,7 @@ document.addEventListener("click", (event) => {
     else if (!state.busy) openDialog(kind, id, null);
     return;
   }
-  if (!b.dataset.match || state.busy || !state.match) return;
+  if (!b.dataset.match || state.loading || !state.match) return;
   const view = state.match,
     now = performance.now(),
     displayed = b.dataset.token;
@@ -575,6 +719,13 @@ document.addEventListener("click", (event) => {
     x: event.clientX,
     y: event.clientY,
   };
+  if (view.phase.startsWith("presenting_")) {
+    if (["answer", "pass"].includes(b.dataset.match)) {
+      void submitPresented(view, b.dataset.match, b.dataset.choice);
+    }
+    return;
+  }
+  if (state.busy) return;
   if (b.dataset.match === "replace") openDialog("replace", null, view);
   else
     void run(() =>

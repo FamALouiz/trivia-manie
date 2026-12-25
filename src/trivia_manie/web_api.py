@@ -1,4 +1,5 @@
 import sqlite3
+from collections.abc import Callable
 from dataclasses import asdict
 
 from .fixtures import list_fixtures
@@ -13,7 +14,7 @@ from .league import (
     remove_team,
     rename_team,
 )
-from .match import act, status
+from .match import acknowledge_display, act, prepare_display, status
 from .standings import get_standings
 
 
@@ -63,7 +64,13 @@ def _edit_league(db: sqlite3.Connection, league_id: int, data: dict[str, object]
 
 
 def dispatch(
-    db: sqlite3.Connection, method: str, parts: list[str], data: dict[str, object], now_ms: int
+    db: sqlite3.Connection,
+    method: str,
+    parts: list[str],
+    data: dict[str, object],
+    now_ms: int,
+    *,
+    display_clock: Callable[[], int] | None = None,
 ) -> object:
     """Translate a local browser request into the same commands used by the CLI."""
     match method, parts:
@@ -83,6 +90,26 @@ def dispatch(
             view = status(db, fixture_id, now_ms=now_ms)
         case "GET", ["matches", identifier] if identifier.isdecimal():
             view = status(db, int(identifier), now_ms=now_ms)
+        case "POST", ["matches", identifier, "prepare"] if identifier.isdecimal():
+            view = prepare_display(
+                db,
+                int(identifier),
+                _text(data, "action"),
+                slot=_integer(data, "slot"),
+                revision=_integer(data, "revision"),
+                now_ms=now_ms,
+            )
+        case "POST", ["matches", identifier, "display"] if identifier.isdecimal():
+            view = acknowledge_display(
+                db,
+                int(identifier),
+                slot=_integer(data, "slot"),
+                revision=_integer(data, "revision"),
+                display_clock=display_clock or (lambda: now_ms),
+                action=_text(data, "action") if "action" in data else None,
+                choice=_text(data, "choice") if data.get("choice") is not None else None,
+                received_ms=now_ms,
+            )
         case "POST", ["matches", identifier] if identifier.isdecimal():
             view = act(
                 db,
@@ -93,6 +120,7 @@ def dispatch(
                 choice=_text(data, "choice") if data.get("choice") is not None else None,
                 replacement=data.get("replacement"),
                 now_ms=now_ms,
+                display_clock=display_clock,
             )
         case _:
             raise UnknownRoute("Unknown API route")

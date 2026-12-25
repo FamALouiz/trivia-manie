@@ -280,3 +280,45 @@ def test_trailing_pass_click_cannot_consume_the_stealing_teams_attempt(room: Mat
     assert room.saved()["phase"] == "steal_live"
     room.answer("B").click()
     expect(room.control("next")).to_be_visible()
+
+
+def test_studio_scores_above_prompt_and_countdown_bell_can_be_muted(room: MatchRoom) -> None:
+    page = room.page
+    # Count playback requests at the browser media boundary. The test stays silent.
+    page.evaluate("""() => {
+        window.bellBeats = 0;
+        HTMLMediaElement.prototype.play = function () {
+            if (this.id === 'countdown-bell') window.bellBeats++;
+            return Promise.resolve();
+        };
+    }""")
+    room.control("show").click()
+    expect(room.control("replace")).to_be_visible()
+    stage = page.locator(".studio-stage")
+    scoreboard = stage.locator(".score")
+    expect(scoreboard).to_be_visible()
+    expect(scoreboard).to_contain_text("Lions")
+    expect(scoreboard).to_contain_text("Owls")
+    score_box = scoreboard.bounding_box()
+    prompt_box = stage.locator(".question").bounding_box()
+    assert score_box and prompt_box and score_box["y"] + score_box["height"] <= prompt_box["y"]
+    expect(stage.locator("button[data-choice]")).to_have_count(4)
+    for letter in "ABCD":
+        expect(room.answer(letter)).to_be_visible()
+
+    sound = page.locator("#sound-toggle")
+    expect(sound).to_have_attribute("aria-pressed", "true")
+    for muted in (False, True):
+        if muted:
+            sound.click()
+            expect(sound).to_have_attribute("aria-pressed", "false")
+            room.answer("B").click()
+            room.control("next").click()
+            expect(page.get_by_text("Prompt 2?", exact=True)).to_be_visible()
+            expect(room.control("replace")).to_be_visible()
+        deadline = room.saved()["deadline_ms"]
+        for remaining in (4, 3, 2, 1):
+            room.clock.now_ms = deadline - remaining * 1_000
+            expect(page.get_by_role("timer")).to_have_text(f"{remaining} s")
+            expected_beats = 3 if muted else 4 - remaining
+            assert page.evaluate("window.bellBeats") == expected_beats

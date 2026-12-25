@@ -61,6 +61,15 @@ def test_browser_can_create_and_reopen_a_league(tmp_path: Path) -> None:
         assert json_request(server, f"/api/leagues/{bundle['league']['id']}") == bundle
 
 
+def test_studio_assets_are_available_from_the_installed_host(tmp_path: Path) -> None:
+    with running_host(tmp_path / "host.db") as server:
+        image_status, stage = request(server, "GET", "/christmas-stage.png")
+        bell_status, bell = request(server, "GET", "/countdown-bell.wav")
+        assert image_status == bell_status == 200
+        assert stage.startswith(b"\x89PNG\r\n\x1a\n")
+        assert bell[:4] == b"RIFF" and bell[8:12] == b"WAVE"
+
+
 def test_public_http_flow_resumes_a_pending_steal_with_a_fresh_timer(tmp_path: Path) -> None:
     with running_host(tmp_path / "league.db") as server:
         now = 100_000

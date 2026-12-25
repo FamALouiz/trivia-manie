@@ -1,0 +1,16 @@
+[
+  {
+    "id": "quick-match-1",
+    "type": "multiple_choice",
+    "prompt": "How many sides does a hexagon have?",
+    "choices": ["Four", "Five", "Six", "Eight"],
+    "correct_choice": "C"
+  },
+  {
+    "id": "quick-match-2",
+    "type": "multiple_choice",
+    "prompt": "Which number is a multiple of nine?",
+    "choices": ["18", "22", "25", "31"],
+    "correct_choice": "A"
+  }
+]

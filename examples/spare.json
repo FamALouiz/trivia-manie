@@ -1,0 +1,7 @@
+{
+  "id": "quick-match-spare",
+  "type": "multiple_choice",
+  "prompt": "How many minutes are in two hours?",
+  "choices": ["60", "90", "120", "180"],
+  "correct_choice": "C"
+}

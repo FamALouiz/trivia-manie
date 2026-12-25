@@ -11,6 +11,35 @@ uv sync --locked
 uv run trivia-manie --help
 ```
 
+## Play a two-team league
+
+From the project directory, run the following in PowerShell. The example creates a new league on each run and keeps earlier leagues in the same local database.
+
+```powershell
+$gameDb = Join-Path $PWD 'game-night.sqlite3'
+function Trivia { uv run --locked trivia-manie --db $gameDb @args }
+
+$league = Trivia league create "Friday quiz" | ConvertFrom-Json
+Trivia league configure $league.id --questions-per-team 1 --opening-seconds 30 --steal-seconds 15
+Trivia team add $league.id "Lions"
+Trivia team add $league.id "Owls"
+$fixture = @(Trivia fixtures $league.id | ConvertFrom-Json)[0]
+Trivia questions check examples/quick-match.json --per-team 1
+Trivia start $fixture.id examples/quick-match.json
+Trivia host $fixture.id
+```
+
+In the host, type the control printed for the current screen and press Enter. For a match with two correct opening answers, type `0 show`, `1 C`, `2 next`, `3 A`, and `4 confirm`, one line at a time. Both teams finish with one league point. A wrong answer, a pass, or a timeout starts a steal and changes the screen numbers. Follow the controls shown on the host.
+
+To try a correction, enter the current screen number followed by `replace examples/spare.json`. To take a break between questions, leave the review on screen. Type `quit` to close the host and use the same host command to resume. A displayed live attempt keeps its deadline while the host is closed.
+
+```powershell
+Trivia host $fixture.id
+Trivia standings $league.id | ConvertFrom-Json | Format-Table rank,name,played,wins,draws,losses,league_points
+```
+
+For a larger league, register the additional teams before starting the first fixture. List the fixtures, then supply a fresh ordered question file at each kickoff. Each fixture needs twice as many questions as the configured questions per team. The [supplier contract](GAME_SPEC.md#question-supplier-contract) describes the format.
+
 ## Development checks
 
 ```powershell

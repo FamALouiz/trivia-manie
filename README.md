@@ -11,7 +11,17 @@ uv sync --locked
 uv run trivia-manie --help
 ```
 
-## Play a two-team league
+## Play on the shared screen
+
+Start the host from the project directory and open the local address it prints in a browser on the same device.
+
+```powershell
+uv run trivia-manie --db game-night.sqlite3 serve
+```
+
+For a quick first match, create a league, set **questions per team** to **1**, and add two teams. Select their fixture and choose [the two-question example](examples/quick-match.json) as its question file. **Show question** starts the opening timer. Use [the spare question](examples/spare.json) to try a correction. The league is saved in `game-night.sqlite3`. Run the same command to reopen it on another game night.
+
+## Play a two-team league in the terminal
 
 From the project directory, run the following in PowerShell. The example creates a new league on each run and keeps earlier leagues in the same local database.
 

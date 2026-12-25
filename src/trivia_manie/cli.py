@@ -1,4 +1,5 @@
 import argparse
+import sqlite3
 import sys
 from collections.abc import Callable, Sequence
 from pathlib import Path
@@ -47,6 +48,9 @@ def main(argv: Sequence[str] | None = None) -> int:
         return 0
     try:
         return handler(args)
+    except sqlite3.DatabaseError as exc:
+        print(f"Database error: {exc}", file=sys.stderr)
+        return 1
     except (ValueError, OSError) as exc:
         print(str(exc), file=sys.stderr)
         return 1

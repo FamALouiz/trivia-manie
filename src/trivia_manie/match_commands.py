@@ -5,6 +5,7 @@ from pathlib import Path
 from typing import TYPE_CHECKING
 
 from .database import open_database
+from .host import epoch_ms
 from .match import act, status
 from .questions import read_question_file
 
@@ -29,6 +30,7 @@ def register(registry: "CommandRegistry") -> None:
 
 
 def _match_command(args: argparse.Namespace) -> int:
+    received_ms = epoch_ms()
     with open_database(args.db) as db:
         if args.action == "status":
             view = status(db, args.fixture_id)
@@ -42,6 +44,8 @@ def _match_command(args: argparse.Namespace) -> int:
                 revision=args.revision,
                 choice=getattr(args, "choice", None),
                 replacement=spare,
+                now_ms=received_ms,
+                display_clock=epoch_ms,
             )
         print(json.dumps(asdict(view)))
     return 0

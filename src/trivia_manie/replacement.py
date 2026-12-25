@@ -19,6 +19,16 @@ def replace_question(db: sqlite3.Connection, state: MatchState, replacement: obj
     ).fetchone():
         raise ValueError("This spare is already queued for the match")
     db.execute(
+        """INSERT INTO voided_questions (
+               fixture_id, slot, revision, question_id, prompt, choices_json,
+               correct_choice, opening_choice, reversed_award_team_id
+           )
+           SELECT fixture_id, slot, ?, question_id, prompt, choices_json,
+                  correct_choice, opening_choice, awarded_team_id
+           FROM match_slots WHERE fixture_id = ? AND slot = ?""",
+        (state.revision, state.fixture_id, state.slot),
+    )
+    db.execute(
         """UPDATE match_slots SET question_id = ?, prompt = ?, choices_json = ?,
                   correct_choice = ?, opening_choice = NULL, awarded_team_id = NULL
            WHERE fixture_id = ? AND slot = ?""",

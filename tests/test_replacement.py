@@ -1,3 +1,4 @@
+import json
 import sqlite3
 from pathlib import Path
 
@@ -58,6 +59,16 @@ def test_replacing_scored_question_reopens_current_slot_without_its_point() -> N
             replace(db, fresh, question("first"), now=2001)
         second_spare = replace(db, fresh, question("another"), now=2002)
         assert (second_spare.slot, second_spare.opener_id) == (1, view.opener_id)
+        history = db.execute(
+            "SELECT * FROM voided_questions WHERE fixture_id = ? ORDER BY revision",
+            (view.fixture_id,),
+        ).fetchall()
+        assert [
+            (row["slot"], row["question_id"], row["reversed_award_team_id"]) for row in history
+        ] == [(1, "first", view.opener_id), (1, "fresh", None)]
+        assert history[0]["prompt"] == "Prompt first"
+        assert json.loads(history[0]["choices_json"]) == ["One", "Two", "Three", "Four"]
+        assert (history[0]["correct_choice"], history[0]["opening_choice"]) == ("B", "B")
 
 
 @pytest.mark.parametrize("phase", ["opening_live", "steal_ready", "steal_live", "review"])
@@ -114,4 +125,5 @@ def test_failure_between_slot_and_phase_writes_recovers_original_question(tmp_pa
             replace(db, view, question("fresh"))
     with open_database(path) as db:
         assert status(db, view.fixture_id, now_ms=1002) == view
+        assert db.execute("SELECT COUNT(*) FROM voided_questions").fetchone()[0] == 0
         assert replace(db, view, question("fresh"), now=1003).phase == "ready"

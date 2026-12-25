@@ -55,7 +55,9 @@ def _screen(view: MatchView) -> str:
     return "\n".join(lines)
 
 
-def _submit(db: sqlite3.Connection, view: MatchView, line: str, received_ms: int) -> MatchView:
+def _submit(
+    db: sqlite3.Connection, view: MatchView, line: str, received_ms: int, clock: Callable[[], int]
+) -> MatchView:
     token, _, remainder = line.strip().partition(" ")
     if not token.isdecimal() or not remainder:
         raise ValueError(
@@ -85,6 +87,7 @@ def _submit(db: sqlite3.Connection, view: MatchView, line: str, received_ms: int
         choice=choice,
         replacement=spare,
         now_ms=received_ms,
+        display_clock=clock,
     )
 
 
@@ -116,7 +119,7 @@ def run_host(
             if event.line is None or event.line.strip().casefold() == "quit":
                 return
             try:
-                view = _submit(db, view, event.line, event.received_ms)
+                view = _submit(db, view, event.line, event.received_ms, clock)
             except (ValueError, OSError) as exc:
                 write(str(exc))
                 view = status(db, fixture_id, now_ms=clock())
@@ -133,6 +136,7 @@ def run_host(
                 slot=view.slot,
                 revision=view.revision,
                 now_ms=clock(),
+                display_clock=clock,
             )
         if view.revision != previous.revision:
             write(_screen(view))

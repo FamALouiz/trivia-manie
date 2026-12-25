@@ -3,8 +3,9 @@ import sqlite3
 import time
 from dataclasses import dataclass
 
+from .attempts import apply_attempt
 from .database import transaction
-from .match_state import MatchState, close_slot, load_state, reconcile, transition
+from .match_state import MatchState, load_state, reconcile, transition
 from .standings import Standing, get_standings
 
 
@@ -128,17 +129,8 @@ def act(
             raise ValueError(f"Cannot {action} during {state.phase}")
         if action in ("show", "next"):
             _display_opening(db, state, state.slot + int(action == "next"), now)
-        elif action == "answer" and state.phase == "opening_live":
-            if choice not in ("A", "B", "C", "D"):
-                raise ValueError("Choose A, B, C, or D")
-            db.execute(
-                "UPDATE match_slots SET opening_choice = ? WHERE fixture_id = ? AND slot = ?",
-                (choice, fixture_id, slot),
-            )
-            if choice == state.correct_choice:
-                close_slot(db, state, state.opener_id)
-            else:
-                transition(db, state, "steal_ready")
+        elif action in ("answer", "pass", "start-steal"):
+            apply_attempt(db, state, action, choice, now)
         else:
             raise ValueError(f"Unsupported match action {action}")
         return _public_view(db, load_state(db, fixture_id))

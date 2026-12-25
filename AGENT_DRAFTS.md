@@ -18,3 +18,11 @@ These are the proposals shared before each implementation slice. The [backlog](I
 | T11 | `test: verify a league end to end through the installed host` | Run an installed CLI season against a fresh database and verify standings from a fresh process. Race replacement and confirmation, and supply small question sets for a PowerShell walkthrough. |
 | T12 HTTP | `feat: serve the shared-screen host on localhost` | Serve packaged static files and explicit JSON routes using the standard library. Reuse the domain commands, capture host time, and test the public view and HTTP behavior on a local ephemeral port. |
 | T12 screen | `feat: add Matchday shared-screen league host` | Adapt the Matchday design into responsive HTML, CSS, and JavaScript. Bind operator controls to the rendered revision, keep game rules in Python, and verify setup, play, recovery, and standings through the browser. |
+
+## Review follow-up
+
+| Planned commit | Approach and verification |
+| --- | --- |
+| `fix: preserve voided questions and harden CLI recovery` | Preserve each voided question, its fixture, slot, and reversed award in the correction transaction. Check populated database upgrades and rollback. Capture terminal input on receipt and handle SQLite operational errors at the CLI boundary. |
+| `fix: start shared-screen clocks on visible presentation` | Prepare the requested prompt, bind it to a persisted revision, and start its clock after the visible browser acknowledges that revision. Exercise delayed and duplicate acknowledgements, reopening before display, and pending steals behind a modal. |
+| `test: exercise match presentation and recovery in Chromium` | Drive setup, a scored match, a double-click, a delayed display response, and an interrupted standings request through a real browser. Put Playwright in an optional dependency group and run its suite separately in CI. |

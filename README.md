@@ -58,3 +58,15 @@ uv run ruff format --check .
 uv run mypy src tests
 uv run pytest
 ```
+
+### Browser acceptance
+
+The browser suite plays a fixture through the real local server. It checks display timing, interruption recovery, duplicate clicks, and confirmation when a standings refresh fails. Install the matching Chromium build once, then run the suite.
+
+```powershell
+uv sync --locked --group browser
+uv run --locked --group browser playwright install chromium
+uv run --locked --group browser pytest -q browser_tests
+```
+
+To run with an existing Chrome installation, set `$env:TRIVIA_BROWSER_CHANNEL = 'chrome'` in PowerShell and run the pytest command. The browser CI job uses Playwright’s Chromium build.

@@ -6,6 +6,7 @@ from dataclasses import dataclass
 from .attempts import apply_attempt
 from .database import transaction
 from .match_state import MatchState, load_state, reconcile, transition
+from .results import confirm_result
 from .standings import Standing, get_standings
 
 
@@ -123,6 +124,8 @@ def act(
     with transaction(db):
         displayed = load_state(db, fixture_id)
         state = reconcile(db, displayed, now)
+        if action == "confirm" and state.phase == "confirmed":
+            return _public_view(db, state)
         if state.revision != displayed.revision or slot != state.slot or revision != state.revision:
             return _public_view(db, state)
         if action not in _actions(state):
@@ -131,6 +134,8 @@ def act(
             _display_opening(db, state, state.slot + int(action == "next"), now)
         elif action in ("answer", "pass", "start-steal"):
             apply_attempt(db, state, action, choice, now)
+        elif action == "confirm":
+            confirm_result(db, state)
         else:
             raise ValueError(f"Unsupported match action {action}")
         return _public_view(db, load_state(db, fixture_id))

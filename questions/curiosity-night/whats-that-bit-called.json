@@ -1,0 +1,142 @@
+[
+  {
+    "id": "object-bit-001",
+    "type": "multiple_choice",
+    "prompt": "The little sleeve at the end of a shoelace cracks and the threads start to fray. What broke?",
+    "choices": ["The eyelet", "The aglet", "The shank", "The gusset"],
+    "correct_choice": "B"
+  },
+  {
+    "id": "object-bit-002",
+    "type": "multiple_choice",
+    "prompt": "On a pencil with an eraser, the ferrule is usually metal. Which bit is it?",
+    "choices": ["The paint over the wood", "The core that makes the mark", "The band gripping the eraser", "The sharpened cone at the tip"],
+    "correct_choice": "C"
+  },
+  {
+    "id": "object-bit-003",
+    "type": "multiple_choice",
+    "prompt": "One of the four points of your dinner fork is bent. What do you ask the silversmith to straighten?",
+    "choices": ["A tang", "A truss", "A tenon", "A tine"],
+    "correct_choice": "D"
+  },
+  {
+    "id": "object-bit-004",
+    "type": "multiple_choice",
+    "prompt": "An optician adjusts the temples of your glasses. Which parts are being adjusted?",
+    "choices": ["The rims around the lenses", "The arms going back to your ears", "The bridge over your nose", "The pads against your nose"],
+    "correct_choice": "B"
+  },
+  {
+    "id": "object-bit-005",
+    "type": "multiple_choice",
+    "prompt": "What is the clapper inside a handbell supposed to do?",
+    "choices": ["Fasten the handle to the top", "Change the shape of the bell", "Strike the bell from within", "Muffle the bell between notes"],
+    "correct_choice": "C"
+  },
+  {
+    "id": "object-bit-006",
+    "type": "multiple_choice",
+    "prompt": "A stationer offers to replace the nib on a fountain pen. Which part will be new?",
+    "choices": ["The ring around the barrel", "The point that touches the paper", "The ink reservoir", "The clip on the cap"],
+    "correct_choice": "B"
+  },
+  {
+    "id": "object-bit-007",
+    "type": "multiple_choice",
+    "prompt": "On a zippered jacket, you tug the tab. What is the name of the piece it pulls along the teeth?",
+    "choices": ["The pin", "The slider", "The stop", "The tape"],
+    "correct_choice": "B"
+  },
+  {
+    "id": "object-bit-008",
+    "type": "multiple_choice",
+    "prompt": "A cookbook designer keeps a recipe's measurements out of the gutter. Where on the open book is that?",
+    "choices": ["On the flap wrapped around the cover", "Across the top edge of each page", "Outside the printed page numbers", "Along the inside margins where the pages meet"],
+    "correct_choice": "D"
+  },
+  {
+    "id": "object-bit-009",
+    "type": "multiple_choice",
+    "prompt": "A dressmaker stiffens the placket on a button-front shirt. Which area is she working on?",
+    "choices": ["The point of the collar", "The seam across the shoulder", "The strip along the opening", "The fold at the elbow"],
+    "correct_choice": "C"
+  },
+  {
+    "id": "object-bit-010",
+    "type": "multiple_choice",
+    "prompt": "A violinist needs a new bow frog. Where does this unusually named part sit?",
+    "choices": ["At the far tip of the bow", "In the middle of the violin's bridge", "Under the instrument's chinrest", "At the hand end of the bow"],
+    "correct_choice": "D"
+  },
+  {
+    "id": "object-bit-011",
+    "type": "multiple_choice",
+    "prompt": "A furniture shop offers swivel casters for a heavy chair. What will they add?",
+    "choices": ["Folding back supports", "Small wheel assemblies", "Adjustable armrests", "Padded floor glides"],
+    "correct_choice": "B"
+  },
+  {
+    "id": "object-bit-012",
+    "type": "multiple_choice",
+    "prompt": "Run a fingernail around the edge of a US quarter and you can feel its reeding. What shape does it take?",
+    "choices": ["A row of small parallel ridges", "A line of raised dots", "A ring of tiny stars", "A single spiral groove"],
+    "correct_choice": "A"
+  },
+  {
+    "id": "object-bit-013",
+    "type": "multiple_choice",
+    "prompt": "What are the rows of tiny holes that let you tear old postage stamps neatly apart?",
+    "choices": ["Overprints", "Impressions", "Perforations", "Watermarks"],
+    "correct_choice": "C"
+  },
+  {
+    "id": "object-bit-014",
+    "type": "multiple_choice",
+    "prompt": "A bicycle mechanic runs a finger along a spoke. Between which two parts does it extend?",
+    "choices": ["Hub and rim", "Handlebar and stem", "Saddle and frame", "Pedal and crank"],
+    "correct_choice": "A"
+  },
+  {
+    "id": "object-bit-015",
+    "type": "multiple_choice",
+    "prompt": "When a gust turns an umbrella inside out, which parts radiating from the top support its canopy?",
+    "choices": ["Ribs", "Eyelets", "Rails", "Links"],
+    "correct_choice": "A"
+  },
+  {
+    "id": "object-bit-016",
+    "type": "multiple_choice",
+    "prompt": "You pick up a wine bottle and feel a deep indentation in the glass underneath. What's that hollow called?",
+    "choices": ["A punt", "A shoulder", "A flute", "A lip"],
+    "correct_choice": "A"
+  },
+  {
+    "id": "object-bit-017",
+    "type": "multiple_choice",
+    "prompt": "At a fabric shop, which edge of a bolt of woven cloth is the selvage?",
+    "choices": ["A zigzag edge left by pinking shears", "A folded hem sewn after cutting", "The finished edge made on the loom", "The fresh edge cut by the shopkeeper"],
+    "correct_choice": "C"
+  },
+  {
+    "id": "object-bit-018",
+    "type": "multiple_choice",
+    "prompt": "A locksmith threads a ring through the bow of an ordinary house key. Which part is the bow?",
+    "choices": ["One of the cuts along its edge", "The tip that goes in first", "The long groove down its side", "The head you grip to turn it"],
+    "correct_choice": "D"
+  },
+  {
+    "id": "object-bit-019",
+    "type": "multiple_choice",
+    "prompt": "On an ordinary belt buckle, which piece goes through a hole in the leather to hold the belt closed?",
+    "choices": ["The prong", "The frame", "The keeper loop", "The rivet"],
+    "correct_choice": "A"
+  },
+  {
+    "id": "object-bit-020",
+    "type": "multiple_choice",
+    "prompt": "You loosen a drill's chuck. What should you now be able to remove?",
+    "choices": ["The motor housing", "The trigger", "The battery contacts", "The bit"],
+    "correct_choice": "D"
+  }
+]

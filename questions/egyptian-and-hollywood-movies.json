@@ -1,0 +1,1192 @@
+[
+  {
+    "id": "hollywood-001",
+    "type": "multiple_choice",
+    "prompt": "In RoboCop (1987), what is the surname of the Detroit police officer who becomes RoboCop?",
+    "choices": ["Boddicker", "Morton", "Lewis", "Murphy"],
+    "correct_choice": "D"
+  },
+  {
+    "id": "hollywood-002",
+    "type": "multiple_choice",
+    "prompt": "Who plays Thelma opposite Susan Sarandon's Louise in Thelma & Louise (1991)?",
+    "choices": ["Geena Davis", "Rene Russo", "Michelle Pfeiffer", "Meg Ryan"],
+    "correct_choice": "A"
+  },
+  {
+    "id": "hollywood-003",
+    "type": "multiple_choice",
+    "prompt": "In The Pursuit of Happyness (2006), Chris Gardner competes for a job by taking an unpaid internship in which field?",
+    "choices": ["Advertising", "Real estate", "Stockbroking", "Computer programming"],
+    "correct_choice": "C"
+  },
+  {
+    "id": "hollywood-004",
+    "type": "multiple_choice",
+    "prompt": "In West Side Story (1961), which gang does Maria's brother Bernardo lead?",
+    "choices": ["The Sharks", "The T-Birds", "The Jets", "The Scorpions"],
+    "correct_choice": "A"
+  },
+  {
+    "id": "hollywood-005",
+    "type": "multiple_choice",
+    "prompt": "In the jury's first vote in 12 Angry Men (1957), how many jurors vote for acquittal?",
+    "choices": ["Three", "One", "Six", "Two"],
+    "correct_choice": "B"
+  },
+  {
+    "id": "hollywood-006",
+    "type": "multiple_choice",
+    "prompt": "In The Sixth Sense (1999), what secret does Cole Sear share with child psychologist Malcolm Crowe?",
+    "choices": ["He sees dead people", "He can stop time", "He hears people's thoughts", "He remembers future events"],
+    "correct_choice": "A"
+  },
+  {
+    "id": "hollywood-007",
+    "type": "multiple_choice",
+    "prompt": "In It Happened One Night (1934), what does Peter stretch across a shared cabin to give Ellie some privacy?",
+    "choices": ["A blanket", "A folding map", "A window shade", "A fishing net"],
+    "correct_choice": "A"
+  },
+  {
+    "id": "hollywood-008",
+    "type": "multiple_choice",
+    "prompt": "Which document does Benjamin Franklin Gates steal to examine the map on its back in National Treasure (2004)?",
+    "choices": ["The Emancipation Proclamation", "The Declaration of Independence", "The Louisiana Purchase Treaty", "The U.S. Constitution"],
+    "correct_choice": "B"
+  },
+  {
+    "id": "movie-001",
+    "type": "multiple_choice",
+    "prompt": "In Ghazal El Banat (1949), a pasha hires Hamam to tutor his daughter Leila. Which subject does he teach?",
+    "choices": ["French", "Mathematics", "Arabic", "History"],
+    "correct_choice": "C"
+  },
+  {
+    "id": "hollywood-009",
+    "type": "multiple_choice",
+    "prompt": "In Who Framed Roger Rabbit (1988), which actor plays Eddie Valiant, the human detective working a case for a cartoon rabbit?",
+    "choices": ["Danny DeVito", "Joe Pesci", "Bob Hoskins", "Rick Moranis"],
+    "correct_choice": "C"
+  },
+  {
+    "id": "hollywood-010",
+    "type": "multiple_choice",
+    "prompt": "Which comedian plays Frederick, the scientist who would rather nobody mention his grandfather, in Young Frankenstein (1974)?",
+    "choices": ["Mel Brooks", "Gene Wilder", "Marty Feldman", "Gene Hackman"],
+    "correct_choice": "B"
+  },
+  {
+    "id": "hollywood-011",
+    "type": "multiple_choice",
+    "prompt": "In Sunset Boulevard (1950), what kind of career is Norma Desmond trying to revive?",
+    "choices": ["Opera singing", "Screen acting", "Radio broadcasting", "Fashion design"],
+    "correct_choice": "B"
+  },
+  {
+    "id": "hollywood-012",
+    "type": "multiple_choice",
+    "prompt": "The address on a diver's mask leads Marlin and Dory to which city in Finding Nemo (2003)?",
+    "choices": ["Brisbane", "Sydney", "Perth", "Melbourne"],
+    "correct_choice": "B"
+  },
+  {
+    "id": "hollywood-013",
+    "type": "multiple_choice",
+    "prompt": "In Jurassic Park (1993), dinosaur blood is recovered from mosquitoes preserved in what substance?",
+    "choices": ["Obsidian", "Limestone", "Quartz", "Amber"],
+    "correct_choice": "D"
+  },
+  {
+    "id": "hollywood-014",
+    "type": "multiple_choice",
+    "prompt": "In The Birds (1963), what birds gather on the climbing frame outside the school while Melanie waits?",
+    "choices": ["Crows", "Gulls", "Sparrows", "Pigeons"],
+    "correct_choice": "A"
+  },
+  {
+    "id": "hollywood-015",
+    "type": "multiple_choice",
+    "prompt": "What place are Jake and Elwood trying to save by getting their band back together in The Blues Brothers (1980)?",
+    "choices": ["The school where they met", "The garage where they rehearse", "The club where they first played", "The orphanage where they grew up"],
+    "correct_choice": "D"
+  },
+  {
+    "id": "movie-002",
+    "type": "multiple_choice",
+    "prompt": "Who plays Khalaf, the scholarship student in Saeedi Fil Gameaa Al Amerikeya (1998)?",
+    "choices": ["Ahmed El Sakka", "Alaa Wali El Din", "Tarek Lotfy", "Mohamed Henedy"],
+    "correct_choice": "D"
+  },
+  {
+    "id": "hollywood-016",
+    "type": "multiple_choice",
+    "prompt": "What object bearing the word Rosebud is thrown into a furnace at the end of Citizen Kane (1941)?",
+    "choices": ["A writing desk", "A rocking horse", "A sled", "A violin"],
+    "correct_choice": "C"
+  },
+  {
+    "id": "hollywood-017",
+    "type": "multiple_choice",
+    "prompt": "What does Seymour name the mysterious plant in Little Shop of Horrors (1986)?",
+    "choices": ["Mushnik Junior", "Audrey II", "Skid Row Rose", "Venus"],
+    "correct_choice": "B"
+  },
+  {
+    "id": "hollywood-018",
+    "type": "multiple_choice",
+    "prompt": "In Batman Begins (2005), who supplies Bruce Wayne with equipment from Wayne Enterprises' Applied Sciences division?",
+    "choices": ["Jonathan Crane", "James Gordon", "Harvey Dent", "Lucius Fox"],
+    "correct_choice": "D"
+  },
+  {
+    "id": "hollywood-019",
+    "type": "multiple_choice",
+    "prompt": "In Groundhog Day (1993), what does Phil Connors do for a living when he's sent to cover the festivities in Punxsutawney?",
+    "choices": ["He produces radio dramas", "He coaches a ski team", "He presents the weather", "He writes travel guides"],
+    "correct_choice": "C"
+  },
+  {
+    "id": "hollywood-020",
+    "type": "multiple_choice",
+    "prompt": "Whose wedding takes place at the Corleone home at the beginning of The Godfather (1972)?",
+    "choices": ["Fredo's", "Sonny's", "Connie's", "Michael's"],
+    "correct_choice": "C"
+  },
+  {
+    "id": "hollywood-021",
+    "type": "multiple_choice",
+    "prompt": "In Speed (1994), what speed must the bus maintain once the bomb is armed?",
+    "choices": ["At least 70 mph", "At least 50 mph", "At least 30 mph", "At least 90 mph"],
+    "correct_choice": "B"
+  },
+  {
+    "id": "hollywood-022",
+    "type": "multiple_choice",
+    "prompt": "Which documents does Rick keep for Ugarte that could get Ilsa and Victor out of the city in Casablanca (1942)?",
+    "choices": ["Birth certificates", "Diplomatic invitations", "Press credentials", "Letters of transit"],
+    "correct_choice": "D"
+  },
+  {
+    "id": "hollywood-023",
+    "type": "multiple_choice",
+    "prompt": "What vehicle does Steve McQueen's character use to make a run for the border in The Great Escape (1963)?",
+    "choices": ["A motorcycle", "A delivery van", "A motorboat", "A glider"],
+    "correct_choice": "A"
+  },
+  {
+    "id": "movie-003",
+    "type": "multiple_choice",
+    "prompt": "In Zaki Chan (2005), what job does Ahmed Helmy's character talk his way into with a wealthy family?",
+    "choices": ["Chauffeur", "Bodyguard", "Private tutor", "Personal trainer"],
+    "correct_choice": "B"
+  },
+  {
+    "id": "hollywood-024",
+    "type": "multiple_choice",
+    "prompt": "Who plays Pepper Potts opposite Robert Downey Jr.'s Tony Stark in Iron Man (2008)?",
+    "choices": ["Rachel McAdams", "Elizabeth Banks", "Jennifer Connelly", "Gwyneth Paltrow"],
+    "correct_choice": "D"
+  },
+  {
+    "id": "hollywood-025",
+    "type": "multiple_choice",
+    "prompt": "Michael Dorsey invents a new identity to land a TV role in Tootsie (1982). What name does he use?",
+    "choices": ["Rita Marshall", "Dorothy Michaels", "Julie Nichols", "Sandy Lester"],
+    "correct_choice": "B"
+  },
+  {
+    "id": "hollywood-026",
+    "type": "multiple_choice",
+    "prompt": "Which movie star is on the first poster Andy gets from Red in The Shawshank Redemption (1994)?",
+    "choices": ["Rita Hayworth", "Marilyn Monroe", "Ava Gardner", "Raquel Welch"],
+    "correct_choice": "A"
+  },
+  {
+    "id": "hollywood-027",
+    "type": "multiple_choice",
+    "prompt": "What ordinary objects give Sulley and Mike access to children's bedrooms in Monsters, Inc. (2001)?",
+    "choices": ["Closet doors", "Wardrobe keys", "Window blinds", "Bedside mirrors"],
+    "correct_choice": "A"
+  },
+  {
+    "id": "hollywood-028",
+    "type": "multiple_choice",
+    "prompt": "In The Terminator (1984), who travels back in time to protect Sarah Connor?",
+    "choices": ["John Connor", "Dr. Silberman", "Kyle Reese", "Miles Dyson"],
+    "correct_choice": "C"
+  },
+  {
+    "id": "hollywood-029",
+    "type": "multiple_choice",
+    "prompt": "The chase at the end of North by Northwest (1959) takes Roger Thornhill across the faces of which monument?",
+    "choices": ["Mount Rushmore", "The Lincoln Memorial", "The Washington Monument", "The Statue of Liberty"],
+    "correct_choice": "A"
+  },
+  {
+    "id": "hollywood-030",
+    "type": "multiple_choice",
+    "prompt": "What does Regan's mother Chris do for a living in The Exorcist (1973)?",
+    "choices": ["She is a lawyer", "She is a novelist", "She is a psychiatrist", "She is an actress"],
+    "correct_choice": "D"
+  },
+  {
+    "id": "movie-004",
+    "type": "multiple_choice",
+    "prompt": "Hanuma sells drinks at the railway station in Bab El Hadid (Cairo Station, 1958). What does Qinawi sell there?",
+    "choices": ["Newspapers", "Train tickets", "Cigarettes", "Sandwiches"],
+    "correct_choice": "A"
+  },
+  {
+    "id": "hollywood-031",
+    "type": "multiple_choice",
+    "prompt": "In The Searchers (1956), how is the missing girl Debbie related to Ethan Edwards?",
+    "choices": ["She is his sister", "She is his cousin", "She is his niece", "She is his daughter"],
+    "correct_choice": "C"
+  },
+  {
+    "id": "hollywood-032",
+    "type": "multiple_choice",
+    "prompt": "What nickname does the school use for Regina George's clique in Mean Girls (2004)?",
+    "choices": ["The Pink Ladies", "The Plastics", "The Heathers", "The Royals"],
+    "correct_choice": "B"
+  },
+  {
+    "id": "hollywood-033",
+    "type": "multiple_choice",
+    "prompt": "In A League of Their Own (1992), which team does Jimmy Dugan manage in the women's professional baseball league?",
+    "choices": ["South Bend Blue Sox", "Racine Belles", "Kenosha Comets", "Rockford Peaches"],
+    "correct_choice": "D"
+  },
+  {
+    "id": "hollywood-034",
+    "type": "multiple_choice",
+    "prompt": "What name is on the sign outside the motel where Marion Crane stops in Psycho (1960)?",
+    "choices": ["Brenner", "Bates", "Crane", "Loomis"],
+    "correct_choice": "B"
+  },
+  {
+    "id": "hollywood-035",
+    "type": "multiple_choice",
+    "prompt": "In Honey, I Shrunk the Kids (1989), what ordinary place becomes a wilderness the tiny children must cross to get home?",
+    "choices": ["A subway station", "Their school gym", "Their backyard", "A supermarket"],
+    "correct_choice": "C"
+  },
+  {
+    "id": "hollywood-036",
+    "type": "multiple_choice",
+    "prompt": "Who plays Atticus Finch in To Kill a Mockingbird (1962)?",
+    "choices": ["Henry Fonda", "James Stewart", "Gregory Peck", "Spencer Tracy"],
+    "correct_choice": "C"
+  },
+  {
+    "id": "hollywood-037",
+    "type": "multiple_choice",
+    "prompt": "Which 1988 film has Tom Hanks and Robert Loggia playing a giant floor piano in a toy store?",
+    "choices": ["Big", "Splash", "The Money Pit", "Turner & Hooch"],
+    "correct_choice": "A"
+  },
+  {
+    "id": "hollywood-038",
+    "type": "multiple_choice",
+    "prompt": "What job brings Will into the MIT hallway where he solves a math problem in Good Will Hunting (1997)?",
+    "choices": ["Mail carrier", "Security guard", "Lab technician", "Janitor"],
+    "correct_choice": "D"
+  },
+  {
+    "id": "movie-005",
+    "type": "multiple_choice",
+    "prompt": "Whose novel became Doaa Al Karawan (The Nightingale's Prayer, 1959), the film starring Faten Hamama as Amna?",
+    "choices": ["Naguib Mahfouz", "Yusuf Idris", "Tawfiq al-Hakim", "Taha Hussein"],
+    "correct_choice": "D"
+  },
+  {
+    "id": "hollywood-039",
+    "type": "multiple_choice",
+    "prompt": "In Spider-Man (2002), what is the name of the newspaper that buys Peter Parker's pictures of Spider-Man?",
+    "choices": ["The Daily Planet", "The Daily Bugle", "The Daily Globe", "The Daily Star"],
+    "correct_choice": "B"
+  },
+  {
+    "id": "hollywood-040",
+    "type": "multiple_choice",
+    "prompt": "Which department store hires Kris Kringle to play Santa in Miracle on 34th Street (1947)?",
+    "choices": ["Macy's", "Saks Fifth Avenue", "Bloomingdale's", "Gimbels"],
+    "correct_choice": "A"
+  },
+  {
+    "id": "hollywood-041",
+    "type": "multiple_choice",
+    "prompt": "In Men in Black (1997), why do agents flash a neuralyzer at people who have seen an alien?",
+    "choices": ["To record what they witnessed", "To erase their memory of the encounter", "To translate what the alien said", "To test them for infection"],
+    "correct_choice": "B"
+  },
+  {
+    "id": "hollywood-042",
+    "type": "multiple_choice",
+    "prompt": "In which 1958 Hitchcock film does a detective's fear of heights stop him from following Madeleine up a bell tower?",
+    "choices": ["Rear Window", "Spellbound", "Notorious", "Vertigo"],
+    "correct_choice": "D"
+  },
+  {
+    "id": "hollywood-043",
+    "type": "multiple_choice",
+    "prompt": "Where do the twins discover each other in the original The Parent Trap (1961)?",
+    "choices": ["At summer camp", "At boarding school", "At an airport", "At a wedding"],
+    "correct_choice": "A"
+  },
+  {
+    "id": "hollywood-044",
+    "type": "multiple_choice",
+    "prompt": "In Up (2009), where does Carl hope to land his balloon-powered house?",
+    "choices": ["Paradise Falls", "Crystal Ridge", "Angel Island", "Emerald Bay"],
+    "correct_choice": "A"
+  },
+  {
+    "id": "hollywood-045",
+    "type": "multiple_choice",
+    "prompt": "In Top Gun (1986), what call sign does Maverick's friend Nick Bradshaw use?",
+    "choices": ["Viper", "Iceman", "Jester", "Goose"],
+    "correct_choice": "D"
+  },
+  {
+    "id": "movie-006",
+    "type": "multiple_choice",
+    "prompt": "What does Sheikh Hosni dream of riding through the neighborhood in El Kit Kat (1991)?",
+    "choices": ["A horse", "A motorcycle", "A bicycle", "A camel"],
+    "correct_choice": "B"
+  },
+  {
+    "id": "hollywood-046",
+    "type": "multiple_choice",
+    "prompt": "In The Karate Kid (1984), which chore does Daniel have to perform on Mr. Miyagi's collection of cars?",
+    "choices": ["Rotate the tires", "Wax the cars", "Replace the spark plugs", "Change the oil"],
+    "correct_choice": "B"
+  },
+  {
+    "id": "hollywood-047",
+    "type": "multiple_choice",
+    "prompt": "In Roman Holiday (1953), Princess Ann slips away from her royal duties. What is American Joe Bradley's real job?",
+    "choices": ["Doctor", "Reporter", "Diplomat", "Photographer"],
+    "correct_choice": "B"
+  },
+  {
+    "id": "hollywood-048",
+    "type": "multiple_choice",
+    "prompt": "Which actor plays the adult Clark Kent opposite Margot Kidder's Lois Lane in Superman (1978)?",
+    "choices": ["Christopher Reeve", "Terence Stamp", "Marlon Brando", "Gene Hackman"],
+    "correct_choice": "A"
+  },
+  {
+    "id": "hollywood-049",
+    "type": "multiple_choice",
+    "prompt": "In Toy Story (1995), what name is written on the sole of Woody's boot?",
+    "choices": ["Al", "Andy", "Bonnie", "Sid"],
+    "correct_choice": "B"
+  },
+  {
+    "id": "hollywood-050",
+    "type": "multiple_choice",
+    "prompt": "In Enchanted (2007), Giselle steps out of the animated kingdom of Andalasia and into which real city?",
+    "choices": ["San Francisco", "Chicago", "New York City", "Los Angeles"],
+    "correct_choice": "C"
+  },
+  {
+    "id": "hollywood-051",
+    "type": "multiple_choice",
+    "prompt": "In Some Like It Hot (1959), Joe plays saxophone. What instrument does his fellow fugitive Jerry play in the band?",
+    "choices": ["Clarinet", "Double bass", "Trumpet", "Trombone"],
+    "correct_choice": "B"
+  },
+  {
+    "id": "hollywood-052",
+    "type": "multiple_choice",
+    "prompt": "In Beauty and the Beast (1991), the castle staff are under a spell. What kind of object has Lumière become?",
+    "choices": ["A coat rack", "A clock", "A candelabrum", "A teapot"],
+    "correct_choice": "C"
+  },
+  {
+    "id": "hollywood-053",
+    "type": "multiple_choice",
+    "prompt": "How does Remy steer Linguini's movements while hidden under his chef's hat in Ratatouille (2007)?",
+    "choices": ["He taps a code on his forehead", "He whispers into an earpiece", "He tugs on his collar", "He pulls Linguini's hair"],
+    "correct_choice": "D"
+  },
+  {
+    "id": "movie-007",
+    "type": "multiple_choice",
+    "prompt": "In Africano (2001), Badr travels abroad after his uncle dies. In which country does he find the safari park?",
+    "choices": ["Kenya", "Tanzania", "South Africa", "Zimbabwe"],
+    "correct_choice": "C"
+  },
+  {
+    "id": "hollywood-054",
+    "type": "multiple_choice",
+    "prompt": "In Alien (1979), what is the name of the commercial spacecraft on which Ripley serves?",
+    "choices": ["Event Horizon", "Discovery One", "Sulaco", "Nostromo"],
+    "correct_choice": "D"
+  },
+  {
+    "id": "hollywood-055",
+    "type": "multiple_choice",
+    "prompt": "David thinks he's playing a game in WarGames (1983). What system has he actually connected to?",
+    "choices": ["A military supercomputer", "A bank server", "A weather satellite", "A telephone exchange"],
+    "correct_choice": "A"
+  },
+  {
+    "id": "hollywood-056",
+    "type": "multiple_choice",
+    "prompt": "Jefferson Smith holds the floor for hours in Mr. Smith Goes to Washington (1939). In which chamber does he speak?",
+    "choices": ["A state assembly", "The House of Representatives", "The U.S. Senate", "The Supreme Court"],
+    "correct_choice": "C"
+  },
+  {
+    "id": "hollywood-057",
+    "type": "multiple_choice",
+    "prompt": "The con artists in The Sting (1973) build a fake betting parlor. Which sport are their customers wagering on?",
+    "choices": ["Greyhound racing", "Horse racing", "Baseball", "Boxing"],
+    "correct_choice": "B"
+  },
+  {
+    "id": "hollywood-058",
+    "type": "multiple_choice",
+    "prompt": "Which 2003 comedy has Jamie Lee Curtis and Lindsay Lohan playing a mother and daughter who wake up in each other's bodies?",
+    "choices": ["Freaky Friday", "13 Going on 30", "The Parent Trap", "The Princess Diaries"],
+    "correct_choice": "A"
+  },
+  {
+    "id": "hollywood-059",
+    "type": "multiple_choice",
+    "prompt": "What does Iowa farmer Ray Kinsella build in his cornfield in Field of Dreams (1989)?",
+    "choices": ["A baseball diamond", "A racetrack", "A drive-in theater", "A football field"],
+    "correct_choice": "A"
+  },
+  {
+    "id": "hollywood-060",
+    "type": "multiple_choice",
+    "prompt": "The researchers in Twister (1996) want a tornado to pick up their instrument pack. What do they call it?",
+    "choices": ["Wendy", "Dorothy", "Alice", "Matilda"],
+    "correct_choice": "B"
+  },
+  {
+    "id": "movie-008",
+    "type": "multiple_choice",
+    "prompt": "Which actor plays Ibrahim, the fugitive who takes shelter with a family in Fi Baytena Ragol (A Man in Our House, 1961)?",
+    "choices": ["Omar Sharif", "Rushdy Abaza", "Ahmed Mazhar", "Farid Shawky"],
+    "correct_choice": "A"
+  },
+  {
+    "id": "hollywood-061",
+    "type": "multiple_choice",
+    "prompt": "In The Manchurian Candidate (1962), which playing card is used to trigger Raymond Shaw's conditioning?",
+    "choices": ["Jack of clubs", "King of hearts", "Queen of diamonds", "Ace of spades"],
+    "correct_choice": "C"
+  },
+  {
+    "id": "hollywood-062",
+    "type": "multiple_choice",
+    "prompt": "In The Princess and the Frog (2009), what business does Tiana want to open in New Orleans?",
+    "choices": ["A jazz club", "A dress shop", "A restaurant", "A flower shop"],
+    "correct_choice": "C"
+  },
+  {
+    "id": "hollywood-063",
+    "type": "multiple_choice",
+    "prompt": "Ponyboy tells the story of the rival Greasers and Socs in The Outsiders (1983). Who wrote the novel?",
+    "choices": ["S.E. Hinton", "Judy Blume", "Robert Cormier", "Beverly Cleary"],
+    "correct_choice": "A"
+  },
+  {
+    "id": "hollywood-064",
+    "type": "multiple_choice",
+    "prompt": "What is Neo's surname in his everyday life as a software programmer in The Matrix (1999)?",
+    "choices": ["Reeves", "Reese", "Anderson", "Smith"],
+    "correct_choice": "C"
+  },
+  {
+    "id": "hollywood-065",
+    "type": "multiple_choice",
+    "prompt": "Blanche DuBois comes to stay with her sister Stella in A Streetcar Named Desire (1951). In which city?",
+    "choices": ["Charleston", "New Orleans", "Savannah", "Memphis"],
+    "correct_choice": "B"
+  },
+  {
+    "id": "hollywood-066",
+    "type": "multiple_choice",
+    "prompt": "In The Fugitive (1993), what does Richard Kimble say is distinctive about the man who killed his wife?",
+    "choices": ["He has a facial tattoo", "He walks with a cane", "He has a prosthetic arm", "He wears an eye patch"],
+    "correct_choice": "C"
+  },
+  {
+    "id": "hollywood-067",
+    "type": "multiple_choice",
+    "prompt": "In School of Rock (2003), which actor plays Dewey Finn, the substitute teacher who turns his class into a band?",
+    "choices": ["Will Ferrell", "Ben Stiller", "Owen Wilson", "Jack Black"],
+    "correct_choice": "D"
+  },
+  {
+    "id": "hollywood-068",
+    "type": "multiple_choice",
+    "prompt": "In which 1960 comedy does C.C. Baxter let company executives use his home in the hope of getting promoted?",
+    "choices": ["The Apartment", "Pillow Talk", "Sabrina", "Some Like It Hot"],
+    "correct_choice": "A"
+  },
+  {
+    "id": "movie-009",
+    "type": "multiple_choice",
+    "prompt": "In Merati Modir Aam (1966), Salah Zulfikar's character finds himself working for his wife. Which actress plays his new boss?",
+    "choices": ["Shadia", "Hind Rostom", "Faten Hamama", "Lobna Abdel Aziz"],
+    "correct_choice": "A"
+  },
+  {
+    "id": "hollywood-069",
+    "type": "multiple_choice",
+    "prompt": "In E.T. the Extra-Terrestrial (1982), what kind of candy does Elliott use to lure his visitor out of hiding?",
+    "choices": ["Skittles", "M&M's", "Reese's Pieces", "Jelly Belly beans"],
+    "correct_choice": "C"
+  },
+  {
+    "id": "hollywood-070",
+    "type": "multiple_choice",
+    "prompt": "In All About Eve (1950), who plays Margo Channing, the Broadway star who takes Eve under her wing?",
+    "choices": ["Gloria Swanson", "Judy Garland", "Bette Davis", "Lauren Bacall"],
+    "correct_choice": "C"
+  },
+  {
+    "id": "hollywood-071",
+    "type": "multiple_choice",
+    "prompt": "In Forrest Gump (1994), what kind of business does Forrest start to keep a promise to Bubba?",
+    "choices": ["Lawn care", "Sporting goods", "Long-distance trucking", "Shrimp fishing"],
+    "correct_choice": "D"
+  },
+  {
+    "id": "hollywood-072",
+    "type": "multiple_choice",
+    "prompt": "Everyone calls her Baby in Dirty Dancing (1987). What is her first name?",
+    "choices": ["Francesca", "Florence", "Francine", "Frances"],
+    "correct_choice": "D"
+  },
+  {
+    "id": "hollywood-073",
+    "type": "multiple_choice",
+    "prompt": "Cate Blanchett portrays which Hollywood star opposite Leonardo DiCaprio's Howard Hughes in The Aviator (2004)?",
+    "choices": ["Katharine Hepburn", "Ingrid Bergman", "Lauren Bacall", "Audrey Hepburn"],
+    "correct_choice": "A"
+  },
+  {
+    "id": "hollywood-074",
+    "type": "multiple_choice",
+    "prompt": "What job does Howard Beale hold when he begins his on-air outbursts in Network (1976)?",
+    "choices": ["News anchor", "Sportscaster", "Weather forecaster", "Game show host"],
+    "correct_choice": "A"
+  },
+  {
+    "id": "hollywood-075",
+    "type": "multiple_choice",
+    "prompt": "What keeps photographer L.B. Jefferies in his apartment as he watches his neighbors in Rear Window (1954)?",
+    "choices": ["A broken elevator", "A court order", "A snowstorm", "A broken leg"],
+    "correct_choice": "D"
+  },
+  {
+    "id": "movie-010",
+    "type": "multiple_choice",
+    "prompt": "How does Hebba bring women's stories to the public in Ehky Ya Shahrazad (Scheherazade, Tell Me a Story, 2009)?",
+    "choices": ["She writes a newspaper column", "She stages plays", "She hosts a TV talk show", "She runs a radio phone-in"],
+    "correct_choice": "C"
+  },
+  {
+    "id": "hollywood-076",
+    "type": "multiple_choice",
+    "prompt": "What does Mary Poppins use to float down to the Banks family home in Mary Poppins (1964)?",
+    "choices": ["A parasail", "An umbrella", "A balloon", "A kite"],
+    "correct_choice": "B"
+  },
+  {
+    "id": "hollywood-077",
+    "type": "multiple_choice",
+    "prompt": "In Mrs. Doubtfire (1993), why does Daniel Hillard disguise himself as a housekeeper?",
+    "choices": ["To win back a theater contract", "To audition for a television role", "To follow an escaped criminal", "To spend more time with his children"],
+    "correct_choice": "D"
+  },
+  {
+    "id": "hollywood-078",
+    "type": "multiple_choice",
+    "prompt": "In Coming to America (1988), Prince Akeem looks for a bride in which New York City borough?",
+    "choices": ["Brooklyn", "The Bronx", "Manhattan", "Queens"],
+    "correct_choice": "D"
+  },
+  {
+    "id": "hollywood-079",
+    "type": "multiple_choice",
+    "prompt": "In Cast Away (2000), what piece of sporting equipment becomes Chuck Noland's companion Wilson?",
+    "choices": ["A basketball", "A tennis racket", "A soccer ball", "A volleyball"],
+    "correct_choice": "D"
+  },
+  {
+    "id": "hollywood-080",
+    "type": "multiple_choice",
+    "prompt": "What do Humphrey Bogart and his fellow prospectors hope to find in the mountains in The Treasure of the Sierra Madre (1948)?",
+    "choices": ["Silver", "Diamonds", "Oil", "Gold"],
+    "correct_choice": "D"
+  },
+  {
+    "id": "hollywood-081",
+    "type": "multiple_choice",
+    "prompt": "In Edward Scissorhands (1990), what does Edward sculpt above Kim to make what looks like falling snow?",
+    "choices": ["Plaster", "Wax", "Ice", "Soap"],
+    "correct_choice": "C"
+  },
+  {
+    "id": "hollywood-082",
+    "type": "multiple_choice",
+    "prompt": "In Miss Congeniality (2000), what is Gracie Hart's real occupation when she enters a beauty pageant undercover?",
+    "choices": ["Police sketch artist", "FBI agent", "Fashion journalist", "Diplomatic interpreter"],
+    "correct_choice": "B"
+  },
+  {
+    "id": "hollywood-083",
+    "type": "multiple_choice",
+    "prompt": "Who delivers the opening speech in front of a giant American flag as the title character in Patton (1970)?",
+    "choices": ["Robert Duvall", "Burt Lancaster", "George C. Scott", "Lee Marvin"],
+    "correct_choice": "C"
+  },
+  {
+    "id": "movie-011",
+    "type": "multiple_choice",
+    "prompt": "Which Egyptian comedy from 2000 follows Salah as he takes over his father Ashour's school?",
+    "choices": ["Zaki Chan", "El Nazer", "Africano", "Keda Reda"],
+    "correct_choice": "B"
+  },
+  {
+    "id": "hollywood-084",
+    "type": "multiple_choice",
+    "prompt": "Who plays the outlaw who takes on Prince John in The Adventures of Robin Hood (1938)?",
+    "choices": ["Douglas Fairbanks", "Errol Flynn", "Tyrone Power", "Basil Rathbone"],
+    "correct_choice": "B"
+  },
+  {
+    "id": "hollywood-085",
+    "type": "multiple_choice",
+    "prompt": "Which 1985 comedy brings a wrestler, a rebel, a popular girl, a loner and a straight-A student together for Saturday detention?",
+    "choices": ["Pretty in Pink", "Some Kind of Wonderful", "Ferris Bueller's Day Off", "The Breakfast Club"],
+    "correct_choice": "D"
+  },
+  {
+    "id": "hollywood-086",
+    "type": "multiple_choice",
+    "prompt": "What is the name of the O'Hara family plantation in Gone with the Wind (1939)?",
+    "choices": ["Twelve Oaks", "Tara", "Monticello", "Belle Reve"],
+    "correct_choice": "B"
+  },
+  {
+    "id": "hollywood-087",
+    "type": "multiple_choice",
+    "prompt": "What does Hogarth's enormous new friend like to eat in The Iron Giant (1999)?",
+    "choices": ["Scrap metal", "Coal", "Rock salt", "Tree bark"],
+    "correct_choice": "A"
+  },
+  {
+    "id": "hollywood-088",
+    "type": "multiple_choice",
+    "prompt": "In Star Wars (1977), which droid carries Princess Leia's recorded message for Obi-Wan Kenobi?",
+    "choices": ["IG-88", "R5-D4", "C-3PO", "R2-D2"],
+    "correct_choice": "D"
+  },
+  {
+    "id": "hollywood-089",
+    "type": "multiple_choice",
+    "prompt": "In The Color Purple (1985), who plays the adult Celie opposite Oprah Winfrey's Sofia?",
+    "choices": ["Whoopi Goldberg", "Alfre Woodard", "Lynn Whitfield", "Angela Bassett"],
+    "correct_choice": "A"
+  },
+  {
+    "id": "hollywood-090",
+    "type": "multiple_choice",
+    "prompt": "Which actor plays Herman Boone, the new head football coach at T.C. Williams High School, in Remember the Titans (2000)?",
+    "choices": ["Samuel L. Jackson", "Laurence Fishburne", "Denzel Washington", "Morgan Freeman"],
+    "correct_choice": "C"
+  },
+  {
+    "id": "movie-012",
+    "type": "multiple_choice",
+    "prompt": "In Al-Momia (The Night of Counting the Years, 1969), where does Wannis's family get the antiquities it sells?",
+    "choices": ["From a palace storeroom", "From a sunken ship", "From a museum collection", "From ancient royal tombs"],
+    "correct_choice": "D"
+  },
+  {
+    "id": "hollywood-091",
+    "type": "multiple_choice",
+    "prompt": "In which 1998 film do the residents of Seahaven know they're on television, except for the man the cameras follow?",
+    "choices": ["The Truman Show", "Groundhog Day", "Pleasantville", "Edtv"],
+    "correct_choice": "A"
+  },
+  {
+    "id": "hollywood-092",
+    "type": "multiple_choice",
+    "prompt": "Who plays Effie White, the singer pushed out of the spotlight in Dreamgirls (2006)?",
+    "choices": ["Anika Noni Rose", "Beyoncé Knowles", "Queen Latifah", "Jennifer Hudson"],
+    "correct_choice": "D"
+  },
+  {
+    "id": "hollywood-093",
+    "type": "multiple_choice",
+    "prompt": "In Ghostbusters (1984), what building do Peter, Ray and Egon turn into their headquarters?",
+    "choices": ["A firehouse", "A train depot", "A movie theater", "A post office"],
+    "correct_choice": "A"
+  },
+  {
+    "id": "hollywood-094",
+    "type": "multiple_choice",
+    "prompt": "In Close Encounters of the Third Kind (1977), Roy Neary sculpts a shape from his mashed potatoes. Which landmark does it resemble?",
+    "choices": ["Monument Valley's Mittens", "The Grand Canyon", "Half Dome", "Devils Tower"],
+    "correct_choice": "D"
+  },
+  {
+    "id": "hollywood-095",
+    "type": "multiple_choice",
+    "prompt": "Which New York landmark does Kong climb in King Kong (1933)?",
+    "choices": ["The Brooklyn Bridge", "The Statue of Liberty", "The Empire State Building", "The Chrysler Building"],
+    "correct_choice": "C"
+  },
+  {
+    "id": "hollywood-096",
+    "type": "multiple_choice",
+    "prompt": "In Back to the Future (1985), which part of Doc Brown's DeLorean makes time travel possible?",
+    "choices": ["The catalytic converter", "The alternator", "The flux capacitor", "The distributor cap"],
+    "correct_choice": "C"
+  },
+  {
+    "id": "hollywood-097",
+    "type": "multiple_choice",
+    "prompt": "In Ghost (1990), how does Oda Mae Brown first realize that Sam Wheat's ghost is in the room?",
+    "choices": ["She sees his reflection", "She finds his handwriting", "She sees his shadow", "She hears him speak"],
+    "correct_choice": "D"
+  },
+  {
+    "id": "hollywood-098",
+    "type": "multiple_choice",
+    "prompt": "Danny Ocean brings his crew together to rob three Las Vegas casinos in Ocean's Eleven (2001). Where is the money from all three kept?",
+    "choices": ["In a shared vault", "At the city treasury", "On a riverboat", "In an armored train"],
+    "correct_choice": "A"
+  },
+  {
+    "id": "movie-013",
+    "type": "multiple_choice",
+    "prompt": "Who plays the university student who also dances at weddings in Khalli Balak Min Zouzou (1972)?",
+    "choices": ["Taheyya Kariokka", "Nadia Lutfi", "Soad Hosny", "Mervat Amin"],
+    "correct_choice": "C"
+  },
+  {
+    "id": "hollywood-099",
+    "type": "multiple_choice",
+    "prompt": "In Willy Wonka & the Chocolate Factory (1971), what does Charlie find inside a chocolate bar that admits him to the factory?",
+    "choices": ["A secret map", "A brass token", "A golden ticket", "A silver key"],
+    "correct_choice": "C"
+  },
+  {
+    "id": "hollywood-100",
+    "type": "multiple_choice",
+    "prompt": "How is the outlaw Frank Miller due to arrive in town in High Noon (1952)?",
+    "choices": ["By train", "On horseback", "By stagecoach", "On a riverboat"],
+    "correct_choice": "A"
+  },
+  {
+    "id": "hollywood-101",
+    "type": "multiple_choice",
+    "prompt": "Where is Kevin's family headed when they leave him behind in Home Alone (1990)?",
+    "choices": ["New York City", "Paris", "Rome", "London"],
+    "correct_choice": "B"
+  },
+  {
+    "id": "hollywood-102",
+    "type": "multiple_choice",
+    "prompt": "In My Big Fat Greek Wedding (2002), what household product does Toula's father Gus insist can cure just about anything?",
+    "choices": ["Windex", "Petroleum jelly", "Baking soda", "Dish soap"],
+    "correct_choice": "A"
+  },
+  {
+    "id": "hollywood-103",
+    "type": "multiple_choice",
+    "prompt": "In The Goonies (1985), whose treasure do Mikey and his friends set out to find?",
+    "choices": ["Long John Silver's", "One-Eyed Willy's", "Blackbeard's", "Captain Kidd's"],
+    "correct_choice": "B"
+  },
+  {
+    "id": "hollywood-104",
+    "type": "multiple_choice",
+    "prompt": "In The Magnificent Seven (1960), who hires the seven gunfighters to defend a village?",
+    "choices": ["Mexican farmers", "Cattle ranchers", "Railroad executives", "U.S. marshals"],
+    "correct_choice": "A"
+  },
+  {
+    "id": "hollywood-105",
+    "type": "multiple_choice",
+    "prompt": "In Singin' in the Rain (1952), whose voice secretly replaces Lina Lamont's when the studio makes a talking picture?",
+    "choices": ["R.F. Simpson's", "Don Lockwood's", "Kathy Selden's", "Cosmo Brown's"],
+    "correct_choice": "C"
+  },
+  {
+    "id": "movie-014",
+    "type": "multiple_choice",
+    "prompt": "In El Erhab Wel Kabab (1992), what paperwork brings Adel Imam's character to the Mogamma in Tahrir Square?",
+    "choices": ["A passport renewal", "A school transfer", "A building permit", "A marriage certificate"],
+    "correct_choice": "B"
+  },
+  {
+    "id": "hollywood-106",
+    "type": "multiple_choice",
+    "prompt": "On which moon does Jake Sully meet Neytiri in Avatar (2009)?",
+    "choices": ["Endor", "Europa", "Pandora", "Titan"],
+    "correct_choice": "C"
+  },
+  {
+    "id": "hollywood-107",
+    "type": "multiple_choice",
+    "prompt": "In Sister Act (1992), singer Deloris Van Cartier goes into hiding in a convent. Which group does she take charge of?",
+    "choices": ["The school orchestra", "The kitchen staff", "The novices' sewing circle", "The choir"],
+    "correct_choice": "D"
+  },
+  {
+    "id": "hollywood-108",
+    "type": "multiple_choice",
+    "prompt": "What is the name of Quint's fishing boat in Jaws (1975)?",
+    "choices": ["Marlin", "Barracuda", "Orca", "Mako"],
+    "correct_choice": "C"
+  },
+  {
+    "id": "hollywood-109",
+    "type": "multiple_choice",
+    "prompt": "Which Chicago stadium do Ferris, Sloane and Cameron visit to catch a baseball game in Ferris Bueller's Day Off (1986)?",
+    "choices": ["Soldier Field", "Comiskey Park", "Wrigley Field", "Chicago Stadium"],
+    "correct_choice": "C"
+  },
+  {
+    "id": "hollywood-110",
+    "type": "multiple_choice",
+    "prompt": "Walter Neff's knowledge of which business helps him plan his crime in Double Indemnity (1944)?",
+    "choices": ["Freight shipping", "Insurance", "Real estate", "Banking"],
+    "correct_choice": "B"
+  },
+  {
+    "id": "hollywood-111",
+    "type": "multiple_choice",
+    "prompt": "What kind of shop does Po's father, Mr. Ping, run in Kung Fu Panda (2008)?",
+    "choices": ["A pottery shop", "A shoe shop", "A tea shop", "A noodle shop"],
+    "correct_choice": "D"
+  },
+  {
+    "id": "hollywood-112",
+    "type": "multiple_choice",
+    "prompt": "In The Philadelphia Story (1940), who plays Tracy Lord, the bride whose ex-husband turns up before her wedding?",
+    "choices": ["Katharine Hepburn", "Bette Davis", "Ingrid Bergman", "Barbara Stanwyck"],
+    "correct_choice": "A"
+  },
+  {
+    "id": "hollywood-113",
+    "type": "multiple_choice",
+    "prompt": "In In the Heat of the Night (1967), Sidney Poitier plays Virgil Tibbs. What is Tibbs's job back in Philadelphia?",
+    "choices": ["Newspaper reporter", "District attorney", "Forensic pathologist", "Homicide detective"],
+    "correct_choice": "D"
+  },
+  {
+    "id": "movie-015",
+    "type": "multiple_choice",
+    "prompt": "Who wrote the novel that Marwan Hamed adapted for the screen as The Yacoubian Building (2006)?",
+    "choices": ["Ihsan Abdel Quddous", "Naguib Mahfouz", "Ibrahim Aslan", "Alaa Al Aswany"],
+    "correct_choice": "D"
+  },
+  {
+    "id": "hollywood-114",
+    "type": "multiple_choice",
+    "prompt": "In Aladdin (1992), which animal is Aladdin's companion Abu?",
+    "choices": ["A parrot", "A monkey", "A tiger", "A mongoose"],
+    "correct_choice": "B"
+  },
+  {
+    "id": "hollywood-115",
+    "type": "multiple_choice",
+    "prompt": "Cher's character Loretta falls for her fiancé's brother Ronny in Moonstruck (1987). Where does Ronny work?",
+    "choices": ["A butcher shop", "A bakery", "A flower shop", "A restaurant kitchen"],
+    "correct_choice": "B"
+  },
+  {
+    "id": "hollywood-116",
+    "type": "multiple_choice",
+    "prompt": "Which country singer plays secretary Doralee Rhodes alongside Jane Fonda and Lily Tomlin in 9 to 5 (1980)?",
+    "choices": ["Dolly Parton", "Loretta Lynn", "Tammy Wynette", "Patsy Cline"],
+    "correct_choice": "A"
+  },
+  {
+    "id": "hollywood-117",
+    "type": "multiple_choice",
+    "prompt": "In Apollo 13 (1995), who's the mission commander played by Tom Hanks?",
+    "choices": ["Jack Swigert", "Fred Haise", "Jim Lovell", "Ken Mattingly"],
+    "correct_choice": "C"
+  },
+  {
+    "id": "hollywood-118",
+    "type": "multiple_choice",
+    "prompt": "Which law school admits Elle Woods in Legally Blonde (2001)?",
+    "choices": ["Stanford", "Harvard", "Columbia", "Yale"],
+    "correct_choice": "B"
+  },
+  {
+    "id": "hollywood-119",
+    "type": "multiple_choice",
+    "prompt": "Sam Spade's visitors all have their eyes on the same prize in The Maltese Falcon (1941). What is it?",
+    "choices": ["A pocket watch", "A statuette", "A dagger", "A jeweled brooch"],
+    "correct_choice": "B"
+  },
+  {
+    "id": "hollywood-120",
+    "type": "multiple_choice",
+    "prompt": "In the final scene of Planet of the Apes (1968), which landmark tells Taylor where he really is?",
+    "choices": ["The Eiffel Tower", "The Golden Gate Bridge", "The Statue of Liberty", "The Sphinx"],
+    "correct_choice": "C"
+  },
+  {
+    "id": "movie-016",
+    "type": "multiple_choice",
+    "prompt": "When his father's business faces auction in Sawwaq El Autobis (The Bus Driver, 1982), what is Hassan trying to save?",
+    "choices": ["A carpentry workshop", "A taxi garage", "A print shop", "A bakery"],
+    "correct_choice": "A"
+  },
+  {
+    "id": "hollywood-121",
+    "type": "multiple_choice",
+    "prompt": "In Lady and the Tramp (1955), what food brings the two dogs nose to nose outside Tony's restaurant?",
+    "choices": ["A breadstick", "A string of sausages", "A slice of pizza", "Spaghetti"],
+    "correct_choice": "D"
+  },
+  {
+    "id": "hollywood-122",
+    "type": "multiple_choice",
+    "prompt": "In Blade Runner (1982), what term do the authorities use for the artificial humans Deckard hunts?",
+    "choices": ["Synthetics", "Replicants", "Duplicates", "Constructs"],
+    "correct_choice": "B"
+  },
+  {
+    "id": "hollywood-123",
+    "type": "multiple_choice",
+    "prompt": "Which Jane Austen novel inspired Cher's matchmaking adventures in Clueless (1995)?",
+    "choices": ["Emma", "Mansfield Park", "Persuasion", "Pride and Prejudice"],
+    "correct_choice": "A"
+  },
+  {
+    "id": "hollywood-124",
+    "type": "multiple_choice",
+    "prompt": "Private eye Jake Gittes follows a trail of corruption in Chinatown (1974). Which Los Angeles utility is at its center?",
+    "choices": ["Electricity", "Water", "Natural gas", "Telephone service"],
+    "correct_choice": "B"
+  },
+  {
+    "id": "hollywood-125",
+    "type": "multiple_choice",
+    "prompt": "Which member of the Parr family can create protective force fields in The Incredibles (2004)?",
+    "choices": ["Dash", "Violet", "Bob", "Helen"],
+    "correct_choice": "B"
+  },
+  {
+    "id": "hollywood-126",
+    "type": "multiple_choice",
+    "prompt": "In The Wizard of Oz (1939), what does the Wizard give the Scarecrow as proof that he has a brain?",
+    "choices": ["A diploma", "A pair of spectacles", "A medal", "A pocket watch"],
+    "correct_choice": "A"
+  },
+  {
+    "id": "hollywood-127",
+    "type": "multiple_choice",
+    "prompt": "What is the name of Danny and Sandy's high school in Grease (1978)?",
+    "choices": ["Shermer High", "Ridgemont High", "Hill Valley High", "Rydell High"],
+    "correct_choice": "D"
+  },
+  {
+    "id": "hollywood-128",
+    "type": "multiple_choice",
+    "prompt": "How does Jack Dawson get his ticket aboard the ship in Titanic (1997)?",
+    "choices": ["He trades a portrait for it", "He wins it at poker", "He earns it working at the docks", "His brother sends it to him"],
+    "correct_choice": "B"
+  },
+  {
+    "id": "movie-017",
+    "type": "multiple_choice",
+    "prompt": "In El Keif (1985), singer Gamal has a brother named Salah, played by Yehia El Fakharany. What is Salah's profession?",
+    "choices": ["Lawyer", "Chemist", "Journalist", "Accountant"],
+    "correct_choice": "B"
+  },
+  {
+    "id": "hollywood-129",
+    "type": "multiple_choice",
+    "prompt": "What is the name of the fashion magazine edited by Miranda Priestly in The Devil Wears Prada (2006)?",
+    "choices": ["Runway", "Mode", "Vogue", "Panache"],
+    "correct_choice": "A"
+  },
+  {
+    "id": "hollywood-130",
+    "type": "multiple_choice",
+    "prompt": "Which Egyptian city do Indiana Jones and Marion visit after leaving Nepal in Raiders of the Lost Ark (1981)?",
+    "choices": ["Cairo", "Aswan", "Alexandria", "Luxor"],
+    "correct_choice": "A"
+  },
+  {
+    "id": "hollywood-131",
+    "type": "multiple_choice",
+    "prompt": "When both pilots fall ill in Airplane! (1980), what is unusual about Otto, the plane's autopilot?",
+    "choices": ["He is made of ice", "He is a hand puppet", "He is a wind-up toy", "He is inflatable"],
+    "correct_choice": "D"
+  },
+  {
+    "id": "hollywood-132",
+    "type": "multiple_choice",
+    "prompt": "Which country do Butch and Sundance flee to in Butch Cassidy and the Sundance Kid (1969)?",
+    "choices": ["Argentina", "Mexico", "Brazil", "Bolivia"],
+    "correct_choice": "D"
+  },
+  {
+    "id": "hollywood-133",
+    "type": "multiple_choice",
+    "prompt": "In Night at the Museum (2006), what job does Larry Daley take at the American Museum of Natural History?",
+    "choices": ["Archivist", "Night guard", "Tour guide", "Fossil restorer"],
+    "correct_choice": "B"
+  },
+  {
+    "id": "hollywood-134",
+    "type": "multiple_choice",
+    "prompt": "In It's a Wonderful Life (1946), what does Clarence hope to earn by helping George Bailey?",
+    "choices": ["A place in the choir", "A second guardian angel", "A day as a mortal", "His wings"],
+    "correct_choice": "D"
+  },
+  {
+    "id": "hollywood-135",
+    "type": "multiple_choice",
+    "prompt": "Flik thinks he's recruited warriors to defend his ant colony in A Bug's Life (1998). What do his recruits actually do for a living?",
+    "choices": ["Perform in a circus", "Deliver the mail", "Repair clocks", "Work in a flea market"],
+    "correct_choice": "A"
+  },
+  {
+    "id": "movie-018",
+    "type": "multiple_choice",
+    "prompt": "Nagwa comes to Cairo on a school trip in Fi Sha'et Masr El Gedida (In the Heliopolis Flat, 2007). Who is she hoping to find?",
+    "choices": ["Her childhood neighbor", "Her older sister", "Her first music teacher", "Her former headmistress"],
+    "correct_choice": "C"
+  },
+  {
+    "id": "hollywood-136",
+    "type": "multiple_choice",
+    "prompt": "In WALL-E (2008), what does WALL-E use as a pot for the little green plant he finds on Earth?",
+    "choices": ["A soda can", "A toy truck", "An old boot", "A cracked teapot"],
+    "correct_choice": "C"
+  },
+  {
+    "id": "hollywood-137",
+    "type": "multiple_choice",
+    "prompt": "In Disney's Mulan (1998), whose place does Mulan take when the army calls up a man from each family?",
+    "choices": ["Her cousin's", "Her brother's", "Her uncle's", "Her father's"],
+    "correct_choice": "D"
+  },
+  {
+    "id": "hollywood-138",
+    "type": "multiple_choice",
+    "prompt": "Before her evening dance performances in Flashdance (1983), what work does Alex do at a Pittsburgh steel mill?",
+    "choices": ["Inspecting boilers", "Bookkeeping", "Driving a crane", "Welding"],
+    "correct_choice": "D"
+  },
+  {
+    "id": "hollywood-139",
+    "type": "multiple_choice",
+    "prompt": "Who offers Rocky Balboa a shot at the heavyweight title in Rocky (1976)?",
+    "choices": ["Apollo Creed", "Mickey Goldmill", "Ivan Drago", "Clubber Lang"],
+    "correct_choice": "A"
+  },
+  {
+    "id": "hollywood-140",
+    "type": "multiple_choice",
+    "prompt": "In Bringing Up Baby (1938), Susan promises to help a paleontologist. What kind of animal is Baby?",
+    "choices": ["A leopard", "A lion", "A chimpanzee", "A cheetah"],
+    "correct_choice": "A"
+  },
+  {
+    "id": "hollywood-141",
+    "type": "multiple_choice",
+    "prompt": "What does Shrek want Lord Farquaad to give him back in Shrek (2001)?",
+    "choices": ["His castle", "His crown", "His swamp", "His horse"],
+    "correct_choice": "C"
+  },
+  {
+    "id": "hollywood-142",
+    "type": "multiple_choice",
+    "prompt": "In The Lion King (1994), how is Scar related to Simba?",
+    "choices": ["He is his grandfather", "He is his brother", "He is his uncle", "He is his cousin"],
+    "correct_choice": "C"
+  },
+  {
+    "id": "hollywood-143",
+    "type": "multiple_choice",
+    "prompt": "What name does Westley inherit from the pirate who captured him in The Princess Bride (1987)?",
+    "choices": ["Captain Blood", "The Dread Pirate Roberts", "The Crimson Corsair", "Black Bart"],
+    "correct_choice": "B"
+  },
+  {
+    "id": "movie-019",
+    "type": "multiple_choice",
+    "prompt": "What does Durriya spend years trying to obtain in court in Urid Hallan (I Want a Solution, 1975)?",
+    "choices": ["A divorce", "An inheritance", "A business license", "A title deed"],
+    "correct_choice": "A"
+  },
+  {
+    "id": "hollywood-144",
+    "type": "multiple_choice",
+    "prompt": "In Snow White and the Seven Dwarfs (1937), what do the dwarfs dig out of the mine?",
+    "choices": ["Iron ore", "Rock salt", "Gemstones", "Coal"],
+    "correct_choice": "C"
+  },
+  {
+    "id": "hollywood-145",
+    "type": "multiple_choice",
+    "prompt": "What does the crew of the submarine Proteus explore after being shrunk to microscopic size in Fantastic Voyage (1966)?",
+    "choices": ["Through a plant stem", "Inside a human body", "Beneath a polar ice cap", "Inside a computer"],
+    "correct_choice": "B"
+  },
+  {
+    "id": "hollywood-146",
+    "type": "multiple_choice",
+    "prompt": "In Pirates of the Caribbean: The Curse of the Black Pearl (2003), what reveals the skeletal forms of Barbossa and his crew?",
+    "choices": ["Firelight", "Sunrise", "Moonlight", "Seawater"],
+    "correct_choice": "C"
+  },
+  {
+    "id": "hollywood-147",
+    "type": "multiple_choice",
+    "prompt": "In The Sound of Music (1965), what does Maria turn into play clothes for the von Trapp children?",
+    "choices": ["Tablecloths", "Old uniforms", "Curtains", "Flour sacks"],
+    "correct_choice": "C"
+  },
+  {
+    "id": "hollywood-148",
+    "type": "multiple_choice",
+    "prompt": "What material allows the T-1000 to change shape in Terminator 2: Judgment Day (1991)?",
+    "choices": ["Carbon fiber", "Mercury-filled glass", "Magnetic clay", "Liquid metal"],
+    "correct_choice": "D"
+  },
+  {
+    "id": "hollywood-149",
+    "type": "multiple_choice",
+    "prompt": "Axel Foley heads to California in Beverly Hills Cop (1984). Which city's police department employs him?",
+    "choices": ["Philadelphia", "Detroit", "Chicago", "Cleveland"],
+    "correct_choice": "B"
+  },
+  {
+    "id": "hollywood-150",
+    "type": "multiple_choice",
+    "prompt": "Terry Malloy works on the docks in On the Waterfront (1954). Which sport did he once hope to make his career?",
+    "choices": ["Baseball", "Rowing", "Boxing", "Wrestling"],
+    "correct_choice": "C"
+  },
+  {
+    "id": "movie-020",
+    "type": "multiple_choice",
+    "prompt": "In which 2007 comedy does Ahmed Helmy play Bibo, Semsem and El Prince, three brothers who share one identity?",
+    "choices": ["Mido Mashakel", "Zarf Tarek", "Matab Senaei", "Keda Reda"],
+    "correct_choice": "D"
+  }
+]

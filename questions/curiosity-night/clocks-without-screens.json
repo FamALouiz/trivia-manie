@@ -1,0 +1,142 @@
+[
+  {
+    "id": "clock-001",
+    "type": "multiple_choice",
+    "prompt": "On a garden sundial, what job does the part called the gnomon do?",
+    "choices": ["It casts the shadow", "It points out the season in writing", "It levels the base", "It labels the hours"],
+    "correct_choice": "A"
+  },
+  {
+    "id": "clock-002",
+    "type": "multiple_choice",
+    "prompt": "A museum label calls a bowl with hour marks a clepsydra. What would its owner have put in it to tell time?",
+    "choices": ["Sand", "Water", "Iron filings", "Oil paint"],
+    "correct_choice": "B"
+  },
+  {
+    "id": "clock-003",
+    "type": "multiple_choice",
+    "prompt": "A striped candle doubles as a clock. What tells its owner that another interval has passed?",
+    "choices": ["The candle has grown wider", "The flame has changed color", "The wick has curled into a loop", "The wax has burned down to a mark"],
+    "correct_choice": "D"
+  },
+  {
+    "id": "clock-004",
+    "type": "multiple_choice",
+    "prompt": "An old sailing ship's crew starts a sandglass and lets a knotted line run over the stern. What are they trying to measure?",
+    "choices": ["The depth below the keel", "The height of the swell", "The ship's speed", "The length of the hull"],
+    "correct_choice": "C"
+  },
+  {
+    "id": "clock-005",
+    "type": "multiple_choice",
+    "prompt": "Winding an old pocket watch tightens which part to store the energy it needs?",
+    "choices": ["The mainspring", "The dial", "The minute hand", "The crystal"],
+    "correct_choice": "A"
+  },
+  {
+    "id": "clock-006",
+    "type": "multiple_choice",
+    "prompt": "A mechanical clock has an escapement. What would you see it doing through a glass back?",
+    "choices": ["Releasing gear teeth one step at a time", "Lifting the weights back to the top", "Sliding the hands off their spindles", "Turning the entire dial once an hour"],
+    "correct_choice": "A"
+  },
+  {
+    "id": "clock-007",
+    "type": "multiple_choice",
+    "prompt": "A clockmaker shortens the working length of a simple pendulum. How does that change its swing?",
+    "choices": ["Each swing takes more time", "Every other swing stops", "The swing period stays the same", "Each swing takes less time"],
+    "correct_choice": "D"
+  },
+  {
+    "id": "clock-008",
+    "type": "multiple_choice",
+    "prompt": "A clock dealer points out a longcase clock standing on the floor. What is its familiar household nickname?",
+    "choices": ["Grandfather clock", "Lantern clock", "Carriage clock", "Mantel clock"],
+    "correct_choice": "A"
+  },
+  {
+    "id": "clock-009",
+    "type": "multiple_choice",
+    "prompt": "In a traditional mechanical cuckoo clock, what makes the birdcall?",
+    "choices": ["Metal teeth plucked by the bird's beak", "A stylus playing a tiny record", "Small bellows blowing air through pipes", "Two bells striking each other"],
+    "correct_choice": "C"
+  },
+  {
+    "id": "clock-010",
+    "type": "multiple_choice",
+    "prompt": "Inside a quartz wristwatch, what is the quartz crystal doing?",
+    "choices": ["Melting at a steady rate", "Vibrating at a regular frequency", "Slowly unwinding like a spring", "Turning to follow magnetic north"],
+    "correct_choice": "B"
+  },
+  {
+    "id": "clock-011",
+    "type": "multiple_choice",
+    "prompt": "A navigator carries a marine chronometer set to the time at a reference port. Comparing that with local solar time helps find which coordinate?",
+    "choices": ["Latitude", "Depth", "Longitude", "Altitude"],
+    "correct_choice": "C"
+  },
+  {
+    "id": "clock-012",
+    "type": "multiple_choice",
+    "prompt": "Sailors on the Thames once watched a red ball drop at Greenwich Observatory. What were they checking?",
+    "choices": ["The depth below the keel", "Their timekeepers", "The wind direction", "The height of the tide"],
+    "correct_choice": "B"
+  },
+  {
+    "id": "clock-013",
+    "type": "multiple_choice",
+    "prompt": "When the hour strikes in London's Elizabeth Tower, which part is nicknamed Big Ben?",
+    "choices": ["The largest dial", "The great bell", "The pendulum", "The longest hand"],
+    "correct_choice": "B"
+  },
+  {
+    "id": "clock-014",
+    "type": "multiple_choice",
+    "prompt": "An ordinary twelve-hour clock and a twenty-four-hour dial both show hours with one hand. How often does the hour hand on the twenty-four-hour dial go all the way around?",
+    "choices": ["Four times a day", "Once a day", "Once every two days", "Twice a day"],
+    "correct_choice": "B"
+  },
+  {
+    "id": "clock-015",
+    "type": "multiple_choice",
+    "prompt": "An old clock face shows IIII where a schoolbook would print IV. Which hour sits at that spot?",
+    "choices": ["Four", "Six", "Eleven", "Nine"],
+    "correct_choice": "A"
+  },
+  {
+    "id": "clock-016",
+    "type": "multiple_choice",
+    "prompt": "What keeps an automatic mechanical watch wound while its owner goes about the day?",
+    "choices": ["A spring tightened by daylight", "A wheel driven by changes in air pressure", "A wire warmed by the wearer's skin", "A rotor moved by the wearer's wrist"],
+    "correct_choice": "D"
+  },
+  {
+    "id": "clock-017",
+    "type": "multiple_choice",
+    "prompt": "A watch has pushers that let you start, stop and reset a stopwatch hand. Which feature have you found?",
+    "choices": ["A moon-phase display", "A minute repeater", "A chronograph", "A date window"],
+    "correct_choice": "C"
+  },
+  {
+    "id": "clock-018",
+    "type": "multiple_choice",
+    "prompt": "It is exactly 3 o'clock on a standard clock face. What is the smaller angle between the hour and minute hands?",
+    "choices": ["120 degrees", "30 degrees", "60 degrees", "90 degrees"],
+    "correct_choice": "D"
+  },
+  {
+    "id": "clock-019",
+    "type": "multiple_choice",
+    "prompt": "A clock takes eight seconds from the first of five chimes to the last. At the same steady pace, how long from the first of six chimes to the last?",
+    "choices": ["Twelve seconds", "Fourteen seconds", "Ten seconds", "Nine seconds"],
+    "correct_choice": "C"
+  },
+  {
+    "id": "clock-020",
+    "type": "multiple_choice",
+    "prompt": "A watchmaker promises that the small moon in the dial follows the lunar phases. Which change should the display show over roughly a month?",
+    "choices": ["The Moon crossing each time zone once", "One sunrise and sunset", "Winter turning into summer", "New moon to full moon and back"],
+    "correct_choice": "D"
+  }
+]

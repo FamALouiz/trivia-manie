@@ -1,0 +1,142 @@
+[
+  {
+    "id": "sport-001",
+    "type": "multiple_choice",
+    "prompt": "In football (soccer), one player scores three goals in a match. What's that called?",
+    "choices": ["A hat-trick", "A clean sheet", "A treble", "A brace"],
+    "correct_choice": "A"
+  },
+  {
+    "id": "sport-002",
+    "type": "multiple_choice",
+    "prompt": "In padel, a shot bounces once on your side, then hits your back glass. What can you do?",
+    "choices": ["Claim the point", "Return it before the next bounce", "Ask to replay the point", "Let it bounce once more"],
+    "correct_choice": "B"
+  },
+  {
+    "id": "sport-003",
+    "type": "multiple_choice",
+    "prompt": "A table tennis game reaches 10–10. What lead does a player need to win?",
+    "choices": ["One point", "Three points", "Four points", "Two points"],
+    "correct_choice": "D"
+  },
+  {
+    "id": "sport-004",
+    "type": "multiple_choice",
+    "prompt": "A basketball player scores with both feet just inside the three-point line. What is the basket worth?",
+    "choices": ["One point", "Three points", "Two points", "Four points"],
+    "correct_choice": "C"
+  },
+  {
+    "id": "sport-005",
+    "type": "multiple_choice",
+    "prompt": "In tennis, what does the umpire call when the score reaches 40–40?",
+    "choices": ["Love", "Advantage", "Deuce", "Break point"],
+    "correct_choice": "C"
+  },
+  {
+    "id": "sport-006",
+    "type": "multiple_choice",
+    "prompt": "In football, a defender sends the ball over their own goal line, wide of the goal. What's the restart?",
+    "choices": ["A corner kick", "A goal kick", "A throw-in", "An indirect free kick"],
+    "correct_choice": "A"
+  },
+  {
+    "id": "sport-007",
+    "type": "multiple_choice",
+    "prompt": "From the back of a badminton court, you play softly to land just beyond the net. Which shot is that?",
+    "choices": ["A clear", "A smash", "A drop shot", "A drive"],
+    "correct_choice": "C"
+  },
+  {
+    "id": "sport-008",
+    "type": "multiple_choice",
+    "prompt": "In indoor volleyball, which specialist wears a different-colored jersey from their teammates?",
+    "choices": ["The setter", "The captain", "The middle blocker", "The libero"],
+    "correct_choice": "D"
+  },
+  {
+    "id": "sport-009",
+    "type": "multiple_choice",
+    "prompt": "A golfer finishes a par-four hole in three strokes. What goes on the scorecard?",
+    "choices": ["Eagle", "Birdie", "Bogey", "Par"],
+    "correct_choice": "B"
+  },
+  {
+    "id": "sport-010",
+    "type": "multiple_choice",
+    "prompt": "An otherwise legal table tennis serve clips the net and lands correctly. What's the call?",
+    "choices": ["Point to the receiver", "Point to the server", "Switch servers", "Replay the serve"],
+    "correct_choice": "D"
+  },
+  {
+    "id": "sport-011",
+    "type": "multiple_choice",
+    "prompt": "In cricket, a batter hits the ball over the boundary without a bounce. How many runs from the hit?",
+    "choices": ["Four", "Three", "Six", "Five"],
+    "correct_choice": "C"
+  },
+  {
+    "id": "sport-012",
+    "type": "multiple_choice",
+    "prompt": "Which surface gives the French Open tennis court its rusty orange color?",
+    "choices": ["Grass", "Clay", "Rubber", "Acrylic"],
+    "correct_choice": "B"
+  },
+  {
+    "id": "sport-013",
+    "type": "multiple_choice",
+    "prompt": "In a padel serve, what does the server do with the ball before striking it?",
+    "choices": ["Toss it above the head", "Bounce it on the ground", "Tap it against the glass", "Balance it on the racket"],
+    "correct_choice": "B"
+  },
+  {
+    "id": "sport-014",
+    "type": "multiple_choice",
+    "prompt": "A keeper picks up a teammate's deliberate kick in their own penalty area. What do the opponents get?",
+    "choices": ["An indirect free kick", "A penalty kick", "A corner kick", "A dropped ball"],
+    "correct_choice": "A"
+  },
+  {
+    "id": "sport-015",
+    "type": "multiple_choice",
+    "prompt": "Which swimming stroke starts an Olympic race with the swimmers already in the water?",
+    "choices": ["Freestyle", "Butterfly", "Backstroke", "Breaststroke"],
+    "correct_choice": "C"
+  },
+  {
+    "id": "sport-016",
+    "type": "multiple_choice",
+    "prompt": "In rugby union, grounding the ball in the opponents' in-goal area can score what?",
+    "choices": ["A try", "A conversion", "A drop goal", "A penalty goal"],
+    "correct_choice": "A"
+  },
+  {
+    "id": "sport-017",
+    "type": "multiple_choice",
+    "prompt": "In a squash rally, your shot hits the tin low on the front wall. What happens?",
+    "choices": ["You lose the rally", "You replay the rally", "You get a second shot", "You win the rally"],
+    "correct_choice": "A"
+  },
+  {
+    "id": "sport-018",
+    "type": "multiple_choice",
+    "prompt": "Which athletics relay keeps each runner in their own lane for the entire race?",
+    "choices": ["4 × 400 m outdoors", "4 × 800 m", "4 × 1500 m", "4 × 100 m"],
+    "correct_choice": "D"
+  },
+  {
+    "id": "sport-019",
+    "type": "multiple_choice",
+    "prompt": "What does the chequered flag tell a Formula One driver at the end of a race?",
+    "choices": ["The track is slippery", "The race has finished", "Overtaking is forbidden", "The safety car is out"],
+    "correct_choice": "B"
+  },
+  {
+    "id": "sport-020",
+    "type": "multiple_choice",
+    "prompt": "In indoor handball, what is the standard distance for a penalty throw?",
+    "choices": ["Six metres", "Nine metres", "Eleven metres", "Seven metres"],
+    "correct_choice": "D"
+  }
+]

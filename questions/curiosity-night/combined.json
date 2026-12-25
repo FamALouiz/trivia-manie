@@ -1,0 +1,1122 @@
+[
+  {
+    "id": "coptic-001",
+    "type": "multiple_choice",
+    "prompt": "Which evangelist does Coptic Orthodox tradition honor as the founder of the church in Alexandria?",
+    "choices": ["Saint John", "Saint Mark", "Saint Matthew", "Saint Luke"],
+    "correct_choice": "B"
+  },
+  {
+    "id": "coptic-002",
+    "type": "multiple_choice",
+    "prompt": "In the Coptic account of Saint Mark meeting Anianus, what did Mark need Anianus to mend?",
+    "choices": ["A tent", "A water jar", "A sandal", "A fishing net"],
+    "correct_choice": "C"
+  },
+  {
+    "id": "coptic-003",
+    "type": "multiple_choice",
+    "prompt": "A reader who knows Greek recognizes most of the letters in a Coptic manuscript. Which language is Coptic a late stage of?",
+    "choices": ["Aramaic", "Egyptian", "Hebrew", "Latin"],
+    "correct_choice": "B"
+  },
+  {
+    "id": "coptic-004",
+    "type": "multiple_choice",
+    "prompt": "A Coptic Christian opens the Agpeya at sunset. What is the book organized around?",
+    "choices": ["Feasts of individual saints", "Books of the prophets", "Hours of prayer", "Journeys of the apostles"],
+    "correct_choice": "C"
+  },
+  {
+    "id": "coptic-005",
+    "type": "multiple_choice",
+    "prompt": "A reader opens the Coptic Synaxarium to today's date. What might the congregation hear?",
+    "choices": ["The life of a saint commemorated that day", "The minutes of a church council", "A list of the year's movable feasts", "The order of the books of the Bible"],
+    "correct_choice": "A"
+  },
+  {
+    "id": "coptic-006",
+    "type": "multiple_choice",
+    "prompt": "What begins on the Coptic feast of Nayrouz?",
+    "choices": ["The Nativity Fast", "The Holy Fifty Days", "Holy Week", "The Coptic new year"],
+    "correct_choice": "D"
+  },
+  {
+    "id": "coptic-007",
+    "type": "multiple_choice",
+    "prompt": "Twelve Coptic months are each thirty days long. How long is the little thirteenth month in a common year?",
+    "choices": ["Three days", "Five days", "Seven days", "Ten days"],
+    "correct_choice": "B"
+  },
+  {
+    "id": "coptic-008",
+    "type": "multiple_choice",
+    "prompt": "A Coptic parish is gathering for the long nighttime praises of Kiahk. Which feast is coming into view?",
+    "choices": ["Palm Sunday", "Pentecost", "The Ascension", "The Nativity"],
+    "correct_choice": "D"
+  },
+  {
+    "id": "coptic-009",
+    "type": "multiple_choice",
+    "prompt": "At the Coptic feast of Theophany, the Gospel takes worshippers to the River Jordan. What happens to Jesus there?",
+    "choices": ["He is baptized", "He feeds the five thousand", "He washes the disciples' feet", "He calls Zacchaeus down from a tree"],
+    "correct_choice": "A"
+  },
+  {
+    "id": "coptic-010",
+    "type": "multiple_choice",
+    "prompt": "The Coptic Fast of Jonah recalls the repentance of the people of which city?",
+    "choices": ["Jericho", "Nineveh", "Bethlehem", "Damascus"],
+    "correct_choice": "B"
+  },
+  {
+    "id": "coptic-011",
+    "type": "multiple_choice",
+    "prompt": "The Coptic feast of the Entry of the Lord into Egypt remembers the Holy Family's flight from which ruler?",
+    "choices": ["Herod", "Pontius Pilate", "King Saul", "Pharaoh Ramesses II"],
+    "correct_choice": "A"
+  },
+  {
+    "id": "coptic-012",
+    "type": "multiple_choice",
+    "prompt": "On Hosanna Sunday, Coptic families often weave little crosses from what?",
+    "choices": ["Wheat stalks", "Grapevines", "Palm fronds", "Flax stems"],
+    "correct_choice": "C"
+  },
+  {
+    "id": "coptic-013",
+    "type": "multiple_choice",
+    "prompt": "Which act of Jesus do Coptic Christians remember in the rite of the basin on Covenant Thursday?",
+    "choices": ["Mending a fisherman's net", "Washing his disciples' feet", "Drawing water for a traveler", "Anointing a blind man's eyes"],
+    "correct_choice": "B"
+  },
+  {
+    "id": "coptic-014",
+    "type": "multiple_choice",
+    "prompt": "In Coptic hymns, Mary is called Theotokos. What does that title mean?",
+    "choices": ["God-bearer", "Daughter of Zion", "Morning Star", "Queen of Peace"],
+    "correct_choice": "A"
+  },
+  {
+    "id": "coptic-015",
+    "type": "multiple_choice",
+    "prompt": "What way of life did Saint Pachomius organize for monks in Egypt?",
+    "choices": ["Changing monasteries with each season", "Living alone without meeting other monks", "Sharing prayer and work under a common rule", "Traveling from village to village in pairs"],
+    "correct_choice": "C"
+  },
+  {
+    "id": "coptic-016",
+    "type": "multiple_choice",
+    "prompt": "Which bishop of Alexandria wrote a celebrated account of the life of Saint Antony of the Desert?",
+    "choices": ["Saint Irenaeus", "Saint John Chrysostom", "Saint Augustine", "Saint Athanasius"],
+    "correct_choice": "D"
+  },
+  {
+    "id": "coptic-017",
+    "type": "multiple_choice",
+    "prompt": "Which pair of percussion instruments traditionally accompanies some Coptic Orthodox hymns?",
+    "choices": ["Frame drum and bells", "Castanets and hand drum", "Cymbals and triangle", "Claves and tambourine"],
+    "correct_choice": "C"
+  },
+  {
+    "id": "coptic-018",
+    "type": "multiple_choice",
+    "prompt": "During the Coptic Raising of Incense, what is the vessel that the priest swings on chains?",
+    "choices": ["A chalice", "A cruet", "A paten", "A censer"],
+    "correct_choice": "D"
+  },
+  {
+    "id": "coptic-019",
+    "type": "multiple_choice",
+    "prompt": "Ancient pilgrim flasks from Abu Mina often show Saint Menas standing between two kneeling animals. Which animals?",
+    "choices": ["Camels", "Deer", "Donkeys", "Lions"],
+    "correct_choice": "A"
+  },
+  {
+    "id": "coptic-020",
+    "type": "multiple_choice",
+    "prompt": "Which feast marks the end of the joyful Holy Fifty Days that follow the Coptic Feast of the Resurrection?",
+    "choices": ["The Annunciation", "The Feast of the Cross", "The Apostles' Feast", "Pentecost"],
+    "correct_choice": "D"
+  },
+  {
+    "id": "disguise-001",
+    "type": "multiple_choice",
+    "prompt": "A patch of seaweed walks off on eight legs and two claws. How does a decorator crab keep its disguise in place?",
+    "choices": ["It traps the seaweed under its shell", "It ties the fronds together with its claws", "It snags bits of sea life on hooked bristles", "It spins a net around the seaweed"],
+    "correct_choice": "C"
+  },
+  {
+    "id": "disguise-002",
+    "type": "multiple_choice",
+    "prompt": "A snowshoe hare can start growing its white winter coat before the first snowfall. What seasonal cue helps trigger the change?",
+    "choices": ["A drop in the depth of nearby streams", "The sound of migrating geese", "Shorter daylight hours", "The first frost on its fur"],
+    "correct_choice": "C"
+  },
+  {
+    "id": "disguise-003",
+    "type": "multiple_choice",
+    "prompt": "A cuttlefish flashes from pale to mottled in an instant. What are the pigment-containing organs in its skin called?",
+    "choices": ["Spiracles", "Chromatophores", "Nematocysts", "Otoliths"],
+    "correct_choice": "B"
+  },
+  {
+    "id": "disguise-004",
+    "type": "multiple_choice",
+    "prompt": "A stick insect rocks gently on six long legs. In a breeze, what does that movement make it resemble?",
+    "choices": ["A fluttering moth", "A drifting seed tuft", "A rolling pine cone", "A swaying twig"],
+    "correct_choice": "D"
+  },
+  {
+    "id": "disguise-005",
+    "type": "multiple_choice",
+    "prompt": "An Australian bird points its beak skyward and freezes. Its mottled feathers turn it into a convincing broken branch. Which bird is it?",
+    "choices": ["Little penguin", "Sulphur-crested cockatoo", "Tawny frogmouth", "Rainbow lorikeet"],
+    "correct_choice": "C"
+  },
+  {
+    "id": "disguise-006",
+    "type": "multiple_choice",
+    "prompt": "A yellow-and-black insect passes for a wasp until you count its wings. How many pairs of flight wings does a hoverfly have?",
+    "choices": ["One", "Four", "Two", "Three"],
+    "correct_choice": "A"
+  },
+  {
+    "id": "disguise-007",
+    "type": "multiple_choice",
+    "prompt": "Those frilly leaves drifting through an Australian kelp bed have a snout. Which relative of the seahorse are you looking at?",
+    "choices": ["A leafy sea dragon", "A sea cucumber", "A ribbon eel", "A feather star"],
+    "correct_choice": "A"
+  },
+  {
+    "id": "disguise-008",
+    "type": "multiple_choice",
+    "prompt": "An owl butterfly is named for the illusion on its hindwings. What do the big round markings resemble?",
+    "choices": ["Eyes", "Talons", "Eggs", "Feather tufts"],
+    "correct_choice": "A"
+  },
+  {
+    "id": "disguise-009",
+    "type": "multiple_choice",
+    "prompt": "An orchid mantis looks like a blossom with legs. What does a visiting pollinator risk becoming?",
+    "choices": ["The mantis's nest builder", "The mantis's next meal", "A carrier of mantis eggs", "A host for mantis larvae"],
+    "correct_choice": "B"
+  },
+  {
+    "id": "disguise-010",
+    "type": "multiple_choice",
+    "prompt": "A fish swims straight into an alligator snapping turtle's open mouth. What looked like a wriggling worm inside?",
+    "choices": ["A ridge on the turtle's shell", "A tip of the turtle's beak", "A lure on the turtle's tongue", "A flap on the turtle's nostril"],
+    "correct_choice": "C"
+  },
+  {
+    "id": "disguise-011",
+    "type": "multiple_choice",
+    "prompt": "A killdeer limps away trailing a wing, then flies off as soon as a fox follows. What was the bird drawing the fox away from?",
+    "choices": ["Its nest or chicks", "A flock of migrating geese", "A deer hidden in the grass", "Its stash of winter seeds"],
+    "correct_choice": "A"
+  },
+  {
+    "id": "disguise-012",
+    "type": "multiple_choice",
+    "prompt": "Bargibant's pygmy seahorse is so well disguised that it was discovered on a collected specimen of its host. What was the host?",
+    "choices": ["A mangrove root", "A jellyfish", "A giant clam", "A sea fan"],
+    "correct_choice": "D"
+  },
+  {
+    "id": "disguise-013",
+    "type": "multiple_choice",
+    "prompt": "A penguin's dark back blends with the depths when seen from above. From below, what helps it blend with the bright surface?",
+    "choices": ["Its webbed feet", "Its pale belly", "Its dark flippers", "Its pointed beak"],
+    "correct_choice": "B"
+  },
+  {
+    "id": "disguise-014",
+    "type": "multiple_choice",
+    "prompt": "A young citrus swallowtail caterpillar sits in plain view on a leaf. What unappetizing thing can it resemble?",
+    "choices": ["A snail shell", "A bird dropping", "A fish scale", "A strip of dry bark"],
+    "correct_choice": "B"
+  },
+  {
+    "id": "disguise-015",
+    "type": "multiple_choice",
+    "prompt": "A flounder settles onto one side in the sand. Where are both eyes on a typical adult?",
+    "choices": ["One on each side", "On the side against the sand", "Under the lower jaw", "On the side facing up"],
+    "correct_choice": "D"
+  },
+  {
+    "id": "disguise-016",
+    "type": "multiple_choice",
+    "prompt": "A glass frog has settled on a window. Which feature might you see by looking up through its belly?",
+    "choices": ["A second set of eyelids on its chest", "A hard shell beneath its skin", "Tiny scales along its ribs", "Some of its internal organs"],
+    "correct_choice": "D"
+  },
+  {
+    "id": "disguise-017",
+    "type": "multiple_choice",
+    "prompt": "In industrial Britain, pale peppered moths lost some of their camouflage when soot darkened the trees. Which moths blended in better then?",
+    "choices": ["Moths with the widest eyes", "Moths with the shortest legs", "The dark form of the same species", "Moths with the longest antennae"],
+    "correct_choice": "C"
+  },
+  {
+    "id": "disguise-018",
+    "type": "multiple_choice",
+    "prompt": "Young burrowing owls can make a rattling hiss from inside their burrow. What other animal's warning does it sound like?",
+    "choices": ["A woodpecker's", "A rattlesnake's", "A bullfrog's", "A cricket's"],
+    "correct_choice": "B"
+  },
+  {
+    "id": "disguise-019",
+    "type": "multiple_choice",
+    "prompt": "A day octopus can match the color of a rock. What else can it change to mimic the rock's rough surface?",
+    "choices": ["The position of its eyes along its arms", "The number of suckers on each arm", "The number of joints in its beak", "The texture of its skin"],
+    "correct_choice": "D"
+  },
+  {
+    "id": "disguise-020",
+    "type": "multiple_choice",
+    "prompt": "A short-tailed weasel has turned white for a snowy winter. Which part of its fur gives it away against the snow?",
+    "choices": ["Its black tail tip", "Its red ear patches", "Its gray paws", "Its brown shoulder stripe"],
+    "correct_choice": "A"
+  },
+  {
+    "id": "backstage-001",
+    "type": "multiple_choice",
+    "prompt": "An actor faces the audience and is told to move stage left. Whose left counts?",
+    "choices": ["The conductor's facing the orchestra", "The actor's", "A spectator's in the front row", "An usher's facing the stage"],
+    "correct_choice": "B"
+  },
+  {
+    "id": "backstage-002",
+    "type": "multiple_choice",
+    "prompt": "The crew puts a tiny L of colored tape where the piano leg belongs. What is that tape mark called?",
+    "choices": ["A color swatch", "A trim line", "A sightline", "A spike mark"],
+    "correct_choice": "D"
+  },
+  {
+    "id": "backstage-003",
+    "type": "multiple_choice",
+    "prompt": "A single lamp stands on the empty stage after everyone goes home. What do theater crews call it?",
+    "choices": ["A ghost light", "A footlight", "A followspot", "A house light"],
+    "correct_choice": "A"
+  },
+  {
+    "id": "backstage-004",
+    "type": "multiple_choice",
+    "prompt": "During rehearsal the director moves the baker closer to the window for her last line. What is the director changing?",
+    "choices": ["The blocking", "The casting", "The billing", "The dialogue"],
+    "correct_choice": "A"
+  },
+  {
+    "id": "backstage-005",
+    "type": "multiple_choice",
+    "prompt": "A performer waits just out of sight at the side of the stage, ready to enter. Where are they?",
+    "choices": ["In the pit", "At front of house", "On the apron", "In the wings"],
+    "correct_choice": "D"
+  },
+  {
+    "id": "backstage-006",
+    "type": "multiple_choice",
+    "prompt": "Which backstage book brings the script, actors' moves and technical cues together in one place?",
+    "choices": ["The box office ledger", "The script submission log", "The souvenir program", "The prompt book"],
+    "correct_choice": "D"
+  },
+  {
+    "id": "backstage-007",
+    "type": "multiple_choice",
+    "prompt": "The crew needs to lift a painted moon straight up out of sight. Which part of the theater is built for that job?",
+    "choices": ["The fly system", "The crossover", "The orchestra pit", "The apron"],
+    "correct_choice": "A"
+  },
+  {
+    "id": "backstage-008",
+    "type": "multiple_choice",
+    "prompt": "A forest of branch-shaped shadows appears when a lighting technician slips a patterned plate into a spotlight. What is the plate called?",
+    "choices": ["A gel", "A dimmer", "A barn door", "A gobo"],
+    "correct_choice": "D"
+  },
+  {
+    "id": "backstage-009",
+    "type": "multiple_choice",
+    "prompt": "A stage cloth seems solid when lit from the front. Lights come up behind it and reveal an actor. What kind of cloth is it?",
+    "choices": ["A scrim", "A padded sound blanket", "A blackout drape", "A velvet valance"],
+    "correct_choice": "A"
+  },
+  {
+    "id": "backstage-010",
+    "type": "multiple_choice",
+    "prompt": "An actor says she's off book for Act Two. What can she now do?",
+    "choices": ["Call every lighting cue", "Perform it from memory", "Rehearse it in costume", "Play any role in the act"],
+    "correct_choice": "B"
+  },
+  {
+    "id": "backstage-011",
+    "type": "multiple_choice",
+    "prompt": "The lead loses her voice before the evening show. Who has specifically rehearsed her role in case this happens?",
+    "choices": ["The usher", "The fight captain", "The understudy", "The dresser"],
+    "correct_choice": "C"
+  },
+  {
+    "id": "backstage-012",
+    "type": "multiple_choice",
+    "prompt": "A revolving stage lets a cafe disappear and a railway platform come into view. What does the scenery ride on?",
+    "choices": ["A catwalk", "A trapdoor", "A turntable", "A fly rail"],
+    "correct_choice": "C"
+  },
+  {
+    "id": "backstage-013",
+    "type": "multiple_choice",
+    "prompt": "The director orders a cue-to-cue rehearsal. What should the cast expect?",
+    "choices": ["To perform the entire script twice", "To rehearse only the curtain call", "To sing every line without dialogue", "To skip stretches between technical cues"],
+    "correct_choice": "D"
+  },
+  {
+    "id": "backstage-014",
+    "type": "multiple_choice",
+    "prompt": "A dresser has twelve seconds to get a performer from ball gown to raincoat between entrances. What's the theater term for that job?",
+    "choices": ["A costume plot", "A dress parade", "A quick change", "A fittings call"],
+    "correct_choice": "C"
+  },
+  {
+    "id": "backstage-015",
+    "type": "multiple_choice",
+    "prompt": "The audience is on all four sides of a boxing-ring set. What staging arrangement is this?",
+    "choices": ["Theater in the round", "End-on staging", "Traverse staging", "Proscenium staging"],
+    "correct_choice": "A"
+  },
+  {
+    "id": "backstage-016",
+    "type": "multiple_choice",
+    "prompt": "From one seat you can hear every word, but a pillar hides the actor on the sofa. What would a theater designer call the obstructed line of view?",
+    "choices": ["A cue line", "A sightline", "A plaster line", "A fly line"],
+    "correct_choice": "B"
+  },
+  {
+    "id": "backstage-017",
+    "type": "multiple_choice",
+    "prompt": "An actor steps through an imaginary wall to ask the audience for advice. Which wall has she broken?",
+    "choices": ["The fly wall", "The back wall", "The fourth wall", "The party wall"],
+    "correct_choice": "C"
+  },
+  {
+    "id": "backstage-018",
+    "type": "multiple_choice",
+    "prompt": "A show has closed and the crew has been called for strike. Which job is on the schedule?",
+    "choices": ["Fitting the principal costumes", "Dismantling and clearing the set", "Teaching new choreography", "Testing every microphone"],
+    "correct_choice": "B"
+  },
+  {
+    "id": "backstage-019",
+    "type": "multiple_choice",
+    "prompt": "When the house lights fade at the start of a play, which area gets darker?",
+    "choices": ["The costume shop", "The dressing rooms", "The audience seating", "The orchestra's sheet music"],
+    "correct_choice": "C"
+  },
+  {
+    "id": "backstage-020",
+    "type": "multiple_choice",
+    "prompt": "The director wants a smooth expanse behind the actors that can glow pink at sunset and blue at dawn. What scenic element fits?",
+    "choices": ["A tormentor flat", "A cyclorama", "A lighting bridge", "A prompter's box"],
+    "correct_choice": "B"
+  },
+  {
+    "id": "object-bit-001",
+    "type": "multiple_choice",
+    "prompt": "The little sleeve at the end of a shoelace cracks and the threads start to fray. What broke?",
+    "choices": ["The eyelet", "The aglet", "The shank", "The gusset"],
+    "correct_choice": "B"
+  },
+  {
+    "id": "object-bit-002",
+    "type": "multiple_choice",
+    "prompt": "On a pencil with an eraser, the ferrule is usually metal. Which bit is it?",
+    "choices": ["The paint over the wood", "The core that makes the mark", "The band gripping the eraser", "The sharpened cone at the tip"],
+    "correct_choice": "C"
+  },
+  {
+    "id": "object-bit-003",
+    "type": "multiple_choice",
+    "prompt": "One of the four points of your dinner fork is bent. What do you ask the silversmith to straighten?",
+    "choices": ["A tang", "A truss", "A tenon", "A tine"],
+    "correct_choice": "D"
+  },
+  {
+    "id": "object-bit-004",
+    "type": "multiple_choice",
+    "prompt": "An optician adjusts the temples of your glasses. Which parts are being adjusted?",
+    "choices": ["The rims around the lenses", "The arms going back to your ears", "The bridge over your nose", "The pads against your nose"],
+    "correct_choice": "B"
+  },
+  {
+    "id": "object-bit-005",
+    "type": "multiple_choice",
+    "prompt": "What is the clapper inside a handbell supposed to do?",
+    "choices": ["Fasten the handle to the top", "Change the shape of the bell", "Strike the bell from within", "Muffle the bell between notes"],
+    "correct_choice": "C"
+  },
+  {
+    "id": "object-bit-006",
+    "type": "multiple_choice",
+    "prompt": "A stationer offers to replace the nib on a fountain pen. Which part will be new?",
+    "choices": ["The ring around the barrel", "The point that touches the paper", "The ink reservoir", "The clip on the cap"],
+    "correct_choice": "B"
+  },
+  {
+    "id": "object-bit-007",
+    "type": "multiple_choice",
+    "prompt": "On a zippered jacket, you tug the tab. What is the name of the piece it pulls along the teeth?",
+    "choices": ["The pin", "The slider", "The stop", "The tape"],
+    "correct_choice": "B"
+  },
+  {
+    "id": "object-bit-008",
+    "type": "multiple_choice",
+    "prompt": "A cookbook designer keeps a recipe's measurements out of the gutter. Where on the open book is that?",
+    "choices": ["On the flap wrapped around the cover", "Across the top edge of each page", "Outside the printed page numbers", "Along the inside margins where the pages meet"],
+    "correct_choice": "D"
+  },
+  {
+    "id": "object-bit-009",
+    "type": "multiple_choice",
+    "prompt": "A dressmaker stiffens the placket on a button-front shirt. Which area is she working on?",
+    "choices": ["The point of the collar", "The seam across the shoulder", "The strip along the opening", "The fold at the elbow"],
+    "correct_choice": "C"
+  },
+  {
+    "id": "object-bit-010",
+    "type": "multiple_choice",
+    "prompt": "A violinist needs a new bow frog. Where does this unusually named part sit?",
+    "choices": ["At the far tip of the bow", "In the middle of the violin's bridge", "Under the instrument's chinrest", "At the hand end of the bow"],
+    "correct_choice": "D"
+  },
+  {
+    "id": "object-bit-011",
+    "type": "multiple_choice",
+    "prompt": "A furniture shop offers swivel casters for a heavy chair. What will they add?",
+    "choices": ["Folding back supports", "Small wheel assemblies", "Adjustable armrests", "Padded floor glides"],
+    "correct_choice": "B"
+  },
+  {
+    "id": "object-bit-012",
+    "type": "multiple_choice",
+    "prompt": "Run a fingernail around the edge of a US quarter and you can feel its reeding. What shape does it take?",
+    "choices": ["A row of small parallel ridges", "A line of raised dots", "A ring of tiny stars", "A single spiral groove"],
+    "correct_choice": "A"
+  },
+  {
+    "id": "object-bit-013",
+    "type": "multiple_choice",
+    "prompt": "What are the rows of tiny holes that let you tear old postage stamps neatly apart?",
+    "choices": ["Overprints", "Impressions", "Perforations", "Watermarks"],
+    "correct_choice": "C"
+  },
+  {
+    "id": "object-bit-014",
+    "type": "multiple_choice",
+    "prompt": "A bicycle mechanic runs a finger along a spoke. Between which two parts does it extend?",
+    "choices": ["Hub and rim", "Handlebar and stem", "Saddle and frame", "Pedal and crank"],
+    "correct_choice": "A"
+  },
+  {
+    "id": "object-bit-015",
+    "type": "multiple_choice",
+    "prompt": "When a gust turns an umbrella inside out, which parts radiating from the top support its canopy?",
+    "choices": ["Ribs", "Eyelets", "Rails", "Links"],
+    "correct_choice": "A"
+  },
+  {
+    "id": "object-bit-016",
+    "type": "multiple_choice",
+    "prompt": "You pick up a wine bottle and feel a deep indentation in the glass underneath. What's that hollow called?",
+    "choices": ["A punt", "A shoulder", "A flute", "A lip"],
+    "correct_choice": "A"
+  },
+  {
+    "id": "object-bit-017",
+    "type": "multiple_choice",
+    "prompt": "At a fabric shop, which edge of a bolt of woven cloth is the selvage?",
+    "choices": ["A zigzag edge left by pinking shears", "A folded hem sewn after cutting", "The finished edge made on the loom", "The fresh edge cut by the shopkeeper"],
+    "correct_choice": "C"
+  },
+  {
+    "id": "object-bit-018",
+    "type": "multiple_choice",
+    "prompt": "A locksmith threads a ring through the bow of an ordinary house key. Which part is the bow?",
+    "choices": ["One of the cuts along its edge", "The tip that goes in first", "The long groove down its side", "The head you grip to turn it"],
+    "correct_choice": "D"
+  },
+  {
+    "id": "object-bit-019",
+    "type": "multiple_choice",
+    "prompt": "On an ordinary belt buckle, which piece goes through a hole in the leather to hold the belt closed?",
+    "choices": ["The prong", "The frame", "The keeper loop", "The rivet"],
+    "correct_choice": "A"
+  },
+  {
+    "id": "object-bit-020",
+    "type": "multiple_choice",
+    "prompt": "You loosen a drill's chuck. What should you now be able to remove?",
+    "choices": ["The motor housing", "The trigger", "The battery contacts", "The bit"],
+    "correct_choice": "D"
+  },
+  {
+    "id": "space-oddity-001",
+    "type": "multiple_choice",
+    "prompt": "If someone ever plays the round gold-colored object traveling aboard Voyager 1, what will they be using?",
+    "choices": ["A tape deck", "A record player", "A film projector", "A music box"],
+    "correct_choice": "B"
+  },
+  {
+    "id": "space-oddity-002",
+    "type": "multiple_choice",
+    "prompt": "Alan Shepard took a couple of swings on the Moon during Apollo 14. Which sporting goods did he leave behind?",
+    "choices": ["Cricket balls", "Tennis balls", "Golf balls", "Baseballs"],
+    "correct_choice": "C"
+  },
+  {
+    "id": "space-oddity-003",
+    "type": "multiple_choice",
+    "prompt": "Apollo 15 astronaut David Scott let go of a hammer and a falcon feather together on the Moon. What did viewers see?",
+    "choices": ["The feather hung in place", "The feather landed well after the hammer", "They hit the ground together", "The hammer drifted sideways"],
+    "correct_choice": "C"
+  },
+  {
+    "id": "space-oddity-004",
+    "type": "multiple_choice",
+    "prompt": "A tire on an Apollo lunar rover could never go flat. What was its running surface mostly made from?",
+    "choices": ["Woven bamboo", "Wire mesh", "Inflated rubber", "Solid cork"],
+    "correct_choice": "B"
+  },
+  {
+    "id": "space-oddity-005",
+    "type": "multiple_choice",
+    "prompt": "Apollo 16 astronaut Charlie Duke left a small family keepsake lying on the Moon. What was it?",
+    "choices": ["A wedding ring", "A recipe card", "A toy train", "A photograph"],
+    "correct_choice": "D"
+  },
+  {
+    "id": "space-oddity-006",
+    "type": "multiple_choice",
+    "prompt": "A scrap of fabric traveled to Mars aboard the Ingenuity helicopter. Which earlier flying machine donated it?",
+    "choices": ["The Spirit of St. Louis", "Concorde", "The Hindenburg", "The Wright Flyer"],
+    "correct_choice": "D"
+  },
+  {
+    "id": "space-oddity-007",
+    "type": "multiple_choice",
+    "prompt": "In 1997, the Pathfinder lander bounced across the surface of Mars. What cushioned its landing?",
+    "choices": ["Airbags", "Retractable skis", "Giant coil springs", "A fabric hammock"],
+    "correct_choice": "A"
+  },
+  {
+    "id": "space-oddity-008",
+    "type": "multiple_choice",
+    "prompt": "Aboard the Perseverance rover, MOXIE took in carbon dioxide from the Martian atmosphere. Which gas did it produce?",
+    "choices": ["Hydrogen", "Helium", "Methane", "Oxygen"],
+    "correct_choice": "D"
+  },
+  {
+    "id": "space-oddity-009",
+    "type": "multiple_choice",
+    "prompt": "Curiosity's wheels leave a repeating pattern of long and short marks spelling JPL in the Martian dust. How are those initials written?",
+    "choices": ["In semaphore", "In Braille", "In Roman numerals", "In Morse code"],
+    "correct_choice": "D"
+  },
+  {
+    "id": "space-oddity-010",
+    "type": "multiple_choice",
+    "prompt": "Jupiter, Juno and Galileo rode aboard NASA's Juno spacecraft as a trio of what?",
+    "choices": ["Nesting dolls", "Chess pieces", "Finger puppets", "LEGO figures"],
+    "correct_choice": "D"
+  },
+  {
+    "id": "space-oddity-011",
+    "type": "multiple_choice",
+    "prompt": "On the International Space Station, astronauts float into the Cupola for an unusually good view. What makes it such a good lookout?",
+    "choices": ["Seven windows", "A rotating periscope", "A pair of mirrored domes", "A retractable glass floor"],
+    "correct_choice": "A"
+  },
+  {
+    "id": "space-oddity-012",
+    "type": "multiple_choice",
+    "prompt": "An alien postcard shows the surface photographed by the Huygens probe after its 2005 landing. Which moon is on the card?",
+    "choices": ["Europa", "Titan", "Triton", "Phobos"],
+    "correct_choice": "B"
+  },
+  {
+    "id": "space-oddity-013",
+    "type": "multiple_choice",
+    "prompt": "New Horizons photographed a bright region nicknamed the heart. Which world wears it?",
+    "choices": ["Ceres", "Mercury", "Pluto", "Neptune"],
+    "correct_choice": "C"
+  },
+  {
+    "id": "space-oddity-014",
+    "type": "multiple_choice",
+    "prompt": "NASA's Stardust probe caught comet dust in a collector shaped like a tennis racket. What material slowed the grains down?",
+    "choices": ["Graphite", "Cork", "Aerogel", "Rubber foam"],
+    "correct_choice": "C"
+  },
+  {
+    "id": "space-oddity-015",
+    "type": "multiple_choice",
+    "prompt": "A capsule dropped in the Utah desert in 2023 carried material that OSIRIS-REx had picked up from which asteroid?",
+    "choices": ["Bennu", "Ryugu", "Vesta", "Eros"],
+    "correct_choice": "A"
+  },
+  {
+    "id": "space-oddity-016",
+    "type": "multiple_choice",
+    "prompt": "Bill Anders took the famous color photograph Earthrise on Christmas Eve 1968. What forms the gray foreground?",
+    "choices": ["Saturn's rings", "The Moon's horizon", "The edge of an Antarctic ice shelf", "A Martian crater"],
+    "correct_choice": "B"
+  },
+  {
+    "id": "space-oddity-017",
+    "type": "multiple_choice",
+    "prompt": "Rosetta released the little lander Philae in 2014. What kind of world did Philae bounce across?",
+    "choices": ["A comet", "A moon of Mars", "A dwarf planet", "An asteroid's moon"],
+    "correct_choice": "A"
+  },
+  {
+    "id": "space-oddity-018",
+    "type": "multiple_choice",
+    "prompt": "Someone tuning a radio in 1957 could pick up Sputnik 1. What did its signal sound like?",
+    "choices": ["A rising and falling siren", "One long whistle every hour", "A repeated beep", "A spoken countdown"],
+    "correct_choice": "C"
+  },
+  {
+    "id": "space-oddity-019",
+    "type": "multiple_choice",
+    "prompt": "Why do crews sometimes hang a small plush toy inside their spacecraft before launch?",
+    "choices": ["Its color shows the cabin pressure", "Its floating shows when weightlessness begins", "Its shadow shows which way is north", "Its squeak marks a stage separation"],
+    "correct_choice": "B"
+  },
+  {
+    "id": "space-oddity-020",
+    "type": "multiple_choice",
+    "prompt": "An observatory times the return of a laser pulse bounced off a reflector left by Apollo astronauts. What can it measure this way?",
+    "choices": ["The distance to the Moon", "The temperature of the lunar dust", "The mass of a moon rock", "The depth of a lunar crater beneath the reflector"],
+    "correct_choice": "A"
+  },
+  {
+    "id": "word-surgery-001",
+    "type": "multiple_choice",
+    "prompt": "Rearrange every letter of LEMON. Which other fruit can you put on the shopping list?",
+    "choices": ["Melon", "Guava", "Olive", "Mango"],
+    "correct_choice": "A"
+  },
+  {
+    "id": "word-surgery-002",
+    "type": "multiple_choice",
+    "prompt": "A PIRATE loses the first letter of his job title. Which word now describes his mood?",
+    "choices": ["Grim", "Riled", "Tired", "Irate"],
+    "correct_choice": "D"
+  },
+  {
+    "id": "word-surgery-003",
+    "type": "multiple_choice",
+    "prompt": "In a word puzzle, a REWARD is stored in the piece of furniture you get by reading REWARD backward. Where is it?",
+    "choices": ["On a shelf", "On a dresser", "In a drawer", "In a wardrobe"],
+    "correct_choice": "C"
+  },
+  {
+    "id": "word-surgery-004",
+    "type": "multiple_choice",
+    "prompt": "Insert one letter into PAN to make a word for a sheet of glass. What word do you get?",
+    "choices": ["Pane", "Plan", "Pawn", "Span"],
+    "correct_choice": "A"
+  },
+  {
+    "id": "word-surgery-005",
+    "type": "multiple_choice",
+    "prompt": "What word fits between SUN and POT so the first pair names a plant and the second names a container?",
+    "choices": ["Honey", "Flower", "Tea", "Rain"],
+    "correct_choice": "B"
+  },
+  {
+    "id": "word-surgery-006",
+    "type": "multiple_choice",
+    "prompt": "A three-letter pet is hiding across the gap in COSMIC ATLAS. Read straight through the space. Which pet appears?",
+    "choices": ["Cat", "Rat", "Koi", "Dog"],
+    "correct_choice": "A"
+  },
+  {
+    "id": "word-surgery-007",
+    "type": "multiple_choice",
+    "prompt": "Which of these words keeps the same pronunciation when you erase its first letter?",
+    "choices": ["Kit", "Kite", "Knot", "Kelp"],
+    "correct_choice": "C"
+  },
+  {
+    "id": "word-surgery-008",
+    "type": "multiple_choice",
+    "prompt": "A sign painter has only the four letters in BRAG. Which instruction can she spell for someone reaching for the last biscuit?",
+    "choices": ["Gnaw", "Bite", "Pass", "Grab"],
+    "correct_choice": "D"
+  },
+  {
+    "id": "word-surgery-009",
+    "type": "multiple_choice",
+    "prompt": "Replace the first letter of MOTOR to make a five-letter word that reads the same forward and backward. What is it?",
+    "choices": ["Tutor", "Rotor", "Meter", "Voter"],
+    "correct_choice": "B"
+  },
+  {
+    "id": "word-surgery-010",
+    "type": "multiple_choice",
+    "prompt": "Which letter can go before EAR and after CUB to make two familiar four-letter words?",
+    "choices": ["B", "P", "N", "S"],
+    "correct_choice": "D"
+  },
+  {
+    "id": "word-surgery-011",
+    "type": "multiple_choice",
+    "prompt": "Read the menu heading DESSERTS backward. What word might describe the chef during the dinner rush?",
+    "choices": ["Strained", "Startled", "Stressed", "Steamed"],
+    "correct_choice": "C"
+  },
+  {
+    "id": "word-surgery-012",
+    "type": "multiple_choice",
+    "prompt": "Move the first letter of HEART to the end without moving anything else. Where have you landed?",
+    "choices": ["Saturn", "Mars", "Earth", "Venus"],
+    "correct_choice": "C"
+  },
+  {
+    "id": "word-surgery-013",
+    "type": "multiple_choice",
+    "prompt": "A word ladder goes from COLD to CARD in two moves, changing one letter at a time. Which middle word could you tie around a parcel?",
+    "choices": ["Cord", "Fold", "Ward", "Cart"],
+    "correct_choice": "A"
+  },
+  {
+    "id": "word-surgery-014",
+    "type": "multiple_choice",
+    "prompt": "The odd-numbered letters on a crate label spell what's inside. The label reads CZAQKXE. What's for dessert?",
+    "choices": ["Tart", "Cake", "Flan", "Date"],
+    "correct_choice": "B"
+  },
+  {
+    "id": "word-surgery-015",
+    "type": "multiple_choice",
+    "prompt": "Say the word BEAT aloud. Which vegetable has exactly the same name to your ear?",
+    "choices": ["Beet", "Bean", "Pea", "Leek"],
+    "correct_choice": "A"
+  },
+  {
+    "id": "word-surgery-016",
+    "type": "multiple_choice",
+    "prompt": "Erase one letter from PLATE without moving the others. Which word for the top of a person's head is left?",
+    "choices": ["Plea", "Pate", "Plat", "Late"],
+    "correct_choice": "B"
+  },
+  {
+    "id": "word-surgery-017",
+    "type": "multiple_choice",
+    "prompt": "Swap two neighboring letters in TRAIL. Which word for a court proceeding can you make?",
+    "choices": ["Triad", "Trial", "Trier", "Trawl"],
+    "correct_choice": "B"
+  },
+  {
+    "id": "word-surgery-018",
+    "type": "multiple_choice",
+    "prompt": "Which letter can you add to the front of RAIN to name something that runs on rails?",
+    "choices": ["G", "D", "B", "T"],
+    "correct_choice": "D"
+  },
+  {
+    "id": "word-surgery-019",
+    "type": "multiple_choice",
+    "prompt": "Which letter appears once in TEASPOON, twice in TEAPOT and never in MUG?",
+    "choices": ["E", "O", "T", "P"],
+    "correct_choice": "C"
+  },
+  {
+    "id": "word-surgery-020",
+    "type": "multiple_choice",
+    "prompt": "Drop the first letter of a baked treat and you get an ice-cream holder. Drop the next letter and you get ONE. What was the treat?",
+    "choices": ["Donut", "Wafer", "Torte", "Scone"],
+    "correct_choice": "D"
+  },
+  {
+    "id": "clock-001",
+    "type": "multiple_choice",
+    "prompt": "On a garden sundial, what job does the part called the gnomon do?",
+    "choices": ["It casts the shadow", "It points out the season in writing", "It levels the base", "It labels the hours"],
+    "correct_choice": "A"
+  },
+  {
+    "id": "clock-002",
+    "type": "multiple_choice",
+    "prompt": "A museum label calls a bowl with hour marks a clepsydra. What would its owner have put in it to tell time?",
+    "choices": ["Sand", "Water", "Iron filings", "Oil paint"],
+    "correct_choice": "B"
+  },
+  {
+    "id": "clock-003",
+    "type": "multiple_choice",
+    "prompt": "A striped candle doubles as a clock. What tells its owner that another interval has passed?",
+    "choices": ["The candle has grown wider", "The flame has changed color", "The wick has curled into a loop", "The wax has burned down to a mark"],
+    "correct_choice": "D"
+  },
+  {
+    "id": "clock-004",
+    "type": "multiple_choice",
+    "prompt": "An old sailing ship's crew starts a sandglass and lets a knotted line run over the stern. What are they trying to measure?",
+    "choices": ["The depth below the keel", "The height of the swell", "The ship's speed", "The length of the hull"],
+    "correct_choice": "C"
+  },
+  {
+    "id": "clock-005",
+    "type": "multiple_choice",
+    "prompt": "Winding an old pocket watch tightens which part to store the energy it needs?",
+    "choices": ["The mainspring", "The dial", "The minute hand", "The crystal"],
+    "correct_choice": "A"
+  },
+  {
+    "id": "clock-006",
+    "type": "multiple_choice",
+    "prompt": "A mechanical clock has an escapement. What would you see it doing through a glass back?",
+    "choices": ["Releasing gear teeth one step at a time", "Lifting the weights back to the top", "Sliding the hands off their spindles", "Turning the entire dial once an hour"],
+    "correct_choice": "A"
+  },
+  {
+    "id": "clock-007",
+    "type": "multiple_choice",
+    "prompt": "A clockmaker shortens the working length of a simple pendulum. How does that change its swing?",
+    "choices": ["Each swing takes more time", "Every other swing stops", "The swing period stays the same", "Each swing takes less time"],
+    "correct_choice": "D"
+  },
+  {
+    "id": "clock-008",
+    "type": "multiple_choice",
+    "prompt": "A clock dealer points out a longcase clock standing on the floor. What is its familiar household nickname?",
+    "choices": ["Grandfather clock", "Lantern clock", "Carriage clock", "Mantel clock"],
+    "correct_choice": "A"
+  },
+  {
+    "id": "clock-009",
+    "type": "multiple_choice",
+    "prompt": "In a traditional mechanical cuckoo clock, what makes the birdcall?",
+    "choices": ["Metal teeth plucked by the bird's beak", "A stylus playing a tiny record", "Small bellows blowing air through pipes", "Two bells striking each other"],
+    "correct_choice": "C"
+  },
+  {
+    "id": "clock-010",
+    "type": "multiple_choice",
+    "prompt": "Inside a quartz wristwatch, what is the quartz crystal doing?",
+    "choices": ["Melting at a steady rate", "Vibrating at a regular frequency", "Slowly unwinding like a spring", "Turning to follow magnetic north"],
+    "correct_choice": "B"
+  },
+  {
+    "id": "clock-011",
+    "type": "multiple_choice",
+    "prompt": "A navigator carries a marine chronometer set to the time at a reference port. Comparing that with local solar time helps find which coordinate?",
+    "choices": ["Latitude", "Depth", "Longitude", "Altitude"],
+    "correct_choice": "C"
+  },
+  {
+    "id": "clock-012",
+    "type": "multiple_choice",
+    "prompt": "Sailors on the Thames once watched a red ball drop at Greenwich Observatory. What were they checking?",
+    "choices": ["The depth below the keel", "Their timekeepers", "The wind direction", "The height of the tide"],
+    "correct_choice": "B"
+  },
+  {
+    "id": "clock-013",
+    "type": "multiple_choice",
+    "prompt": "When the hour strikes in London's Elizabeth Tower, which part is nicknamed Big Ben?",
+    "choices": ["The largest dial", "The great bell", "The pendulum", "The longest hand"],
+    "correct_choice": "B"
+  },
+  {
+    "id": "clock-014",
+    "type": "multiple_choice",
+    "prompt": "An ordinary twelve-hour clock and a twenty-four-hour dial both show hours with one hand. How often does the hour hand on the twenty-four-hour dial go all the way around?",
+    "choices": ["Four times a day", "Once a day", "Once every two days", "Twice a day"],
+    "correct_choice": "B"
+  },
+  {
+    "id": "clock-015",
+    "type": "multiple_choice",
+    "prompt": "An old clock face shows IIII where a schoolbook would print IV. Which hour sits at that spot?",
+    "choices": ["Four", "Six", "Eleven", "Nine"],
+    "correct_choice": "A"
+  },
+  {
+    "id": "clock-016",
+    "type": "multiple_choice",
+    "prompt": "What keeps an automatic mechanical watch wound while its owner goes about the day?",
+    "choices": ["A spring tightened by daylight", "A wheel driven by changes in air pressure", "A wire warmed by the wearer's skin", "A rotor moved by the wearer's wrist"],
+    "correct_choice": "D"
+  },
+  {
+    "id": "clock-017",
+    "type": "multiple_choice",
+    "prompt": "A watch has pushers that let you start, stop and reset a stopwatch hand. Which feature have you found?",
+    "choices": ["A moon-phase display", "A minute repeater", "A chronograph", "A date window"],
+    "correct_choice": "C"
+  },
+  {
+    "id": "clock-018",
+    "type": "multiple_choice",
+    "prompt": "It is exactly 3 o'clock on a standard clock face. What is the smaller angle between the hour and minute hands?",
+    "choices": ["120 degrees", "30 degrees", "60 degrees", "90 degrees"],
+    "correct_choice": "D"
+  },
+  {
+    "id": "clock-019",
+    "type": "multiple_choice",
+    "prompt": "A clock takes eight seconds from the first of five chimes to the last. At the same steady pace, how long from the first of six chimes to the last?",
+    "choices": ["Twelve seconds", "Fourteen seconds", "Ten seconds", "Nine seconds"],
+    "correct_choice": "C"
+  },
+  {
+    "id": "clock-020",
+    "type": "multiple_choice",
+    "prompt": "A watchmaker promises that the small moon in the dial follows the lunar phases. Which change should the display show over roughly a month?",
+    "choices": ["The Moon crossing each time zone once", "One sunrise and sunset", "Winter turning into summer", "New moon to full moon and back"],
+    "correct_choice": "D"
+  },
+  {
+    "id": "pocket-puzzle-001",
+    "type": "multiple_choice",
+    "prompt": "Lina, Noor and Omar are the only people in a queue. Lina is ahead of Omar, and Noor is immediately behind him. Who is in the middle?",
+    "choices": ["It could be any of them", "Lina", "Omar", "Noor"],
+    "correct_choice": "C"
+  },
+  {
+    "id": "pocket-puzzle-002",
+    "type": "multiple_choice",
+    "prompt": "A drawer holds loose socks in three colors, ten of each. In the dark, how many must you pull out to guarantee two of the same color?",
+    "choices": ["Three", "Two", "Four", "Six"],
+    "correct_choice": "C"
+  },
+  {
+    "id": "pocket-puzzle-003",
+    "type": "multiple_choice",
+    "prompt": "A wooden cube is painted on all six faces, then sliced into 27 identical cubes in a 3-by-3-by-3 grid. How many little cubes have no paint at all?",
+    "choices": ["Six", "Nine", "One", "Three"],
+    "correct_choice": "C"
+  },
+  {
+    "id": "pocket-puzzle-004",
+    "type": "multiple_choice",
+    "prompt": "Three straight cuts go all the way across one unfolded ribbon at three different points along its length. How many pieces are left?",
+    "choices": ["Four", "Eight", "Three", "Six"],
+    "correct_choice": "A"
+  },
+  {
+    "id": "pocket-puzzle-005",
+    "type": "multiple_choice",
+    "prompt": "Mona numbers twenty raffle slips from 1 through 20. How many times does she write the digit 1, counting both digits in 11?",
+    "choices": ["Eleven", "Thirteen", "Ten", "Twelve"],
+    "correct_choice": "D"
+  },
+  {
+    "id": "pocket-puzzle-006",
+    "type": "multiple_choice",
+    "prompt": "A postcard promises a surprise exactly 17 days after a Friday. On what day of the week should you expect it?",
+    "choices": ["Monday", "Sunday", "Tuesday", "Wednesday"],
+    "correct_choice": "A"
+  },
+  {
+    "id": "pocket-puzzle-007",
+    "type": "multiple_choice",
+    "prompt": "Five old friends meet. Each pair shake hands once. How many handshakes happen?",
+    "choices": ["Ten", "Fifteen", "Twenty", "Five"],
+    "correct_choice": "A"
+  },
+  {
+    "id": "pocket-puzzle-008",
+    "type": "multiple_choice",
+    "prompt": "A cafe stacks strawberry, lemon and mango scoops in one cone, using each flavor once. How many different top-to-bottom orders are possible?",
+    "choices": ["Three", "Nine", "Six", "Twelve"],
+    "correct_choice": "C"
+  },
+  {
+    "id": "pocket-puzzle-009",
+    "type": "multiple_choice",
+    "prompt": "You face north on a painted compass, turn right, turn right again, then turn left. Which direction are you facing?",
+    "choices": ["South", "North", "West", "East"],
+    "correct_choice": "D"
+  },
+  {
+    "id": "pocket-puzzle-010",
+    "type": "multiple_choice",
+    "prompt": "A jar packed full of identical beads weighs 500 grams. With exactly half those beads it weighs 300 grams. What does the empty jar weigh?",
+    "choices": ["250 grams", "100 grams", "150 grams", "200 grams"],
+    "correct_choice": "B"
+  },
+  {
+    "id": "pocket-puzzle-011",
+    "type": "multiple_choice",
+    "prompt": "At a fair, two mugs cost the same as three bowls. At those prices, six mugs cost the same as how many bowls?",
+    "choices": ["Four", "Twelve", "Six", "Nine"],
+    "correct_choice": "D"
+  },
+  {
+    "id": "pocket-puzzle-012",
+    "type": "multiple_choice",
+    "prompt": "A straight cut slices one corner off a square coaster, running between the midpoints of the two sides at that corner. How many sides does the larger piece now have?",
+    "choices": ["Four", "Six", "Three", "Five"],
+    "correct_choice": "D"
+  },
+  {
+    "id": "pocket-puzzle-013",
+    "type": "multiple_choice",
+    "prompt": "A toy train's front passes a gate at noon. Its rear passes the same gate ten seconds later. If it travels two meters per second throughout, how long is the train?",
+    "choices": ["20 meters", "5 meters", "12 meters", "10 meters"],
+    "correct_choice": "A"
+  },
+  {
+    "id": "pocket-puzzle-014",
+    "type": "multiple_choice",
+    "prompt": "Four envelopes sit in a stack. Green is directly on top of red, red is directly on top of blue, and yellow is at the bottom. Which envelope is third from the top?",
+    "choices": ["Blue", "Red", "Green", "Yellow"],
+    "correct_choice": "A"
+  },
+  {
+    "id": "pocket-puzzle-015",
+    "type": "multiple_choice",
+    "prompt": "A round table has six numbered seats in order around its edge. Which seat is directly opposite seat 2?",
+    "choices": ["Seat 6", "Seat 3", "Seat 5", "Seat 4"],
+    "correct_choice": "C"
+  },
+  {
+    "id": "pocket-puzzle-016",
+    "type": "multiple_choice",
+    "prompt": "You put a coin heads-up, flip it over by hand exactly seven times, and cover it with a cup. Which side is facing up?",
+    "choices": ["It depends on the coin's value", "Tails", "The edge", "Heads"],
+    "correct_choice": "B"
+  },
+  {
+    "id": "pocket-puzzle-017",
+    "type": "multiple_choice",
+    "prompt": "A festival strings lanterns in a repeating red, blue, gold pattern, starting with red. Which pair gives the colors of the twentieth and twenty-first lanterns, in order?",
+    "choices": ["Red then blue", "Gold then blue", "Gold then red", "Blue then gold"],
+    "correct_choice": "D"
+  },
+  {
+    "id": "pocket-puzzle-018",
+    "type": "multiple_choice",
+    "prompt": "On a shelf, the blue book is heavier than the red book but lighter than the green book. Which of the three is lightest?",
+    "choices": ["The blue book", "The red book", "Red and green are tied", "The green book"],
+    "correct_choice": "B"
+  },
+  {
+    "id": "pocket-puzzle-019",
+    "type": "multiple_choice",
+    "prompt": "A sign promises one free badge for every three tickets you hand in. You have eleven tickets and redeem as many as you can. How many tickets do you keep?",
+    "choices": ["Three", "Two", "Four", "One"],
+    "correct_choice": "B"
+  },
+  {
+    "id": "pocket-puzzle-020",
+    "type": "multiple_choice",
+    "prompt": "Three cards have a circle, a star and a moon, one symbol per card. The moon is at neither end of the row, and the star is left of the circle. Which card is on the right?",
+    "choices": ["It could be the circle or the moon", "The circle", "The moon", "The star"],
+    "correct_choice": "B"
+  }
+]

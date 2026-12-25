@@ -1,0 +1,142 @@
+[
+  {
+    "id": "country-001",
+    "type": "multiple_choice",
+    "prompt": "On King's Day in the Netherlands, what color takes over the streets?",
+    "choices": ["Blue", "Red", "Orange", "Yellow"],
+    "correct_choice": "C"
+  },
+  {
+    "id": "country-002",
+    "type": "multiple_choice",
+    "prompt": "A Tokyo departure board lists a Shinkansen. What are you about to board?",
+    "choices": ["A high-speed train", "A harbor ferry", "A cable car", "A sleeper bus"],
+    "correct_choice": "A"
+  },
+  {
+    "id": "country-003",
+    "type": "multiple_choice",
+    "prompt": "Which country celebrates the Day of the Dead with ofrendas and marigolds?",
+    "choices": ["Brazil", "Peru", "Spain", "Mexico"],
+    "correct_choice": "D"
+  },
+  {
+    "id": "country-004",
+    "type": "multiple_choice",
+    "prompt": "A Swiss website ends in which two-letter country code?",
+    "choices": ["SW", "SZ", "CH", "SS"],
+    "correct_choice": "C"
+  },
+  {
+    "id": "country-005",
+    "type": "multiple_choice",
+    "prompt": "In Egypt, what do families traditionally decorate for Sham el-Nessim?",
+    "choices": ["Lanterns", "Eggs", "Palm baskets", "Clay pots"],
+    "correct_choice": "B"
+  },
+  {
+    "id": "country-006",
+    "type": "multiple_choice",
+    "prompt": "In which country would you pay for a Bangkok taxi in baht?",
+    "choices": ["Malaysia", "Vietnam", "Thailand", "Indonesia"],
+    "correct_choice": "C"
+  },
+  {
+    "id": "country-007",
+    "type": "multiple_choice",
+    "prompt": "A Québec sugar shack pours hot maple syrup onto what to make taffy?",
+    "choices": ["Salt", "Flour", "Sand", "Snow"],
+    "correct_choice": "D"
+  },
+  {
+    "id": "country-008",
+    "type": "multiple_choice",
+    "prompt": "The Māori tradition of haka belongs to which country?",
+    "choices": ["Fiji", "New Zealand", "Samoa", "Tonga"],
+    "correct_choice": "B"
+  },
+  {
+    "id": "country-009",
+    "type": "multiple_choice",
+    "prompt": "What do people in Spain traditionally eat at the twelve strokes of midnight on New Year's Eve?",
+    "choices": ["Olives", "Cherries", "Grapes", "Almonds"],
+    "correct_choice": "C"
+  },
+  {
+    "id": "country-010",
+    "type": "multiple_choice",
+    "prompt": "Which language would you hear in Brazil's national parliament?",
+    "choices": ["Portuguese", "Spanish", "French", "Italian"],
+    "correct_choice": "A"
+  },
+  {
+    "id": "country-011",
+    "type": "multiple_choice",
+    "prompt": "At a German child's first day of school, what shape is a Schultüte gift package?",
+    "choices": ["A cube", "A cone", "A pyramid", "A cylinder"],
+    "correct_choice": "B"
+  },
+  {
+    "id": "country-012",
+    "type": "multiple_choice",
+    "prompt": "In a Finnish sauna, where do bathers splash water to make more steam?",
+    "choices": ["On hot stones", "On the benches", "On the ceiling", "On the door"],
+    "correct_choice": "A"
+  },
+  {
+    "id": "country-013",
+    "type": "multiple_choice",
+    "prompt": "Cusco was the Inca capital. In which present-day country can you visit it?",
+    "choices": ["Mexico", "Brazil", "Venezuela", "Peru"],
+    "correct_choice": "D"
+  },
+  {
+    "id": "country-014",
+    "type": "multiple_choice",
+    "prompt": "At a Chinese Lunar New Year gathering, what usually goes inside a red gift envelope?",
+    "choices": ["Tea leaves", "Money", "Rice", "A candle"],
+    "correct_choice": "B"
+  },
+  {
+    "id": "country-015",
+    "type": "multiple_choice",
+    "prompt": "Which language gives a Montréal stop sign the word ARRÊT?",
+    "choices": ["German", "Dutch", "French", "Danish"],
+    "correct_choice": "C"
+  },
+  {
+    "id": "country-016",
+    "type": "multiple_choice",
+    "prompt": "Which country's temples include Angkor Wat, built near Siem Reap?",
+    "choices": ["Cambodia", "Thailand", "Laos", "Indonesia"],
+    "correct_choice": "A"
+  },
+  {
+    "id": "country-017",
+    "type": "multiple_choice",
+    "prompt": "You buy saffron in Marrakesh. Which currency appears on the receipt?",
+    "choices": ["Moroccan dirham", "Tunisian dinar", "Egyptian pound", "Algerian dinar"],
+    "correct_choice": "A"
+  },
+  {
+    "id": "country-018",
+    "type": "multiple_choice",
+    "prompt": "Which country is home to the original Oktoberfest in Munich?",
+    "choices": ["Austria", "Germany", "Switzerland", "Belgium"],
+    "correct_choice": "B"
+  },
+  {
+    "id": "country-019",
+    "type": "multiple_choice",
+    "prompt": "In which pair of countries do drivers keep to the left?",
+    "choices": ["France and Ireland", "Italy and Australia", "Greece and New Zealand", "Japan and the UK"],
+    "correct_choice": "D"
+  },
+  {
+    "id": "country-020",
+    "type": "multiple_choice",
+    "prompt": "How did medieval builders make the churches at Lalibela in Ethiopia?",
+    "choices": ["Stacked sun-dried mud bricks", "Fitted cedar beams together", "Wove reeds into vaulted roofs", "Carved them out of bedrock"],
+    "correct_choice": "D"
+  }
+]

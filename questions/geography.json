@@ -1,0 +1,142 @@
+[
+  {
+    "id": "geo-001",
+    "type": "multiple_choice",
+    "prompt": "A ship leaves the Mediterranean through the Suez Canal. Which sea does it enter?",
+    "choices": ["Black Sea", "Red Sea", "Arabian Sea", "Caspian Sea"],
+    "correct_choice": "B"
+  },
+  {
+    "id": "geo-002",
+    "type": "multiple_choice",
+    "prompt": "Which river would you cross walking from Buda to Pest?",
+    "choices": ["Danube", "Rhine", "Seine", "Vistula"],
+    "correct_choice": "A"
+  },
+  {
+    "id": "geo-003",
+    "type": "multiple_choice",
+    "prompt": "At the December solstice, which capital has the fewest hours between sunrise and sunset?",
+    "choices": ["Dublin", "Oslo", "Berlin", "Warsaw"],
+    "correct_choice": "B"
+  },
+  {
+    "id": "geo-004",
+    "type": "multiple_choice",
+    "prompt": "At Giza, you're on the west bank of the Nile. Which way does the river flow toward its delta?",
+    "choices": ["North", "South", "East", "West"],
+    "correct_choice": "A"
+  },
+  {
+    "id": "geo-005",
+    "type": "multiple_choice",
+    "prompt": "Which mountain range runs along the western edge of South America?",
+    "choices": ["The Andes", "The Rockies", "The Alps", "The Atlas Mountains"],
+    "correct_choice": "A"
+  },
+  {
+    "id": "geo-006",
+    "type": "multiple_choice",
+    "prompt": "Across the Strait of Gibraltar from Spain, which country comes into view?",
+    "choices": ["Morocco", "Tunisia", "Algeria", "Libya"],
+    "correct_choice": "A"
+  },
+  {
+    "id": "geo-007",
+    "type": "multiple_choice",
+    "prompt": "Which pair of countries shares a land border?",
+    "choices": ["Italy and Croatia", "Portugal and Spain", "Greece and Cyprus", "France and Portugal"],
+    "correct_choice": "B"
+  },
+  {
+    "id": "geo-008",
+    "type": "multiple_choice",
+    "prompt": "The Equator passes through which of these countries?",
+    "choices": ["Egypt", "Morocco", "South Africa", "Kenya"],
+    "correct_choice": "D"
+  },
+  {
+    "id": "geo-009",
+    "type": "multiple_choice",
+    "prompt": "You cross from mainland Egypt into Sinai. Which continent are you now in?",
+    "choices": ["Europe", "Africa", "Asia", "South America"],
+    "correct_choice": "C"
+  },
+  {
+    "id": "geo-010",
+    "type": "multiple_choice",
+    "prompt": "Which ocean washes the beaches of both Brazil and Portugal?",
+    "choices": ["Pacific", "Indian", "Atlantic", "Arctic"],
+    "correct_choice": "C"
+  },
+  {
+    "id": "geo-011",
+    "type": "multiple_choice",
+    "prompt": "A road trip circles Lake Victoria. Which of these countries lies on its shore?",
+    "choices": ["Ethiopia", "Uganda", "Zambia", "Malawi"],
+    "correct_choice": "B"
+  },
+  {
+    "id": "geo-012",
+    "type": "multiple_choice",
+    "prompt": "Which island is separated from mainland Africa by the Mozambique Channel?",
+    "choices": ["Sicily", "Sri Lanka", "Madagascar", "Sumatra"],
+    "correct_choice": "C"
+  },
+  {
+    "id": "geo-013",
+    "type": "multiple_choice",
+    "prompt": "Which city sits closest to the latitude of New York City?",
+    "choices": ["London", "Cairo", "Helsinki", "Rome"],
+    "correct_choice": "D"
+  },
+  {
+    "id": "geo-014",
+    "type": "multiple_choice",
+    "prompt": "Starting at Egypt's southern border and following the Nile downstream, which city do you reach first?",
+    "choices": ["Luxor", "Minya", "Aswan", "Cairo"],
+    "correct_choice": "C"
+  },
+  {
+    "id": "geo-015",
+    "type": "multiple_choice",
+    "prompt": "Which of these seas has no coastline because ocean currents form its boundaries?",
+    "choices": ["Sargasso Sea", "Baltic Sea", "Aegean Sea", "Adriatic Sea"],
+    "correct_choice": "A"
+  },
+  {
+    "id": "geo-016",
+    "type": "multiple_choice",
+    "prompt": "Which country surrounds Lesotho on every side?",
+    "choices": ["Namibia", "Botswana", "Zimbabwe", "South Africa"],
+    "correct_choice": "D"
+  },
+  {
+    "id": "geo-017",
+    "type": "multiple_choice",
+    "prompt": "On a map of Italy's boot, which island sits just off the toe?",
+    "choices": ["Sardinia", "Corsica", "Crete", "Sicily"],
+    "correct_choice": "D"
+  },
+  {
+    "id": "geo-018",
+    "type": "multiple_choice",
+    "prompt": "Which strait splits the European and Asian sides of Istanbul?",
+    "choices": ["Strait of Hormuz", "Strait of Messina", "Bosporus", "Strait of Malacca"],
+    "correct_choice": "C"
+  },
+  {
+    "id": "geo-019",
+    "type": "multiple_choice",
+    "prompt": "Which country is across the Tasman Sea from Australia?",
+    "choices": ["Indonesia", "New Zealand", "Papua New Guinea", "Fiji"],
+    "correct_choice": "B"
+  },
+  {
+    "id": "geo-020",
+    "type": "multiple_choice",
+    "prompt": "Which mountain range forms much of the land border between France and Spain?",
+    "choices": ["The Alps", "The Apennines", "The Carpathians", "The Pyrenees"],
+    "correct_choice": "D"
+  }
+]

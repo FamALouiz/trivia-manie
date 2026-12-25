@@ -1,0 +1,142 @@
+[
+  {
+    "id": "food-001",
+    "type": "multiple_choice",
+    "prompt": "What gives a cold glass of Egyptian karkadeh its deep red color?",
+    "choices": ["Rose petals", "Pomegranate", "Red grapes", "Hibiscus"],
+    "correct_choice": "D"
+  },
+  {
+    "id": "food-002",
+    "type": "multiple_choice",
+    "prompt": "Which cheese is whipped into the creamy layer of a classic tiramisu?",
+    "choices": ["Ricotta", "Burrata", "Mascarpone", "Mozzarella"],
+    "correct_choice": "C"
+  },
+  {
+    "id": "food-003",
+    "type": "multiple_choice",
+    "prompt": "What gives a bowl of Egyptian koshary its signature crunchy topping?",
+    "choices": ["Toasted almonds", "Sesame seeds", "Fried onions", "Crushed flatbread"],
+    "correct_choice": "C"
+  },
+  {
+    "id": "food-004",
+    "type": "multiple_choice",
+    "prompt": "Ordering an affogato in Italy gets you espresso poured over what?",
+    "choices": ["Gelato", "Sponge cake", "Whipped cream", "Crushed ice"],
+    "correct_choice": "A"
+  },
+  {
+    "id": "food-005",
+    "type": "multiple_choice",
+    "prompt": "What are the slippery pearls in classic bubble tea usually made from?",
+    "choices": ["Tapioca starch", "Rice flour", "Gelatin", "Potato flakes"],
+    "correct_choice": "A"
+  },
+  {
+    "id": "food-006",
+    "type": "multiple_choice",
+    "prompt": "Traditional Egyptian ta‘ameya starts with which bean?",
+    "choices": ["Chickpeas", "Fava beans", "Kidney beans", "White beans"],
+    "correct_choice": "B"
+  },
+  {
+    "id": "food-007",
+    "type": "multiple_choice",
+    "prompt": "Which spice gives a classic paella its golden color and floral aroma?",
+    "choices": ["Paprika", "Cumin", "Saffron", "Cardamom"],
+    "correct_choice": "C"
+  },
+  {
+    "id": "food-008",
+    "type": "multiple_choice",
+    "prompt": "An espresso macchiato gets its pale mark from a little of what?",
+    "choices": ["Cocoa powder", "Vanilla syrup", "Shaved chocolate", "Milk foam"],
+    "correct_choice": "D"
+  },
+  {
+    "id": "food-009",
+    "type": "multiple_choice",
+    "prompt": "Cut into a Scotch egg. What's wrapped directly around the boiled egg?",
+    "choices": ["Mashed potato", "Puff pastry", "Sausage meat", "Grated cheese"],
+    "correct_choice": "C"
+  },
+  {
+    "id": "food-010",
+    "type": "multiple_choice",
+    "prompt": "Which herb would you muddle with lime for a classic mojito?",
+    "choices": ["Basil", "Rosemary", "Mint", "Sage"],
+    "correct_choice": "C"
+  },
+  {
+    "id": "food-011",
+    "type": "multiple_choice",
+    "prompt": "A baker uses whipped chickpea liquid in vegan meringues. Which ingredient does it replace?",
+    "choices": ["Caster sugar", "Vanilla extract", "Cream of tartar", "Egg whites"],
+    "correct_choice": "D"
+  },
+  {
+    "id": "food-012",
+    "type": "multiple_choice",
+    "prompt": "Which part of molokhia is chopped to make the classic Egyptian green soup?",
+    "choices": ["Leaves", "Roots", "Seeds", "Flower buds"],
+    "correct_choice": "A"
+  },
+  {
+    "id": "food-013",
+    "type": "multiple_choice",
+    "prompt": "When you lift a slice of baklava, which pastry makes those paper-thin layers?",
+    "choices": ["Puff pastry", "Filo", "Shortcrust", "Choux"],
+    "correct_choice": "B"
+  },
+  {
+    "id": "food-014",
+    "type": "multiple_choice",
+    "prompt": "Which ingredient gives traditional guacamole most of its creamy texture?",
+    "choices": ["Sour cream", "Mashed peas", "Cream cheese", "Avocado"],
+    "correct_choice": "D"
+  },
+  {
+    "id": "food-015",
+    "type": "multiple_choice",
+    "prompt": "At a sushi counter, what is the defining seasoning in sushi rice?",
+    "choices": ["Soy sauce", "Vinegar", "Sesame oil", "Fish sauce"],
+    "correct_choice": "B"
+  },
+  {
+    "id": "food-016",
+    "type": "multiple_choice",
+    "prompt": "Which fruit is dried to make the sheets used in Egypt's qamar el-din drink?",
+    "choices": ["Apricot", "Mango", "Peach", "Persimmon"],
+    "correct_choice": "A"
+  },
+  {
+    "id": "food-017",
+    "type": "multiple_choice",
+    "prompt": "A recipe asks for tahini. Which seeds are ground to make it?",
+    "choices": ["Sunflower seeds", "Pumpkin seeds", "Poppy seeds", "Sesame seeds"],
+    "correct_choice": "D"
+  },
+  {
+    "id": "food-018",
+    "type": "multiple_choice",
+    "prompt": "What does al dente tell you about cooked pasta?",
+    "choices": ["It has a hollow center", "It still has some bite", "It was made with eggs", "It was cooked in broth"],
+    "correct_choice": "B"
+  },
+  {
+    "id": "food-019",
+    "type": "multiple_choice",
+    "prompt": "Which drink is traditionally made by whisking powdered green tea into water?",
+    "choices": ["Oolong", "Matcha", "Rooibos", "Masala chai"],
+    "correct_choice": "B"
+  },
+  {
+    "id": "food-020",
+    "type": "multiple_choice",
+    "prompt": "Which Egyptian dessert bakes pieces of bread or pastry in sweetened milk?",
+    "choices": ["Om Ali", "Basbousa", "Zalabya", "Kahk"],
+    "correct_choice": "A"
+  }
+]

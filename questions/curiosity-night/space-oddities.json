@@ -1,0 +1,142 @@
+[
+  {
+    "id": "space-oddity-001",
+    "type": "multiple_choice",
+    "prompt": "If someone ever plays the round gold-colored object traveling aboard Voyager 1, what will they be using?",
+    "choices": ["A tape deck", "A record player", "A film projector", "A music box"],
+    "correct_choice": "B"
+  },
+  {
+    "id": "space-oddity-002",
+    "type": "multiple_choice",
+    "prompt": "Alan Shepard took a couple of swings on the Moon during Apollo 14. Which sporting goods did he leave behind?",
+    "choices": ["Cricket balls", "Tennis balls", "Golf balls", "Baseballs"],
+    "correct_choice": "C"
+  },
+  {
+    "id": "space-oddity-003",
+    "type": "multiple_choice",
+    "prompt": "Apollo 15 astronaut David Scott let go of a hammer and a falcon feather together on the Moon. What did viewers see?",
+    "choices": ["The feather hung in place", "The feather landed well after the hammer", "They hit the ground together", "The hammer drifted sideways"],
+    "correct_choice": "C"
+  },
+  {
+    "id": "space-oddity-004",
+    "type": "multiple_choice",
+    "prompt": "A tire on an Apollo lunar rover could never go flat. What was its running surface mostly made from?",
+    "choices": ["Woven bamboo", "Wire mesh", "Inflated rubber", "Solid cork"],
+    "correct_choice": "B"
+  },
+  {
+    "id": "space-oddity-005",
+    "type": "multiple_choice",
+    "prompt": "Apollo 16 astronaut Charlie Duke left a small family keepsake lying on the Moon. What was it?",
+    "choices": ["A wedding ring", "A recipe card", "A toy train", "A photograph"],
+    "correct_choice": "D"
+  },
+  {
+    "id": "space-oddity-006",
+    "type": "multiple_choice",
+    "prompt": "A scrap of fabric traveled to Mars aboard the Ingenuity helicopter. Which earlier flying machine donated it?",
+    "choices": ["The Spirit of St. Louis", "Concorde", "The Hindenburg", "The Wright Flyer"],
+    "correct_choice": "D"
+  },
+  {
+    "id": "space-oddity-007",
+    "type": "multiple_choice",
+    "prompt": "In 1997, the Pathfinder lander bounced across the surface of Mars. What cushioned its landing?",
+    "choices": ["Airbags", "Retractable skis", "Giant coil springs", "A fabric hammock"],
+    "correct_choice": "A"
+  },
+  {
+    "id": "space-oddity-008",
+    "type": "multiple_choice",
+    "prompt": "Aboard the Perseverance rover, MOXIE took in carbon dioxide from the Martian atmosphere. Which gas did it produce?",
+    "choices": ["Hydrogen", "Helium", "Methane", "Oxygen"],
+    "correct_choice": "D"
+  },
+  {
+    "id": "space-oddity-009",
+    "type": "multiple_choice",
+    "prompt": "Curiosity's wheels leave a repeating pattern of long and short marks spelling JPL in the Martian dust. How are those initials written?",
+    "choices": ["In semaphore", "In Braille", "In Roman numerals", "In Morse code"],
+    "correct_choice": "D"
+  },
+  {
+    "id": "space-oddity-010",
+    "type": "multiple_choice",
+    "prompt": "Jupiter, Juno and Galileo rode aboard NASA's Juno spacecraft as a trio of what?",
+    "choices": ["Nesting dolls", "Chess pieces", "Finger puppets", "LEGO figures"],
+    "correct_choice": "D"
+  },
+  {
+    "id": "space-oddity-011",
+    "type": "multiple_choice",
+    "prompt": "On the International Space Station, astronauts float into the Cupola for an unusually good view. What makes it such a good lookout?",
+    "choices": ["Seven windows", "A rotating periscope", "A pair of mirrored domes", "A retractable glass floor"],
+    "correct_choice": "A"
+  },
+  {
+    "id": "space-oddity-012",
+    "type": "multiple_choice",
+    "prompt": "An alien postcard shows the surface photographed by the Huygens probe after its 2005 landing. Which moon is on the card?",
+    "choices": ["Europa", "Titan", "Triton", "Phobos"],
+    "correct_choice": "B"
+  },
+  {
+    "id": "space-oddity-013",
+    "type": "multiple_choice",
+    "prompt": "New Horizons photographed a bright region nicknamed the heart. Which world wears it?",
+    "choices": ["Ceres", "Mercury", "Pluto", "Neptune"],
+    "correct_choice": "C"
+  },
+  {
+    "id": "space-oddity-014",
+    "type": "multiple_choice",
+    "prompt": "NASA's Stardust probe caught comet dust in a collector shaped like a tennis racket. What material slowed the grains down?",
+    "choices": ["Graphite", "Cork", "Aerogel", "Rubber foam"],
+    "correct_choice": "C"
+  },
+  {
+    "id": "space-oddity-015",
+    "type": "multiple_choice",
+    "prompt": "A capsule dropped in the Utah desert in 2023 carried material that OSIRIS-REx had picked up from which asteroid?",
+    "choices": ["Bennu", "Ryugu", "Vesta", "Eros"],
+    "correct_choice": "A"
+  },
+  {
+    "id": "space-oddity-016",
+    "type": "multiple_choice",
+    "prompt": "Bill Anders took the famous color photograph Earthrise on Christmas Eve 1968. What forms the gray foreground?",
+    "choices": ["Saturn's rings", "The Moon's horizon", "The edge of an Antarctic ice shelf", "A Martian crater"],
+    "correct_choice": "B"
+  },
+  {
+    "id": "space-oddity-017",
+    "type": "multiple_choice",
+    "prompt": "Rosetta released the little lander Philae in 2014. What kind of world did Philae bounce across?",
+    "choices": ["A comet", "A moon of Mars", "A dwarf planet", "An asteroid's moon"],
+    "correct_choice": "A"
+  },
+  {
+    "id": "space-oddity-018",
+    "type": "multiple_choice",
+    "prompt": "Someone tuning a radio in 1957 could pick up Sputnik 1. What did its signal sound like?",
+    "choices": ["A rising and falling siren", "One long whistle every hour", "A repeated beep", "A spoken countdown"],
+    "correct_choice": "C"
+  },
+  {
+    "id": "space-oddity-019",
+    "type": "multiple_choice",
+    "prompt": "Why do crews sometimes hang a small plush toy inside their spacecraft before launch?",
+    "choices": ["Its color shows the cabin pressure", "Its floating shows when weightlessness begins", "Its shadow shows which way is north", "Its squeak marks a stage separation"],
+    "correct_choice": "B"
+  },
+  {
+    "id": "space-oddity-020",
+    "type": "multiple_choice",
+    "prompt": "An observatory times the return of a laser pulse bounced off a reflector left by Apollo astronauts. What can it measure this way?",
+    "choices": ["The distance to the Moon", "The temperature of the lunar dust", "The mass of a moon rock", "The depth of a lunar crater beneath the reflector"],
+    "correct_choice": "A"
+  }
+]

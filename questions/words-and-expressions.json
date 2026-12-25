@@ -1,0 +1,142 @@
+[
+  {
+    "id": "expr-001",
+    "type": "multiple_choice",
+    "prompt": "A friend spills the beans about your surprise party. What did they do?",
+    "choices": ["Got the date wrong", "Forgot to invite someone", "Gave away the secret", "Cancelled the booking"],
+    "correct_choice": "C"
+  },
+  {
+    "id": "expr-002",
+    "type": "multiple_choice",
+    "prompt": "After a neighbor carries your bags, you say «كتر خيرك». What are you expressing?",
+    "choices": ["Relief", "Congratulations", "Good luck", "Gratitude"],
+    "correct_choice": "D"
+  },
+  {
+    "id": "expr-003",
+    "type": "multiple_choice",
+    "prompt": "At dinner in Cairo, a guest tells the cook «تسلم إيدك». What prompted it?",
+    "choices": ["The bill arrived", "A guest needed seconds", "The food tasted great", "Someone raised a toast"],
+    "correct_choice": "C"
+  },
+  {
+    "id": "expr-004",
+    "type": "multiple_choice",
+    "prompt": "Your teammate says the ball is in your court. Whose move is it?",
+    "choices": ["Theirs", "Yours", "The referee's", "Nobody's yet"],
+    "correct_choice": "B"
+  },
+  {
+    "id": "expr-005",
+    "type": "multiple_choice",
+    "prompt": "In Egyptian Arabic, «واحدة واحدة» is good advice when someone is doing what?",
+    "choices": ["Keeping everyone waiting", "Rushing through a task", "Speaking too softly", "Forgetting to take a turn"],
+    "correct_choice": "B"
+  },
+  {
+    "id": "expr-006",
+    "type": "multiple_choice",
+    "prompt": "A friend says a train ticket cost an arm and a leg. What surprised them?",
+    "choices": ["The price", "The distance", "The journey time", "The waiting list"],
+    "correct_choice": "A"
+  },
+  {
+    "id": "expr-007",
+    "type": "multiple_choice",
+    "prompt": "A colleague tells a joke to break the ice. What are they trying to do?",
+    "choices": ["Get people talking comfortably", "Bring the meeting to an end", "Get everyone to agree", "Change an unpopular decision"],
+    "correct_choice": "A"
+  },
+  {
+    "id": "expr-008",
+    "type": "multiple_choice",
+    "prompt": "Your Egyptian host opens the door and says «نورتنا». What are they doing?",
+    "choices": ["Welcoming you warmly", "Asking when you'll leave", "Offering you a lift", "Introducing themselves"],
+    "correct_choice": "A"
+  },
+  {
+    "id": "expr-009",
+    "type": "multiple_choice",
+    "prompt": "Which phrase fits someone who turns a small problem into a huge one?",
+    "choices": ["Read between the lines", "Get the ball rolling", "Go the extra mile", "Make a mountain out of a molehill"],
+    "correct_choice": "D"
+  },
+  {
+    "id": "expr-010",
+    "type": "multiple_choice",
+    "prompt": "You apologize for stepping on a friend's shoe. They smile and say «معلش». What do they mean here?",
+    "choices": ["It's okay", "Let me through", "I didn't hear you", "Give me a minute"],
+    "correct_choice": "A"
+  },
+  {
+    "id": "expr-011",
+    "type": "multiple_choice",
+    "prompt": "An Egyptian teammate says «إيد واحدة ما تسقفش». What are they asking for?",
+    "choices": ["Patience", "Teamwork", "Silence", "A round of applause"],
+    "correct_choice": "B"
+  },
+  {
+    "id": "expr-012",
+    "type": "multiple_choice",
+    "prompt": "When a project is back to square one, where does the team stand?",
+    "choices": ["Starting again", "One step from finishing", "Ahead of schedule", "Waiting for a vote"],
+    "correct_choice": "A"
+  },
+  {
+    "id": "expr-013",
+    "type": "multiple_choice",
+    "prompt": "You ask a friend for a small favor. They smile and say «من عيني». What's their answer?",
+    "choices": ["Let me check first", "I'd be happy to", "Ask me another day", "Someone else is doing it"],
+    "correct_choice": "B"
+  },
+  {
+    "id": "expr-014",
+    "type": "multiple_choice",
+    "prompt": "Your friend tells you to take a rumor with a grain of salt. How should you treat it?",
+    "choices": ["As a secret", "As urgent news", "As a compliment", "With some doubt"],
+    "correct_choice": "D"
+  },
+  {
+    "id": "expr-015",
+    "type": "multiple_choice",
+    "prompt": "Someone says “break a leg” before you go on stage. What do they wish you?",
+    "choices": ["A quick recovery", "A short performance", "Good luck", "An encore"],
+    "correct_choice": "C"
+  },
+  {
+    "id": "expr-016",
+    "type": "multiple_choice",
+    "prompt": "At a party in Cairo, someone describes a guest as «دمه خفيف». What's the compliment?",
+    "choices": ["He's generous", "He's a smooth dancer", "He's funny", "He's a good listener"],
+    "correct_choice": "C"
+  },
+  {
+    "id": "expr-017",
+    "type": "multiple_choice",
+    "prompt": "A friend offers you a rain check on dinner. What are they suggesting?",
+    "choices": ["Splitting the bill", "Moving to an indoor table", "Inviting another guest", "Meeting another time"],
+    "correct_choice": "D"
+  },
+  {
+    "id": "expr-018",
+    "type": "multiple_choice",
+    "prompt": "Which animal finishes the Egyptian saying «القرد في عين أمه ...»?",
+    "choices": ["أسد", "حصان", "غزال", "نمر"],
+    "correct_choice": "C"
+  },
+  {
+    "id": "expr-019",
+    "type": "multiple_choice",
+    "prompt": "An Egyptian says two people are «زي السمن على العسل». How are those two getting along?",
+    "choices": ["They're keeping their distance", "They're always competing", "They've only just met", "They're great together"],
+    "correct_choice": "D"
+  },
+  {
+    "id": "expr-020",
+    "type": "multiple_choice",
+    "prompt": "At the end of a long shift, what does “let's call it a day” suggest?",
+    "choices": ["Pick a date to meet", "Stop working for now", "Review the day's mistakes", "Start the next task"],
+    "correct_choice": "B"
+  }
+]

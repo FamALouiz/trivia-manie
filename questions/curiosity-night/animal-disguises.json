@@ -1,0 +1,142 @@
+[
+  {
+    "id": "disguise-001",
+    "type": "multiple_choice",
+    "prompt": "A patch of seaweed walks off on eight legs and two claws. How does a decorator crab keep its disguise in place?",
+    "choices": ["It traps the seaweed under its shell", "It ties the fronds together with its claws", "It snags bits of sea life on hooked bristles", "It spins a net around the seaweed"],
+    "correct_choice": "C"
+  },
+  {
+    "id": "disguise-002",
+    "type": "multiple_choice",
+    "prompt": "A snowshoe hare can start growing its white winter coat before the first snowfall. What seasonal cue helps trigger the change?",
+    "choices": ["A drop in the depth of nearby streams", "The sound of migrating geese", "Shorter daylight hours", "The first frost on its fur"],
+    "correct_choice": "C"
+  },
+  {
+    "id": "disguise-003",
+    "type": "multiple_choice",
+    "prompt": "A cuttlefish flashes from pale to mottled in an instant. What are the pigment-containing organs in its skin called?",
+    "choices": ["Spiracles", "Chromatophores", "Nematocysts", "Otoliths"],
+    "correct_choice": "B"
+  },
+  {
+    "id": "disguise-004",
+    "type": "multiple_choice",
+    "prompt": "A stick insect rocks gently on six long legs. In a breeze, what does that movement make it resemble?",
+    "choices": ["A fluttering moth", "A drifting seed tuft", "A rolling pine cone", "A swaying twig"],
+    "correct_choice": "D"
+  },
+  {
+    "id": "disguise-005",
+    "type": "multiple_choice",
+    "prompt": "An Australian bird points its beak skyward and freezes. Its mottled feathers turn it into a convincing broken branch. Which bird is it?",
+    "choices": ["Little penguin", "Sulphur-crested cockatoo", "Tawny frogmouth", "Rainbow lorikeet"],
+    "correct_choice": "C"
+  },
+  {
+    "id": "disguise-006",
+    "type": "multiple_choice",
+    "prompt": "A yellow-and-black insect passes for a wasp until you count its wings. How many pairs of flight wings does a hoverfly have?",
+    "choices": ["One", "Four", "Two", "Three"],
+    "correct_choice": "A"
+  },
+  {
+    "id": "disguise-007",
+    "type": "multiple_choice",
+    "prompt": "Those frilly leaves drifting through an Australian kelp bed have a snout. Which relative of the seahorse are you looking at?",
+    "choices": ["A leafy sea dragon", "A sea cucumber", "A ribbon eel", "A feather star"],
+    "correct_choice": "A"
+  },
+  {
+    "id": "disguise-008",
+    "type": "multiple_choice",
+    "prompt": "An owl butterfly is named for the illusion on its hindwings. What do the big round markings resemble?",
+    "choices": ["Eyes", "Talons", "Eggs", "Feather tufts"],
+    "correct_choice": "A"
+  },
+  {
+    "id": "disguise-009",
+    "type": "multiple_choice",
+    "prompt": "An orchid mantis looks like a blossom with legs. What does a visiting pollinator risk becoming?",
+    "choices": ["The mantis's nest builder", "The mantis's next meal", "A carrier of mantis eggs", "A host for mantis larvae"],
+    "correct_choice": "B"
+  },
+  {
+    "id": "disguise-010",
+    "type": "multiple_choice",
+    "prompt": "A fish swims straight into an alligator snapping turtle's open mouth. What looked like a wriggling worm inside?",
+    "choices": ["A ridge on the turtle's shell", "A tip of the turtle's beak", "A lure on the turtle's tongue", "A flap on the turtle's nostril"],
+    "correct_choice": "C"
+  },
+  {
+    "id": "disguise-011",
+    "type": "multiple_choice",
+    "prompt": "A killdeer limps away trailing a wing, then flies off as soon as a fox follows. What was the bird drawing the fox away from?",
+    "choices": ["Its nest or chicks", "A flock of migrating geese", "A deer hidden in the grass", "Its stash of winter seeds"],
+    "correct_choice": "A"
+  },
+  {
+    "id": "disguise-012",
+    "type": "multiple_choice",
+    "prompt": "Bargibant's pygmy seahorse is so well disguised that it was discovered on a collected specimen of its host. What was the host?",
+    "choices": ["A mangrove root", "A jellyfish", "A giant clam", "A sea fan"],
+    "correct_choice": "D"
+  },
+  {
+    "id": "disguise-013",
+    "type": "multiple_choice",
+    "prompt": "A penguin's dark back blends with the depths when seen from above. From below, what helps it blend with the bright surface?",
+    "choices": ["Its webbed feet", "Its pale belly", "Its dark flippers", "Its pointed beak"],
+    "correct_choice": "B"
+  },
+  {
+    "id": "disguise-014",
+    "type": "multiple_choice",
+    "prompt": "A young citrus swallowtail caterpillar sits in plain view on a leaf. What unappetizing thing can it resemble?",
+    "choices": ["A snail shell", "A bird dropping", "A fish scale", "A strip of dry bark"],
+    "correct_choice": "B"
+  },
+  {
+    "id": "disguise-015",
+    "type": "multiple_choice",
+    "prompt": "A flounder settles onto one side in the sand. Where are both eyes on a typical adult?",
+    "choices": ["One on each side", "On the side against the sand", "Under the lower jaw", "On the side facing up"],
+    "correct_choice": "D"
+  },
+  {
+    "id": "disguise-016",
+    "type": "multiple_choice",
+    "prompt": "A glass frog has settled on a window. Which feature might you see by looking up through its belly?",
+    "choices": ["A second set of eyelids on its chest", "A hard shell beneath its skin", "Tiny scales along its ribs", "Some of its internal organs"],
+    "correct_choice": "D"
+  },
+  {
+    "id": "disguise-017",
+    "type": "multiple_choice",
+    "prompt": "In industrial Britain, pale peppered moths lost some of their camouflage when soot darkened the trees. Which moths blended in better then?",
+    "choices": ["Moths with the widest eyes", "Moths with the shortest legs", "The dark form of the same species", "Moths with the longest antennae"],
+    "correct_choice": "C"
+  },
+  {
+    "id": "disguise-018",
+    "type": "multiple_choice",
+    "prompt": "Young burrowing owls can make a rattling hiss from inside their burrow. What other animal's warning does it sound like?",
+    "choices": ["A woodpecker's", "A rattlesnake's", "A bullfrog's", "A cricket's"],
+    "correct_choice": "B"
+  },
+  {
+    "id": "disguise-019",
+    "type": "multiple_choice",
+    "prompt": "A day octopus can match the color of a rock. What else can it change to mimic the rock's rough surface?",
+    "choices": ["The position of its eyes along its arms", "The number of suckers on each arm", "The number of joints in its beak", "The texture of its skin"],
+    "correct_choice": "D"
+  },
+  {
+    "id": "disguise-020",
+    "type": "multiple_choice",
+    "prompt": "A short-tailed weasel has turned white for a snowy winter. Which part of its fur gives it away against the snow?",
+    "choices": ["Its black tail tip", "Its red ear patches", "Its gray paws", "Its brown shoulder stripe"],
+    "correct_choice": "A"
+  }
+]

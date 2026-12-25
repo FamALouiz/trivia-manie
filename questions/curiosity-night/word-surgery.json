@@ -1,0 +1,142 @@
+[
+  {
+    "id": "word-surgery-001",
+    "type": "multiple_choice",
+    "prompt": "Rearrange every letter of LEMON. Which other fruit can you put on the shopping list?",
+    "choices": ["Melon", "Guava", "Olive", "Mango"],
+    "correct_choice": "A"
+  },
+  {
+    "id": "word-surgery-002",
+    "type": "multiple_choice",
+    "prompt": "A PIRATE loses the first letter of his job title. Which word now describes his mood?",
+    "choices": ["Grim", "Riled", "Tired", "Irate"],
+    "correct_choice": "D"
+  },
+  {
+    "id": "word-surgery-003",
+    "type": "multiple_choice",
+    "prompt": "In a word puzzle, a REWARD is stored in the piece of furniture you get by reading REWARD backward. Where is it?",
+    "choices": ["On a shelf", "On a dresser", "In a drawer", "In a wardrobe"],
+    "correct_choice": "C"
+  },
+  {
+    "id": "word-surgery-004",
+    "type": "multiple_choice",
+    "prompt": "Insert one letter into PAN to make a word for a sheet of glass. What word do you get?",
+    "choices": ["Pane", "Plan", "Pawn", "Span"],
+    "correct_choice": "A"
+  },
+  {
+    "id": "word-surgery-005",
+    "type": "multiple_choice",
+    "prompt": "What word fits between SUN and POT so the first pair names a plant and the second names a container?",
+    "choices": ["Honey", "Flower", "Tea", "Rain"],
+    "correct_choice": "B"
+  },
+  {
+    "id": "word-surgery-006",
+    "type": "multiple_choice",
+    "prompt": "A three-letter pet is hiding across the gap in COSMIC ATLAS. Read straight through the space. Which pet appears?",
+    "choices": ["Cat", "Rat", "Koi", "Dog"],
+    "correct_choice": "A"
+  },
+  {
+    "id": "word-surgery-007",
+    "type": "multiple_choice",
+    "prompt": "Which of these words keeps the same pronunciation when you erase its first letter?",
+    "choices": ["Kit", "Kite", "Knot", "Kelp"],
+    "correct_choice": "C"
+  },
+  {
+    "id": "word-surgery-008",
+    "type": "multiple_choice",
+    "prompt": "A sign painter has only the four letters in BRAG. Which instruction can she spell for someone reaching for the last biscuit?",
+    "choices": ["Gnaw", "Bite", "Pass", "Grab"],
+    "correct_choice": "D"
+  },
+  {
+    "id": "word-surgery-009",
+    "type": "multiple_choice",
+    "prompt": "Replace the first letter of MOTOR to make a five-letter word that reads the same forward and backward. What is it?",
+    "choices": ["Tutor", "Rotor", "Meter", "Voter"],
+    "correct_choice": "B"
+  },
+  {
+    "id": "word-surgery-010",
+    "type": "multiple_choice",
+    "prompt": "Which letter can go before EAR and after CUB to make two familiar four-letter words?",
+    "choices": ["B", "P", "N", "S"],
+    "correct_choice": "D"
+  },
+  {
+    "id": "word-surgery-011",
+    "type": "multiple_choice",
+    "prompt": "Read the menu heading DESSERTS backward. What word might describe the chef during the dinner rush?",
+    "choices": ["Strained", "Startled", "Stressed", "Steamed"],
+    "correct_choice": "C"
+  },
+  {
+    "id": "word-surgery-012",
+    "type": "multiple_choice",
+    "prompt": "Move the first letter of HEART to the end without moving anything else. Where have you landed?",
+    "choices": ["Saturn", "Mars", "Earth", "Venus"],
+    "correct_choice": "C"
+  },
+  {
+    "id": "word-surgery-013",
+    "type": "multiple_choice",
+    "prompt": "A word ladder goes from COLD to CARD in two moves, changing one letter at a time. Which middle word could you tie around a parcel?",
+    "choices": ["Cord", "Fold", "Ward", "Cart"],
+    "correct_choice": "A"
+  },
+  {
+    "id": "word-surgery-014",
+    "type": "multiple_choice",
+    "prompt": "The odd-numbered letters on a crate label spell what's inside. The label reads CZAQKXE. What's for dessert?",
+    "choices": ["Tart", "Cake", "Flan", "Date"],
+    "correct_choice": "B"
+  },
+  {
+    "id": "word-surgery-015",
+    "type": "multiple_choice",
+    "prompt": "Say the word BEAT aloud. Which vegetable has exactly the same name to your ear?",
+    "choices": ["Beet", "Bean", "Pea", "Leek"],
+    "correct_choice": "A"
+  },
+  {
+    "id": "word-surgery-016",
+    "type": "multiple_choice",
+    "prompt": "Erase one letter from PLATE without moving the others. Which word for the top of a person's head is left?",
+    "choices": ["Plea", "Pate", "Plat", "Late"],
+    "correct_choice": "B"
+  },
+  {
+    "id": "word-surgery-017",
+    "type": "multiple_choice",
+    "prompt": "Swap two neighboring letters in TRAIL. Which word for a court proceeding can you make?",
+    "choices": ["Triad", "Trial", "Trier", "Trawl"],
+    "correct_choice": "B"
+  },
+  {
+    "id": "word-surgery-018",
+    "type": "multiple_choice",
+    "prompt": "Which letter can you add to the front of RAIN to name something that runs on rails?",
+    "choices": ["G", "D", "B", "T"],
+    "correct_choice": "D"
+  },
+  {
+    "id": "word-surgery-019",
+    "type": "multiple_choice",
+    "prompt": "Which letter appears once in TEASPOON, twice in TEAPOT and never in MUG?",
+    "choices": ["E", "O", "T", "P"],
+    "correct_choice": "C"
+  },
+  {
+    "id": "word-surgery-020",
+    "type": "multiple_choice",
+    "prompt": "Drop the first letter of a baked treat and you get an ice-cream holder. Drop the next letter and you get ONE. What was the treat?",
+    "choices": ["Donut", "Wafer", "Torte", "Scone"],
+    "correct_choice": "D"
+  }
+]

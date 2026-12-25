@@ -1,0 +1,142 @@
+[
+  {
+    "id": "trick-puzzle-001",
+    "type": "multiple_choice",
+    "prompt": "There are 18 cinnamon buns in the window. The baker says, 'All but six are reserved.' How many can you buy without taking someone's order?",
+    "choices": ["3", "6", "12", "18"],
+    "correct_choice": "B"
+  },
+  {
+    "id": "trick-puzzle-002",
+    "type": "multiple_choice",
+    "prompt": "Just before the finish line, you overtake the runner in second place. Everyone else holds their position. Where do you finish?",
+    "choices": ["First", "Third", "Tied for first", "Second"],
+    "correct_choice": "D"
+  },
+  {
+    "id": "trick-puzzle-003",
+    "type": "multiple_choice",
+    "prompt": "A snail starts at the bottom of a 10-meter post. Each day it climbs 4 meters, and each night it slips back 2. On which day does it first reach the top?",
+    "choices": ["Day 4", "Day 3", "Day 5", "Day 6"],
+    "correct_choice": "A"
+  },
+  {
+    "id": "trick-puzzle-004",
+    "type": "multiple_choice",
+    "prompt": "Four cards show A, T, 4 and 7. Each has a letter on one side and a number on the other. Which two must you turn over to check the claim that every vowel has an even number on its back?",
+    "choices": ["A and 4", "T and 7", "A and 7", "T and 4"],
+    "correct_choice": "C"
+  },
+  {
+    "id": "trick-puzzle-005",
+    "type": "multiple_choice",
+    "prompt": "Nadia points to a little boy and says, 'His mother has just one daughter, and that's me.' Who is the boy to Nadia?",
+    "choices": ["Her son", "Her brother", "Her cousin", "Her nephew"],
+    "correct_choice": "B"
+  },
+  {
+    "id": "trick-puzzle-006",
+    "type": "multiple_choice",
+    "prompt": "One glass holds water and another holds juice. You stir a spoonful of water into the juice, then return an equal spoonful of the mixture to the water glass. Which glass now holds more of the other glass's original liquid?",
+    "choices": ["The water glass", "The juice glass", "It depends on the starting amounts", "Both hold the same amount"],
+    "correct_choice": "D"
+  },
+  {
+    "id": "trick-puzzle-007",
+    "type": "multiple_choice",
+    "prompt": "One box holds only pens, one only pencils, and one a mix. The labels 'Pens', 'Pencils' and 'Mixed' are all wrong. From which box can you draw one item, without looking, and then fix all three labels?",
+    "choices": ["The box labeled 'Mixed'", "The box labeled 'Pens'", "The box labeled 'Pencils'", "Any of the three boxes"],
+    "correct_choice": "A"
+  },
+  {
+    "id": "trick-puzzle-008",
+    "type": "multiple_choice",
+    "prompt": "In a mirror, the hands of a clock appear to show 8:20. The clock has no numerals, and the top stays at the top in the reflection. What time would you read facing the clock itself?",
+    "choices": ["4:40", "3:40", "3:20", "4:20"],
+    "correct_choice": "B"
+  },
+  {
+    "id": "trick-puzzle-009",
+    "type": "multiple_choice",
+    "prompt": "I am a six-letter word for how heavy something is. Rub out my first letter and I become a number. Which number?",
+    "choices": ["Three", "Seven", "Eight", "Fifty"],
+    "correct_choice": "C"
+  },
+  {
+    "id": "trick-puzzle-010",
+    "type": "multiple_choice",
+    "prompt": "A tram travels 6 km out at 12 km/h and the same 6 km back at 6 km/h. It turns around without stopping. What is its average speed for the whole trip?",
+    "choices": ["8 km/h", "9 km/h", "6 km/h", "10 km/h"],
+    "correct_choice": "A"
+  },
+  {
+    "id": "trick-puzzle-011",
+    "type": "multiple_choice",
+    "prompt": "A square napkin lies flat on a table. You fold each of its four corners exactly to the center. What fraction of the original patch of table does the napkin still cover?",
+    "choices": ["One quarter", "Three quarters", "All of it", "One half"],
+    "correct_choice": "D"
+  },
+  {
+    "id": "trick-puzzle-012",
+    "type": "multiple_choice",
+    "prompt": "Nineteen players enter a knockout tournament. Every match eliminates one player, and some players skip the first round. How many matches does it take to leave just the champion?",
+    "choices": ["9", "19", "18", "17"],
+    "correct_choice": "C"
+  },
+  {
+    "id": "trick-puzzle-013",
+    "type": "multiple_choice",
+    "prompt": "On an ordinary monthly calendar, Friday, Saturday and Sunday each occur five times in the same month. What day of the week is the first of that month?",
+    "choices": ["Thursday", "Saturday", "Sunday", "Friday"],
+    "correct_choice": "D"
+  },
+  {
+    "id": "trick-puzzle-014",
+    "type": "multiple_choice",
+    "prompt": "A marble is under one of three cups. Mina says, 'It's under red.' Jo says, 'It isn't under blue.' Exactly one of them is right. Where is the marble?",
+    "choices": ["Under red", "Under green", "Under blue", "Either red or blue"],
+    "correct_choice": "B"
+  },
+  {
+    "id": "trick-puzzle-015",
+    "type": "multiple_choice",
+    "prompt": "Six identical cups stand in a row. The first three are full and the last three are empty. You may lift one cup, pour all its water into one empty cup, and put it back in its spot. Which cup must you lift to make full and empty alternate?",
+    "choices": ["The second cup", "The first cup", "The third cup", "Any full cup works"],
+    "correct_choice": "A"
+  },
+  {
+    "id": "trick-puzzle-016",
+    "type": "multiple_choice",
+    "prompt": "Which word can follow 'rain' to name something you see in the sky and come before 'tie' to name something you wear?",
+    "choices": ["Drop", "Coat", "Bow", "Cloud"],
+    "correct_choice": "C"
+  },
+  {
+    "id": "trick-puzzle-017",
+    "type": "multiple_choice",
+    "prompt": "Nine square tiles form a solid 3-by-3 square. You lift out the center tile. Counting both the outside rim and the hole, how many edges of the remaining tiles now border empty space?",
+    "choices": ["12", "16", "20", "24"],
+    "correct_choice": "B"
+  },
+  {
+    "id": "trick-puzzle-018",
+    "type": "multiple_choice",
+    "prompt": "It is January 1. Sami says, 'The day before yesterday I was nine, and next year I'll turn twelve.' When is his birthday?",
+    "choices": ["January 1", "January 2", "December 30", "December 31"],
+    "correct_choice": "D"
+  },
+  {
+    "id": "trick-puzzle-019",
+    "type": "multiple_choice",
+    "prompt": "A librarian files these four number words alphabetically. Which goes first?",
+    "choices": ["Forty", "Four", "Fourteen", "Fourth"],
+    "correct_choice": "A"
+  },
+  {
+    "id": "trick-puzzle-020",
+    "type": "multiple_choice",
+    "prompt": "A beetle starts on the center square of a 3-by-3 board. It takes exactly three steps, each to a square that shares an edge with its current square. Where could it finish?",
+    "choices": ["At the center only", "At any corner", "At the middle of any side", "On any of the nine squares"],
+    "correct_choice": "C"
+  }
+]

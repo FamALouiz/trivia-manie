@@ -1,0 +1,142 @@
+[
+  {
+    "id": "pocket-puzzle-001",
+    "type": "multiple_choice",
+    "prompt": "Lina, Noor and Omar are the only people in a queue. Lina is ahead of Omar, and Noor is immediately behind him. Who is in the middle?",
+    "choices": ["It could be any of them", "Lina", "Omar", "Noor"],
+    "correct_choice": "C"
+  },
+  {
+    "id": "pocket-puzzle-002",
+    "type": "multiple_choice",
+    "prompt": "A drawer holds loose socks in three colors, ten of each. In the dark, how many must you pull out to guarantee two of the same color?",
+    "choices": ["Three", "Two", "Four", "Six"],
+    "correct_choice": "C"
+  },
+  {
+    "id": "pocket-puzzle-003",
+    "type": "multiple_choice",
+    "prompt": "A wooden cube is painted on all six faces, then sliced into 27 identical cubes in a 3-by-3-by-3 grid. How many little cubes have no paint at all?",
+    "choices": ["Six", "Nine", "One", "Three"],
+    "correct_choice": "C"
+  },
+  {
+    "id": "pocket-puzzle-004",
+    "type": "multiple_choice",
+    "prompt": "Three straight cuts go all the way across one unfolded ribbon at three different points along its length. How many pieces are left?",
+    "choices": ["Four", "Eight", "Three", "Six"],
+    "correct_choice": "A"
+  },
+  {
+    "id": "pocket-puzzle-005",
+    "type": "multiple_choice",
+    "prompt": "Mona numbers twenty raffle slips from 1 through 20. How many times does she write the digit 1, counting both digits in 11?",
+    "choices": ["Eleven", "Thirteen", "Ten", "Twelve"],
+    "correct_choice": "D"
+  },
+  {
+    "id": "pocket-puzzle-006",
+    "type": "multiple_choice",
+    "prompt": "A postcard promises a surprise exactly 17 days after a Friday. On what day of the week should you expect it?",
+    "choices": ["Monday", "Sunday", "Tuesday", "Wednesday"],
+    "correct_choice": "A"
+  },
+  {
+    "id": "pocket-puzzle-007",
+    "type": "multiple_choice",
+    "prompt": "Five old friends meet. Each pair shake hands once. How many handshakes happen?",
+    "choices": ["Ten", "Fifteen", "Twenty", "Five"],
+    "correct_choice": "A"
+  },
+  {
+    "id": "pocket-puzzle-008",
+    "type": "multiple_choice",
+    "prompt": "A cafe stacks strawberry, lemon and mango scoops in one cone, using each flavor once. How many different top-to-bottom orders are possible?",
+    "choices": ["Three", "Nine", "Six", "Twelve"],
+    "correct_choice": "C"
+  },
+  {
+    "id": "pocket-puzzle-009",
+    "type": "multiple_choice",
+    "prompt": "You face north on a painted compass, turn right, turn right again, then turn left. Which direction are you facing?",
+    "choices": ["South", "North", "West", "East"],
+    "correct_choice": "D"
+  },
+  {
+    "id": "pocket-puzzle-010",
+    "type": "multiple_choice",
+    "prompt": "A jar packed full of identical beads weighs 500 grams. With exactly half those beads it weighs 300 grams. What does the empty jar weigh?",
+    "choices": ["250 grams", "100 grams", "150 grams", "200 grams"],
+    "correct_choice": "B"
+  },
+  {
+    "id": "pocket-puzzle-011",
+    "type": "multiple_choice",
+    "prompt": "At a fair, two mugs cost the same as three bowls. At those prices, six mugs cost the same as how many bowls?",
+    "choices": ["Four", "Twelve", "Six", "Nine"],
+    "correct_choice": "D"
+  },
+  {
+    "id": "pocket-puzzle-012",
+    "type": "multiple_choice",
+    "prompt": "A straight cut slices one corner off a square coaster, running between the midpoints of the two sides at that corner. How many sides does the larger piece now have?",
+    "choices": ["Four", "Six", "Three", "Five"],
+    "correct_choice": "D"
+  },
+  {
+    "id": "pocket-puzzle-013",
+    "type": "multiple_choice",
+    "prompt": "A toy train's front passes a gate at noon. Its rear passes the same gate ten seconds later. If it travels two meters per second throughout, how long is the train?",
+    "choices": ["20 meters", "5 meters", "12 meters", "10 meters"],
+    "correct_choice": "A"
+  },
+  {
+    "id": "pocket-puzzle-014",
+    "type": "multiple_choice",
+    "prompt": "Four envelopes sit in a stack. Green is directly on top of red, red is directly on top of blue, and yellow is at the bottom. Which envelope is third from the top?",
+    "choices": ["Blue", "Red", "Green", "Yellow"],
+    "correct_choice": "A"
+  },
+  {
+    "id": "pocket-puzzle-015",
+    "type": "multiple_choice",
+    "prompt": "A round table has six numbered seats in order around its edge. Which seat is directly opposite seat 2?",
+    "choices": ["Seat 6", "Seat 3", "Seat 5", "Seat 4"],
+    "correct_choice": "C"
+  },
+  {
+    "id": "pocket-puzzle-016",
+    "type": "multiple_choice",
+    "prompt": "You put a coin heads-up, flip it over by hand exactly seven times, and cover it with a cup. Which side is facing up?",
+    "choices": ["It depends on the coin's value", "Tails", "The edge", "Heads"],
+    "correct_choice": "B"
+  },
+  {
+    "id": "pocket-puzzle-017",
+    "type": "multiple_choice",
+    "prompt": "A festival strings lanterns in a repeating red, blue, gold pattern, starting with red. Which pair gives the colors of the twentieth and twenty-first lanterns, in order?",
+    "choices": ["Red then blue", "Gold then blue", "Gold then red", "Blue then gold"],
+    "correct_choice": "D"
+  },
+  {
+    "id": "pocket-puzzle-018",
+    "type": "multiple_choice",
+    "prompt": "On a shelf, the blue book is heavier than the red book but lighter than the green book. Which of the three is lightest?",
+    "choices": ["The blue book", "The red book", "Red and green are tied", "The green book"],
+    "correct_choice": "B"
+  },
+  {
+    "id": "pocket-puzzle-019",
+    "type": "multiple_choice",
+    "prompt": "A sign promises one free badge for every three tickets you hand in. You have eleven tickets and redeem as many as you can. How many tickets do you keep?",
+    "choices": ["Three", "Two", "Four", "One"],
+    "correct_choice": "B"
+  },
+  {
+    "id": "pocket-puzzle-020",
+    "type": "multiple_choice",
+    "prompt": "Three cards have a circle, a star and a moon, one symbol per card. The moon is at neither end of the row, and the star is left of the circle. Which card is on the right?",
+    "choices": ["It could be the circle or the moon", "The circle", "The moon", "The star"],
+    "correct_choice": "B"
+  }
+]

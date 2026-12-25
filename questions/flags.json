@@ -1,0 +1,142 @@
+[
+  {
+    "id": "flag-001",
+    "type": "multiple_choice",
+    "prompt": "On Lebanon's flag, which tree stands between the two red bands?",
+    "choices": ["A cedar", "An olive tree", "A palm", "A cypress"],
+    "correct_choice": "A"
+  },
+  {
+    "id": "flag-002",
+    "type": "multiple_choice",
+    "prompt": "What color is the star on Morocco's red flag?",
+    "choices": ["White", "Gold", "Black", "Green"],
+    "correct_choice": "D"
+  },
+  {
+    "id": "flag-003",
+    "type": "multiple_choice",
+    "prompt": "What makes Nepal's national flag unusual when you trace its outline?",
+    "choices": ["Two stacked pennants", "A swallowtail cutout", "A diamond shape", "A rounded lower edge"],
+    "correct_choice": "A"
+  },
+  {
+    "id": "flag-004",
+    "type": "multiple_choice",
+    "prompt": "Which flag puts a yellow diamond around a blue globe?",
+    "choices": ["Colombia", "Bolivia", "Guyana", "Brazil"],
+    "correct_choice": "D"
+  },
+  {
+    "id": "flag-005",
+    "type": "multiple_choice",
+    "prompt": "What sits in the middle of Egypt's white stripe?",
+    "choices": ["A crescent", "An eagle", "A sun", "A pair of swords"],
+    "correct_choice": "B"
+  },
+  {
+    "id": "flag-006",
+    "type": "multiple_choice",
+    "prompt": "Which flag runs green, white, then orange as you move away from the pole?",
+    "choices": ["Côte d’Ivoire", "Ireland", "Italy", "India"],
+    "correct_choice": "B"
+  },
+  {
+    "id": "flag-007",
+    "type": "multiple_choice",
+    "prompt": "On Japan's national flag, what does the red disc represent?",
+    "choices": ["The moon", "A mirror", "The sun", "A volcano"],
+    "correct_choice": "C"
+  },
+  {
+    "id": "flag-008",
+    "type": "multiple_choice",
+    "prompt": "Which country's flag has a blue Star of David between two blue stripes?",
+    "choices": ["Greece", "Israel", "Finland", "Honduras"],
+    "correct_choice": "B"
+  },
+  {
+    "id": "flag-009",
+    "type": "multiple_choice",
+    "prompt": "Which shape runs across South Africa's flag where the colored bands meet?",
+    "choices": ["An upright cross", "A diagonal X", "A sideways Y", "A five-pointed star"],
+    "correct_choice": "C"
+  },
+  {
+    "id": "flag-010",
+    "type": "multiple_choice",
+    "prompt": "What does the lion on Sri Lanka's flag hold in one paw?",
+    "choices": ["A torch", "A key", "A sword", "A branch"],
+    "correct_choice": "C"
+  },
+  {
+    "id": "flag-011",
+    "type": "multiple_choice",
+    "prompt": "Picture Canada's flag. How wide is the white center compared with one red side panel?",
+    "choices": ["Twice as wide", "The same width", "Half as wide", "Three times as wide"],
+    "correct_choice": "A"
+  },
+  {
+    "id": "flag-012",
+    "type": "multiple_choice",
+    "prompt": "On South Korea's flag, what color pairs with red in the central circle?",
+    "choices": ["Yellow", "Green", "Black", "Blue"],
+    "correct_choice": "D"
+  },
+  {
+    "id": "flag-013",
+    "type": "multiple_choice",
+    "prompt": "Which Nordic country uses a blue cross on a white field?",
+    "choices": ["Finland", "Sweden", "Norway", "Iceland"],
+    "correct_choice": "A"
+  },
+  {
+    "id": "flag-014",
+    "type": "multiple_choice",
+    "prompt": "A flag designer adds a blue wheel to a saffron, white and green tricolor. Which flag is it?",
+    "choices": ["India", "Ireland", "Niger", "Iran"],
+    "correct_choice": "A"
+  },
+  {
+    "id": "flag-015",
+    "type": "multiple_choice",
+    "prompt": "What lies beneath the Arabic inscription on Saudi Arabia's flag?",
+    "choices": ["A crescent", "A palm tree", "A sword", "A star"],
+    "correct_choice": "C"
+  },
+  {
+    "id": "flag-016",
+    "type": "multiple_choice",
+    "prompt": "Mexico and Italy both fly green, white and red. What appears on Mexico's white stripe?",
+    "choices": ["A sun with a face", "A tower with a crown", "A shield with five stars", "An eagle holding a snake"],
+    "correct_choice": "D"
+  },
+  {
+    "id": "flag-017",
+    "type": "multiple_choice",
+    "prompt": "Which country's flag shows a white dragon across yellow and orange fields?",
+    "choices": ["Nepal", "Bhutan", "Mongolia", "Sri Lanka"],
+    "correct_choice": "B"
+  },
+  {
+    "id": "flag-018",
+    "type": "multiple_choice",
+    "prompt": "Which flag appears in the upper corner of Australia's national flag?",
+    "choices": ["The Southern Cross alone", "The St George's Cross alone", "The Union Jack", "The Welsh dragon"],
+    "correct_choice": "C"
+  },
+  {
+    "id": "flag-019",
+    "type": "multiple_choice",
+    "prompt": "Which flag has a golden diagonal cross separating green and black triangles?",
+    "choices": ["Kenya", "Vanuatu", "South Africa", "Jamaica"],
+    "correct_choice": "D"
+  },
+  {
+    "id": "flag-020",
+    "type": "multiple_choice",
+    "prompt": "Which country's plain two-band flag is white on top and red below?",
+    "choices": ["Indonesia", "Poland", "Monaco", "Ukraine"],
+    "correct_choice": "B"
+  }
+]

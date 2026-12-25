@@ -1,0 +1,187 @@
+[
+  {
+    "id": "movie-eg-001",
+    "type": "multiple_choice",
+    "prompt": "In Ghazal El Banat (1949), a pasha hires Hamam to tutor his daughter Leila. Which subject does he teach?",
+    "choices": ["French", "Mathematics", "Arabic", "History"],
+    "correct_choice": "C"
+  },
+  {
+    "id": "movie-eg-002",
+    "type": "multiple_choice",
+    "prompt": "Who plays Khalaf, the scholarship student in Saeedi Fil Gameaa Al Amerikeya (1998)?",
+    "choices": [
+      "Ahmed El Sakka",
+      "Alaa Wali El Din",
+      "Tarek Lotfy",
+      "Mohamed Henedy"
+    ],
+    "correct_choice": "D"
+  },
+  {
+    "id": "movie-eg-003",
+    "type": "multiple_choice",
+    "prompt": "In Zaki Chan (2005), what job does Ahmed Helmy's character talk his way into with a wealthy family?",
+    "choices": ["Chauffeur", "Bodyguard", "Private tutor", "Personal trainer"],
+    "correct_choice": "B"
+  },
+  {
+    "id": "movie-eg-004",
+    "type": "multiple_choice",
+    "prompt": "Hanuma sells drinks at the railway station in Bab El Hadid (Cairo Station, 1958). What does Qinawi sell there?",
+    "choices": ["Newspapers", "Train tickets", "Cigarettes", "Sandwiches"],
+    "correct_choice": "A"
+  },
+  {
+    "id": "movie-eg-005",
+    "type": "multiple_choice",
+    "prompt": "Whose novel became Doaa Al Karawan (The Nightingale's Prayer, 1959), the film starring Faten Hamama as Amna?",
+    "choices": [
+      "Naguib Mahfouz",
+      "Yusuf Idris",
+      "Tawfiq al-Hakim",
+      "Taha Hussein"
+    ],
+    "correct_choice": "D"
+  },
+  {
+    "id": "movie-eg-006",
+    "type": "multiple_choice",
+    "prompt": "What does Sheikh Hosni dream of riding through the neighborhood in El Kit Kat (1991)?",
+    "choices": ["A horse", "A motorcycle", "A bicycle", "A camel"],
+    "correct_choice": "B"
+  },
+  {
+    "id": "movie-eg-007",
+    "type": "multiple_choice",
+    "prompt": "In Africano (2001), Badr travels abroad after his uncle dies. In which country does he find the safari park?",
+    "choices": ["Kenya", "Tanzania", "South Africa", "Zimbabwe"],
+    "correct_choice": "C"
+  },
+  {
+    "id": "movie-eg-008",
+    "type": "multiple_choice",
+    "prompt": "Which actor plays Ibrahim, the fugitive who takes shelter with a family in Fi Baytena Ragol (A Man in Our House, 1961)?",
+    "choices": ["Omar Sharif", "Rushdy Abaza", "Ahmed Mazhar", "Farid Shawky"],
+    "correct_choice": "A"
+  },
+  {
+    "id": "movie-eg-009",
+    "type": "multiple_choice",
+    "prompt": "In Merati Modir Aam (1966), Salah Zulfikar's character finds himself working for his wife. Which actress plays his new boss?",
+    "choices": ["Shadia", "Hind Rostom", "Faten Hamama", "Lobna Abdel Aziz"],
+    "correct_choice": "A"
+  },
+  {
+    "id": "movie-eg-010",
+    "type": "multiple_choice",
+    "prompt": "How does Hebba bring women's stories to the public in Ehky Ya Shahrazad (Scheherazade, Tell Me a Story, 2009)?",
+    "choices": [
+      "She writes a newspaper column",
+      "She stages plays",
+      "She hosts a TV talk show",
+      "She runs a radio phone-in"
+    ],
+    "correct_choice": "C"
+  },
+  {
+    "id": "movie-eg-011",
+    "type": "multiple_choice",
+    "prompt": "Which Egyptian comedy from 2000 follows Salah as he takes over his father Ashour's school?",
+    "choices": ["Zaki Chan", "El Nazer", "Africano", "Keda Reda"],
+    "correct_choice": "B"
+  },
+  {
+    "id": "movie-eg-012",
+    "type": "multiple_choice",
+    "prompt": "In Al-Momia (The Night of Counting the Years, 1969), where does Wannis's family get the antiquities it sells?",
+    "choices": [
+      "From a palace storeroom",
+      "From a sunken ship",
+      "From a museum collection",
+      "From ancient royal tombs"
+    ],
+    "correct_choice": "D"
+  },
+  {
+    "id": "movie-eg-013",
+    "type": "multiple_choice",
+    "prompt": "Who plays the university student who also dances at weddings in Khalli Balak Min Zouzou (1972)?",
+    "choices": ["Taheyya Kariokka", "Nadia Lutfi", "Soad Hosny", "Mervat Amin"],
+    "correct_choice": "C"
+  },
+  {
+    "id": "movie-eg-014",
+    "type": "multiple_choice",
+    "prompt": "In El Erhab Wel Kabab (1992), what paperwork brings Adel Imam's character to the Mogamma in Tahrir Square?",
+    "choices": [
+      "A passport renewal",
+      "A school transfer",
+      "A building permit",
+      "A marriage certificate"
+    ],
+    "correct_choice": "B"
+  },
+  {
+    "id": "movie-eg-015",
+    "type": "multiple_choice",
+    "prompt": "Who wrote the novel that Marwan Hamed adapted for the screen as The Yacoubian Building (2006)?",
+    "choices": [
+      "Ihsan Abdel Quddous",
+      "Naguib Mahfouz",
+      "Ibrahim Aslan",
+      "Alaa Al Aswany"
+    ],
+    "correct_choice": "D"
+  },
+  {
+    "id": "movie-eg-016",
+    "type": "multiple_choice",
+    "prompt": "When his father's business faces auction in Sawwaq El Autobis (The Bus Driver, 1982), what is Hassan trying to save?",
+    "choices": [
+      "A carpentry workshop",
+      "A taxi garage",
+      "A print shop",
+      "A bakery"
+    ],
+    "correct_choice": "A"
+  },
+  {
+    "id": "movie-eg-017",
+    "type": "multiple_choice",
+    "prompt": "In El Keif (1985), singer Gamal has a brother named Salah, played by Yehia El Fakharany. What is Salah's profession?",
+    "choices": ["Lawyer", "Chemist", "Journalist", "Accountant"],
+    "correct_choice": "B"
+  },
+  {
+    "id": "movie-eg-018",
+    "type": "multiple_choice",
+    "prompt": "Nagwa comes to Cairo on a school trip in Fi Sha'et Masr El Gedida (In the Heliopolis Flat, 2007). Who is she hoping to find?",
+    "choices": [
+      "Her childhood neighbor",
+      "Her older sister",
+      "Her first music teacher",
+      "Her former headmistress"
+    ],
+    "correct_choice": "C"
+  },
+  {
+    "id": "movie-eg-019",
+    "type": "multiple_choice",
+    "prompt": "What does Durriya spend years trying to obtain in court in Urid Hallan (I Want a Solution, 1975)?",
+    "choices": [
+      "A divorce",
+      "An inheritance",
+      "A business license",
+      "A title deed"
+    ],
+    "correct_choice": "A"
+  },
+  {
+    "id": "movie-eg-020",
+    "type": "multiple_choice",
+    "prompt": "In which 2007 comedy does Ahmed Helmy play Bibo, Semsem and El Prince, three brothers who share one identity?",
+    "choices": ["Mido Mashakel", "Zarf Tarek", "Matab Senaei", "Keda Reda"],
+    "correct_choice": "D"
+  }
+]

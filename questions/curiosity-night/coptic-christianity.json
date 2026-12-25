@@ -1,0 +1,142 @@
+[
+  {
+    "id": "coptic-001",
+    "type": "multiple_choice",
+    "prompt": "Which evangelist does Coptic Orthodox tradition honor as the founder of the church in Alexandria?",
+    "choices": ["Saint John", "Saint Mark", "Saint Matthew", "Saint Luke"],
+    "correct_choice": "B"
+  },
+  {
+    "id": "coptic-002",
+    "type": "multiple_choice",
+    "prompt": "In the Coptic account of Saint Mark meeting Anianus, what did Mark need Anianus to mend?",
+    "choices": ["A tent", "A water jar", "A sandal", "A fishing net"],
+    "correct_choice": "C"
+  },
+  {
+    "id": "coptic-003",
+    "type": "multiple_choice",
+    "prompt": "A reader who knows Greek recognizes most of the letters in a Coptic manuscript. Which language is Coptic a late stage of?",
+    "choices": ["Aramaic", "Egyptian", "Hebrew", "Latin"],
+    "correct_choice": "B"
+  },
+  {
+    "id": "coptic-004",
+    "type": "multiple_choice",
+    "prompt": "A Coptic Christian opens the Agpeya at sunset. What is the book organized around?",
+    "choices": ["Feasts of individual saints", "Books of the prophets", "Hours of prayer", "Journeys of the apostles"],
+    "correct_choice": "C"
+  },
+  {
+    "id": "coptic-005",
+    "type": "multiple_choice",
+    "prompt": "A reader opens the Coptic Synaxarium to today's date. What might the congregation hear?",
+    "choices": ["The life of a saint commemorated that day", "The minutes of a church council", "A list of the year's movable feasts", "The order of the books of the Bible"],
+    "correct_choice": "A"
+  },
+  {
+    "id": "coptic-006",
+    "type": "multiple_choice",
+    "prompt": "What begins on the Coptic feast of Nayrouz?",
+    "choices": ["The Nativity Fast", "The Holy Fifty Days", "Holy Week", "The Coptic new year"],
+    "correct_choice": "D"
+  },
+  {
+    "id": "coptic-007",
+    "type": "multiple_choice",
+    "prompt": "Twelve Coptic months are each thirty days long. How long is the little thirteenth month in a common year?",
+    "choices": ["Three days", "Five days", "Seven days", "Ten days"],
+    "correct_choice": "B"
+  },
+  {
+    "id": "coptic-008",
+    "type": "multiple_choice",
+    "prompt": "A Coptic parish is gathering for the long nighttime praises of Kiahk. Which feast is coming into view?",
+    "choices": ["Palm Sunday", "Pentecost", "The Ascension", "The Nativity"],
+    "correct_choice": "D"
+  },
+  {
+    "id": "coptic-009",
+    "type": "multiple_choice",
+    "prompt": "At the Coptic feast of Theophany, the Gospel takes worshippers to the River Jordan. What happens to Jesus there?",
+    "choices": ["He is baptized", "He feeds the five thousand", "He washes the disciples' feet", "He calls Zacchaeus down from a tree"],
+    "correct_choice": "A"
+  },
+  {
+    "id": "coptic-010",
+    "type": "multiple_choice",
+    "prompt": "The Coptic Fast of Jonah recalls the repentance of the people of which city?",
+    "choices": ["Jericho", "Nineveh", "Bethlehem", "Damascus"],
+    "correct_choice": "B"
+  },
+  {
+    "id": "coptic-011",
+    "type": "multiple_choice",
+    "prompt": "The Coptic feast of the Entry of the Lord into Egypt remembers the Holy Family's flight from which ruler?",
+    "choices": ["Herod", "Pontius Pilate", "King Saul", "Pharaoh Ramesses II"],
+    "correct_choice": "A"
+  },
+  {
+    "id": "coptic-012",
+    "type": "multiple_choice",
+    "prompt": "On Hosanna Sunday, Coptic families often weave little crosses from what?",
+    "choices": ["Wheat stalks", "Grapevines", "Palm fronds", "Flax stems"],
+    "correct_choice": "C"
+  },
+  {
+    "id": "coptic-013",
+    "type": "multiple_choice",
+    "prompt": "Which act of Jesus do Coptic Christians remember in the rite of the basin on Covenant Thursday?",
+    "choices": ["Mending a fisherman's net", "Washing his disciples' feet", "Drawing water for a traveler", "Anointing a blind man's eyes"],
+    "correct_choice": "B"
+  },
+  {
+    "id": "coptic-014",
+    "type": "multiple_choice",
+    "prompt": "In Coptic hymns, Mary is called Theotokos. What does that title mean?",
+    "choices": ["God-bearer", "Daughter of Zion", "Morning Star", "Queen of Peace"],
+    "correct_choice": "A"
+  },
+  {
+    "id": "coptic-015",
+    "type": "multiple_choice",
+    "prompt": "What way of life did Saint Pachomius organize for monks in Egypt?",
+    "choices": ["Changing monasteries with each season", "Living alone without meeting other monks", "Sharing prayer and work under a common rule", "Traveling from village to village in pairs"],
+    "correct_choice": "C"
+  },
+  {
+    "id": "coptic-016",
+    "type": "multiple_choice",
+    "prompt": "Which bishop of Alexandria wrote a celebrated account of the life of Saint Antony of the Desert?",
+    "choices": ["Saint Irenaeus", "Saint John Chrysostom", "Saint Augustine", "Saint Athanasius"],
+    "correct_choice": "D"
+  },
+  {
+    "id": "coptic-017",
+    "type": "multiple_choice",
+    "prompt": "Which pair of percussion instruments traditionally accompanies some Coptic Orthodox hymns?",
+    "choices": ["Frame drum and bells", "Castanets and hand drum", "Cymbals and triangle", "Claves and tambourine"],
+    "correct_choice": "C"
+  },
+  {
+    "id": "coptic-018",
+    "type": "multiple_choice",
+    "prompt": "During the Coptic Raising of Incense, what is the vessel that the priest swings on chains?",
+    "choices": ["A chalice", "A cruet", "A paten", "A censer"],
+    "correct_choice": "D"
+  },
+  {
+    "id": "coptic-019",
+    "type": "multiple_choice",
+    "prompt": "Ancient pilgrim flasks from Abu Mina often show Saint Menas standing between two kneeling animals. Which animals?",
+    "choices": ["Camels", "Deer", "Donkeys", "Lions"],
+    "correct_choice": "A"
+  },
+  {
+    "id": "coptic-020",
+    "type": "multiple_choice",
+    "prompt": "Which feast marks the end of the joyful Holy Fifty Days that follow the Coptic Feast of the Resurrection?",
+    "choices": ["The Annunciation", "The Feast of the Cross", "The Apostles' Feast", "Pentecost"],
+    "correct_choice": "D"
+  }
+]

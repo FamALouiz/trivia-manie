@@ -1,0 +1,1422 @@
+[
+  {
+    "id": "country-001",
+    "type": "multiple_choice",
+    "prompt": "On King's Day in the Netherlands, what color takes over the streets?",
+    "choices": ["Blue", "Red", "Orange", "Yellow"],
+    "correct_choice": "C"
+  },
+  {
+    "id": "country-002",
+    "type": "multiple_choice",
+    "prompt": "A Tokyo departure board lists a Shinkansen. What are you about to board?",
+    "choices": [
+      "A high-speed train",
+      "A harbor ferry",
+      "A cable car",
+      "A sleeper bus"
+    ],
+    "correct_choice": "A"
+  },
+  {
+    "id": "country-003",
+    "type": "multiple_choice",
+    "prompt": "Which country celebrates the Day of the Dead with ofrendas and marigolds?",
+    "choices": ["Brazil", "Peru", "Spain", "Mexico"],
+    "correct_choice": "D"
+  },
+  {
+    "id": "country-004",
+    "type": "multiple_choice",
+    "prompt": "A Swiss website ends in which two-letter country code?",
+    "choices": ["SW", "SZ", "CH", "SS"],
+    "correct_choice": "C"
+  },
+  {
+    "id": "country-005",
+    "type": "multiple_choice",
+    "prompt": "In Egypt, what do families traditionally decorate for Sham el-Nessim?",
+    "choices": ["Lanterns", "Eggs", "Palm baskets", "Clay pots"],
+    "correct_choice": "B"
+  },
+  {
+    "id": "country-006",
+    "type": "multiple_choice",
+    "prompt": "In which country would you pay for a Bangkok taxi in baht?",
+    "choices": ["Malaysia", "Vietnam", "Thailand", "Indonesia"],
+    "correct_choice": "C"
+  },
+  {
+    "id": "country-007",
+    "type": "multiple_choice",
+    "prompt": "A Québec sugar shack pours hot maple syrup onto what to make taffy?",
+    "choices": ["Salt", "Flour", "Sand", "Snow"],
+    "correct_choice": "D"
+  },
+  {
+    "id": "country-008",
+    "type": "multiple_choice",
+    "prompt": "The Māori tradition of haka belongs to which country?",
+    "choices": ["Fiji", "New Zealand", "Samoa", "Tonga"],
+    "correct_choice": "B"
+  },
+  {
+    "id": "country-009",
+    "type": "multiple_choice",
+    "prompt": "What do people in Spain traditionally eat at the twelve strokes of midnight on New Year's Eve?",
+    "choices": ["Olives", "Cherries", "Grapes", "Almonds"],
+    "correct_choice": "C"
+  },
+  {
+    "id": "country-010",
+    "type": "multiple_choice",
+    "prompt": "Which language would you hear in Brazil's national parliament?",
+    "choices": ["Portuguese", "Spanish", "French", "Italian"],
+    "correct_choice": "A"
+  },
+  {
+    "id": "country-011",
+    "type": "multiple_choice",
+    "prompt": "At a German child's first day of school, what shape is a Schultüte gift package?",
+    "choices": ["A cube", "A cone", "A pyramid", "A cylinder"],
+    "correct_choice": "B"
+  },
+  {
+    "id": "country-012",
+    "type": "multiple_choice",
+    "prompt": "In a Finnish sauna, where do bathers splash water to make more steam?",
+    "choices": [
+      "On hot stones",
+      "On the benches",
+      "On the ceiling",
+      "On the door"
+    ],
+    "correct_choice": "A"
+  },
+  {
+    "id": "country-013",
+    "type": "multiple_choice",
+    "prompt": "Cusco was the Inca capital. In which present-day country can you visit it?",
+    "choices": ["Mexico", "Brazil", "Venezuela", "Peru"],
+    "correct_choice": "D"
+  },
+  {
+    "id": "country-014",
+    "type": "multiple_choice",
+    "prompt": "At a Chinese Lunar New Year gathering, what usually goes inside a red gift envelope?",
+    "choices": ["Tea leaves", "Money", "Rice", "A candle"],
+    "correct_choice": "B"
+  },
+  {
+    "id": "country-015",
+    "type": "multiple_choice",
+    "prompt": "Which language gives a Montréal stop sign the word ARRÊT?",
+    "choices": ["German", "Dutch", "French", "Danish"],
+    "correct_choice": "C"
+  },
+  {
+    "id": "country-016",
+    "type": "multiple_choice",
+    "prompt": "Which country's temples include Angkor Wat, built near Siem Reap?",
+    "choices": ["Cambodia", "Thailand", "Laos", "Indonesia"],
+    "correct_choice": "A"
+  },
+  {
+    "id": "country-017",
+    "type": "multiple_choice",
+    "prompt": "You buy saffron in Marrakesh. Which currency appears on the receipt?",
+    "choices": [
+      "Moroccan dirham",
+      "Tunisian dinar",
+      "Egyptian pound",
+      "Algerian dinar"
+    ],
+    "correct_choice": "A"
+  },
+  {
+    "id": "country-018",
+    "type": "multiple_choice",
+    "prompt": "Which country is home to the original Oktoberfest in Munich?",
+    "choices": ["Austria", "Germany", "Switzerland", "Belgium"],
+    "correct_choice": "B"
+  },
+  {
+    "id": "country-019",
+    "type": "multiple_choice",
+    "prompt": "In which pair of countries do drivers keep to the left?",
+    "choices": [
+      "France and Ireland",
+      "Italy and Australia",
+      "Greece and New Zealand",
+      "Japan and the UK"
+    ],
+    "correct_choice": "D"
+  },
+  {
+    "id": "country-020",
+    "type": "multiple_choice",
+    "prompt": "How did medieval builders make the churches at Lalibela in Ethiopia?",
+    "choices": [
+      "Stacked sun-dried mud bricks",
+      "Fitted cedar beams together",
+      "Wove reeds into vaulted roofs",
+      "Carved them out of bedrock"
+    ],
+    "correct_choice": "D"
+  },
+  {
+    "id": "flag-001",
+    "type": "multiple_choice",
+    "prompt": "On Lebanon's flag, which tree stands between the two red bands?",
+    "choices": ["A cedar", "An olive tree", "A palm", "A cypress"],
+    "correct_choice": "A"
+  },
+  {
+    "id": "flag-002",
+    "type": "multiple_choice",
+    "prompt": "What color is the star on Morocco's red flag?",
+    "choices": ["White", "Gold", "Black", "Green"],
+    "correct_choice": "D"
+  },
+  {
+    "id": "flag-003",
+    "type": "multiple_choice",
+    "prompt": "What makes Nepal's national flag unusual when you trace its outline?",
+    "choices": [
+      "Two stacked pennants",
+      "A swallowtail cutout",
+      "A diamond shape",
+      "A rounded lower edge"
+    ],
+    "correct_choice": "A"
+  },
+  {
+    "id": "flag-004",
+    "type": "multiple_choice",
+    "prompt": "Which flag puts a yellow diamond around a blue globe?",
+    "choices": ["Colombia", "Bolivia", "Guyana", "Brazil"],
+    "correct_choice": "D"
+  },
+  {
+    "id": "flag-005",
+    "type": "multiple_choice",
+    "prompt": "What sits in the middle of Egypt's white stripe?",
+    "choices": ["A crescent", "An eagle", "A sun", "A pair of swords"],
+    "correct_choice": "B"
+  },
+  {
+    "id": "flag-006",
+    "type": "multiple_choice",
+    "prompt": "Which flag runs green, white, then orange as you move away from the pole?",
+    "choices": ["Côte d’Ivoire", "Ireland", "Italy", "India"],
+    "correct_choice": "B"
+  },
+  {
+    "id": "flag-007",
+    "type": "multiple_choice",
+    "prompt": "On Japan's national flag, what does the red disc represent?",
+    "choices": ["The moon", "A mirror", "The sun", "A volcano"],
+    "correct_choice": "C"
+  },
+  {
+    "id": "flag-008",
+    "type": "multiple_choice",
+    "prompt": "Which country's flag has a blue Star of David between two blue stripes?",
+    "choices": ["Greece", "Israel", "Finland", "Honduras"],
+    "correct_choice": "B"
+  },
+  {
+    "id": "flag-009",
+    "type": "multiple_choice",
+    "prompt": "Which shape runs across South Africa's flag where the colored bands meet?",
+    "choices": [
+      "An upright cross",
+      "A diagonal X",
+      "A sideways Y",
+      "A five-pointed star"
+    ],
+    "correct_choice": "C"
+  },
+  {
+    "id": "flag-010",
+    "type": "multiple_choice",
+    "prompt": "What does the lion on Sri Lanka's flag hold in one paw?",
+    "choices": ["A torch", "A key", "A sword", "A branch"],
+    "correct_choice": "C"
+  },
+  {
+    "id": "flag-011",
+    "type": "multiple_choice",
+    "prompt": "Picture Canada's flag. How wide is the white center compared with one red side panel?",
+    "choices": [
+      "Twice as wide",
+      "The same width",
+      "Half as wide",
+      "Three times as wide"
+    ],
+    "correct_choice": "A"
+  },
+  {
+    "id": "flag-012",
+    "type": "multiple_choice",
+    "prompt": "On South Korea's flag, what color pairs with red in the central circle?",
+    "choices": ["Yellow", "Green", "Black", "Blue"],
+    "correct_choice": "D"
+  },
+  {
+    "id": "flag-013",
+    "type": "multiple_choice",
+    "prompt": "Which Nordic country uses a blue cross on a white field?",
+    "choices": ["Finland", "Sweden", "Norway", "Iceland"],
+    "correct_choice": "A"
+  },
+  {
+    "id": "flag-014",
+    "type": "multiple_choice",
+    "prompt": "A flag designer adds a blue wheel to a saffron, white and green tricolor. Which flag is it?",
+    "choices": ["India", "Ireland", "Niger", "Iran"],
+    "correct_choice": "A"
+  },
+  {
+    "id": "flag-015",
+    "type": "multiple_choice",
+    "prompt": "What lies beneath the Arabic inscription on Saudi Arabia's flag?",
+    "choices": ["A crescent", "A palm tree", "A sword", "A star"],
+    "correct_choice": "C"
+  },
+  {
+    "id": "flag-016",
+    "type": "multiple_choice",
+    "prompt": "Mexico and Italy both fly green, white and red. What appears on Mexico's white stripe?",
+    "choices": [
+      "A sun with a face",
+      "A tower with a crown",
+      "A shield with five stars",
+      "An eagle holding a snake"
+    ],
+    "correct_choice": "D"
+  },
+  {
+    "id": "flag-017",
+    "type": "multiple_choice",
+    "prompt": "Which country's flag shows a white dragon across yellow and orange fields?",
+    "choices": ["Nepal", "Bhutan", "Mongolia", "Sri Lanka"],
+    "correct_choice": "B"
+  },
+  {
+    "id": "flag-018",
+    "type": "multiple_choice",
+    "prompt": "Which flag appears in the upper corner of Australia's national flag?",
+    "choices": [
+      "The Southern Cross alone",
+      "The St George's Cross alone",
+      "The Union Jack",
+      "The Welsh dragon"
+    ],
+    "correct_choice": "C"
+  },
+  {
+    "id": "flag-019",
+    "type": "multiple_choice",
+    "prompt": "Which flag has a golden diagonal cross separating green and black triangles?",
+    "choices": ["Kenya", "Vanuatu", "South Africa", "Jamaica"],
+    "correct_choice": "D"
+  },
+  {
+    "id": "flag-020",
+    "type": "multiple_choice",
+    "prompt": "Which country's plain two-band flag is white on top and red below?",
+    "choices": ["Indonesia", "Poland", "Monaco", "Ukraine"],
+    "correct_choice": "B"
+  },
+  {
+    "id": "food-001",
+    "type": "multiple_choice",
+    "prompt": "What gives a cold glass of Egyptian karkadeh its deep red color?",
+    "choices": ["Rose petals", "Pomegranate", "Red grapes", "Hibiscus"],
+    "correct_choice": "D"
+  },
+  {
+    "id": "food-002",
+    "type": "multiple_choice",
+    "prompt": "Which cheese is whipped into the creamy layer of a classic tiramisu?",
+    "choices": ["Ricotta", "Burrata", "Mascarpone", "Mozzarella"],
+    "correct_choice": "C"
+  },
+  {
+    "id": "food-003",
+    "type": "multiple_choice",
+    "prompt": "What gives a bowl of Egyptian koshary its signature crunchy topping?",
+    "choices": [
+      "Toasted almonds",
+      "Sesame seeds",
+      "Fried onions",
+      "Crushed flatbread"
+    ],
+    "correct_choice": "C"
+  },
+  {
+    "id": "food-004",
+    "type": "multiple_choice",
+    "prompt": "Ordering an affogato in Italy gets you espresso poured over what?",
+    "choices": ["Gelato", "Sponge cake", "Whipped cream", "Crushed ice"],
+    "correct_choice": "A"
+  },
+  {
+    "id": "food-005",
+    "type": "multiple_choice",
+    "prompt": "What are the slippery pearls in classic bubble tea usually made from?",
+    "choices": ["Tapioca starch", "Rice flour", "Gelatin", "Potato flakes"],
+    "correct_choice": "A"
+  },
+  {
+    "id": "food-006",
+    "type": "multiple_choice",
+    "prompt": "Traditional Egyptian ta‘ameya starts with which bean?",
+    "choices": ["Chickpeas", "Fava beans", "Kidney beans", "White beans"],
+    "correct_choice": "B"
+  },
+  {
+    "id": "food-007",
+    "type": "multiple_choice",
+    "prompt": "Which spice gives a classic paella its golden color and floral aroma?",
+    "choices": ["Paprika", "Cumin", "Saffron", "Cardamom"],
+    "correct_choice": "C"
+  },
+  {
+    "id": "food-008",
+    "type": "multiple_choice",
+    "prompt": "An espresso macchiato gets its pale mark from a little of what?",
+    "choices": [
+      "Cocoa powder",
+      "Vanilla syrup",
+      "Shaved chocolate",
+      "Milk foam"
+    ],
+    "correct_choice": "D"
+  },
+  {
+    "id": "food-009",
+    "type": "multiple_choice",
+    "prompt": "Cut into a Scotch egg. What's wrapped directly around the boiled egg?",
+    "choices": [
+      "Mashed potato",
+      "Puff pastry",
+      "Sausage meat",
+      "Grated cheese"
+    ],
+    "correct_choice": "C"
+  },
+  {
+    "id": "food-010",
+    "type": "multiple_choice",
+    "prompt": "Which herb would you muddle with lime for a classic mojito?",
+    "choices": ["Basil", "Rosemary", "Mint", "Sage"],
+    "correct_choice": "C"
+  },
+  {
+    "id": "food-011",
+    "type": "multiple_choice",
+    "prompt": "A baker uses whipped chickpea liquid in vegan meringues. Which ingredient does it replace?",
+    "choices": [
+      "Caster sugar",
+      "Vanilla extract",
+      "Cream of tartar",
+      "Egg whites"
+    ],
+    "correct_choice": "D"
+  },
+  {
+    "id": "food-012",
+    "type": "multiple_choice",
+    "prompt": "Which part of molokhia is chopped to make the classic Egyptian green soup?",
+    "choices": ["Leaves", "Roots", "Seeds", "Flower buds"],
+    "correct_choice": "A"
+  },
+  {
+    "id": "food-013",
+    "type": "multiple_choice",
+    "prompt": "When you lift a slice of baklava, which pastry makes those paper-thin layers?",
+    "choices": ["Puff pastry", "Filo", "Shortcrust", "Choux"],
+    "correct_choice": "B"
+  },
+  {
+    "id": "food-014",
+    "type": "multiple_choice",
+    "prompt": "Which ingredient gives traditional guacamole most of its creamy texture?",
+    "choices": ["Sour cream", "Mashed peas", "Cream cheese", "Avocado"],
+    "correct_choice": "D"
+  },
+  {
+    "id": "food-015",
+    "type": "multiple_choice",
+    "prompt": "At a sushi counter, what is the defining seasoning in sushi rice?",
+    "choices": ["Soy sauce", "Vinegar", "Sesame oil", "Fish sauce"],
+    "correct_choice": "B"
+  },
+  {
+    "id": "food-016",
+    "type": "multiple_choice",
+    "prompt": "Which fruit is dried to make the sheets used in Egypt's qamar el-din drink?",
+    "choices": ["Apricot", "Mango", "Peach", "Persimmon"],
+    "correct_choice": "A"
+  },
+  {
+    "id": "food-017",
+    "type": "multiple_choice",
+    "prompt": "A recipe asks for tahini. Which seeds are ground to make it?",
+    "choices": [
+      "Sunflower seeds",
+      "Pumpkin seeds",
+      "Poppy seeds",
+      "Sesame seeds"
+    ],
+    "correct_choice": "D"
+  },
+  {
+    "id": "food-018",
+    "type": "multiple_choice",
+    "prompt": "What does al dente tell you about cooked pasta?",
+    "choices": [
+      "It has a hollow center",
+      "It still has some bite",
+      "It was made with eggs",
+      "It was cooked in broth"
+    ],
+    "correct_choice": "B"
+  },
+  {
+    "id": "food-019",
+    "type": "multiple_choice",
+    "prompt": "Which drink is traditionally made by whisking powdered green tea into water?",
+    "choices": ["Oolong", "Matcha", "Rooibos", "Masala chai"],
+    "correct_choice": "B"
+  },
+  {
+    "id": "food-020",
+    "type": "multiple_choice",
+    "prompt": "Which Egyptian dessert bakes pieces of bread or pastry in sweetened milk?",
+    "choices": ["Om Ali", "Basbousa", "Zalabya", "Kahk"],
+    "correct_choice": "A"
+  },
+  {
+    "id": "geo-001",
+    "type": "multiple_choice",
+    "prompt": "A ship leaves the Mediterranean through the Suez Canal. Which sea does it enter?",
+    "choices": ["Black Sea", "Red Sea", "Arabian Sea", "Caspian Sea"],
+    "correct_choice": "B"
+  },
+  {
+    "id": "geo-002",
+    "type": "multiple_choice",
+    "prompt": "Which river would you cross walking from Buda to Pest?",
+    "choices": ["Danube", "Rhine", "Seine", "Vistula"],
+    "correct_choice": "A"
+  },
+  {
+    "id": "geo-003",
+    "type": "multiple_choice",
+    "prompt": "At the December solstice, which capital has the fewest hours between sunrise and sunset?",
+    "choices": ["Dublin", "Oslo", "Berlin", "Warsaw"],
+    "correct_choice": "B"
+  },
+  {
+    "id": "geo-004",
+    "type": "multiple_choice",
+    "prompt": "At Giza, you're on the west bank of the Nile. Which way does the river flow toward its delta?",
+    "choices": ["North", "South", "East", "West"],
+    "correct_choice": "A"
+  },
+  {
+    "id": "geo-005",
+    "type": "multiple_choice",
+    "prompt": "Which mountain range runs along the western edge of South America?",
+    "choices": ["The Andes", "The Rockies", "The Alps", "The Atlas Mountains"],
+    "correct_choice": "A"
+  },
+  {
+    "id": "geo-006",
+    "type": "multiple_choice",
+    "prompt": "Across the Strait of Gibraltar from Spain, which country comes into view?",
+    "choices": ["Morocco", "Tunisia", "Algeria", "Libya"],
+    "correct_choice": "A"
+  },
+  {
+    "id": "geo-007",
+    "type": "multiple_choice",
+    "prompt": "Which pair of countries shares a land border?",
+    "choices": [
+      "Italy and Croatia",
+      "Portugal and Spain",
+      "Greece and Cyprus",
+      "France and Portugal"
+    ],
+    "correct_choice": "B"
+  },
+  {
+    "id": "geo-008",
+    "type": "multiple_choice",
+    "prompt": "The Equator passes through which of these countries?",
+    "choices": ["Egypt", "Morocco", "South Africa", "Kenya"],
+    "correct_choice": "D"
+  },
+  {
+    "id": "geo-009",
+    "type": "multiple_choice",
+    "prompt": "You cross from mainland Egypt into Sinai. Which continent are you now in?",
+    "choices": ["Europe", "Africa", "Asia", "South America"],
+    "correct_choice": "C"
+  },
+  {
+    "id": "geo-010",
+    "type": "multiple_choice",
+    "prompt": "Which ocean washes the beaches of both Brazil and Portugal?",
+    "choices": ["Pacific", "Indian", "Atlantic", "Arctic"],
+    "correct_choice": "C"
+  },
+  {
+    "id": "geo-011",
+    "type": "multiple_choice",
+    "prompt": "A road trip circles Lake Victoria. Which of these countries lies on its shore?",
+    "choices": ["Ethiopia", "Uganda", "Zambia", "Malawi"],
+    "correct_choice": "B"
+  },
+  {
+    "id": "geo-012",
+    "type": "multiple_choice",
+    "prompt": "Which island is separated from mainland Africa by the Mozambique Channel?",
+    "choices": ["Sicily", "Sri Lanka", "Madagascar", "Sumatra"],
+    "correct_choice": "C"
+  },
+  {
+    "id": "geo-013",
+    "type": "multiple_choice",
+    "prompt": "Which city sits closest to the latitude of New York City?",
+    "choices": ["London", "Cairo", "Helsinki", "Rome"],
+    "correct_choice": "D"
+  },
+  {
+    "id": "geo-014",
+    "type": "multiple_choice",
+    "prompt": "Starting at Egypt's southern border and following the Nile downstream, which city do you reach first?",
+    "choices": ["Luxor", "Minya", "Aswan", "Cairo"],
+    "correct_choice": "C"
+  },
+  {
+    "id": "geo-015",
+    "type": "multiple_choice",
+    "prompt": "Which of these seas has no coastline because ocean currents form its boundaries?",
+    "choices": ["Sargasso Sea", "Baltic Sea", "Aegean Sea", "Adriatic Sea"],
+    "correct_choice": "A"
+  },
+  {
+    "id": "geo-016",
+    "type": "multiple_choice",
+    "prompt": "Which country surrounds Lesotho on every side?",
+    "choices": ["Namibia", "Botswana", "Zimbabwe", "South Africa"],
+    "correct_choice": "D"
+  },
+  {
+    "id": "geo-017",
+    "type": "multiple_choice",
+    "prompt": "On a map of Italy's boot, which island sits just off the toe?",
+    "choices": ["Sardinia", "Corsica", "Crete", "Sicily"],
+    "correct_choice": "D"
+  },
+  {
+    "id": "geo-018",
+    "type": "multiple_choice",
+    "prompt": "Which strait splits the European and Asian sides of Istanbul?",
+    "choices": [
+      "Strait of Hormuz",
+      "Strait of Messina",
+      "Bosporus",
+      "Strait of Malacca"
+    ],
+    "correct_choice": "C"
+  },
+  {
+    "id": "geo-019",
+    "type": "multiple_choice",
+    "prompt": "Which country is across the Tasman Sea from Australia?",
+    "choices": ["Indonesia", "New Zealand", "Papua New Guinea", "Fiji"],
+    "correct_choice": "B"
+  },
+  {
+    "id": "geo-020",
+    "type": "multiple_choice",
+    "prompt": "Which mountain range forms much of the land border between France and Spain?",
+    "choices": ["The Alps", "The Apennines", "The Carpathians", "The Pyrenees"],
+    "correct_choice": "D"
+  },
+  {
+    "id": "sport-001",
+    "type": "multiple_choice",
+    "prompt": "In football (soccer), one player scores three goals in a match. What's that called?",
+    "choices": ["A hat-trick", "A clean sheet", "A treble", "A brace"],
+    "correct_choice": "A"
+  },
+  {
+    "id": "sport-002",
+    "type": "multiple_choice",
+    "prompt": "In padel, a shot bounces once on your side, then hits your back glass. What can you do?",
+    "choices": [
+      "Claim the point",
+      "Return it before the next bounce",
+      "Ask to replay the point",
+      "Let it bounce once more"
+    ],
+    "correct_choice": "B"
+  },
+  {
+    "id": "sport-003",
+    "type": "multiple_choice",
+    "prompt": "A table tennis game reaches 10–10. What lead does a player need to win?",
+    "choices": ["One point", "Three points", "Four points", "Two points"],
+    "correct_choice": "D"
+  },
+  {
+    "id": "sport-004",
+    "type": "multiple_choice",
+    "prompt": "A basketball player scores with both feet just inside the three-point line. What is the basket worth?",
+    "choices": ["One point", "Three points", "Two points", "Four points"],
+    "correct_choice": "C"
+  },
+  {
+    "id": "sport-005",
+    "type": "multiple_choice",
+    "prompt": "In tennis, what does the umpire call when the score reaches 40–40?",
+    "choices": ["Love", "Advantage", "Deuce", "Break point"],
+    "correct_choice": "C"
+  },
+  {
+    "id": "sport-006",
+    "type": "multiple_choice",
+    "prompt": "In football, a defender sends the ball over their own goal line, wide of the goal. What's the restart?",
+    "choices": [
+      "A corner kick",
+      "A goal kick",
+      "A throw-in",
+      "An indirect free kick"
+    ],
+    "correct_choice": "A"
+  },
+  {
+    "id": "sport-007",
+    "type": "multiple_choice",
+    "prompt": "From the back of a badminton court, you play softly to land just beyond the net. Which shot is that?",
+    "choices": ["A clear", "A smash", "A drop shot", "A drive"],
+    "correct_choice": "C"
+  },
+  {
+    "id": "sport-008",
+    "type": "multiple_choice",
+    "prompt": "In indoor volleyball, which specialist wears a different-colored jersey from their teammates?",
+    "choices": [
+      "The setter",
+      "The captain",
+      "The middle blocker",
+      "The libero"
+    ],
+    "correct_choice": "D"
+  },
+  {
+    "id": "sport-009",
+    "type": "multiple_choice",
+    "prompt": "A golfer finishes a par-four hole in three strokes. What goes on the scorecard?",
+    "choices": ["Eagle", "Birdie", "Bogey", "Par"],
+    "correct_choice": "B"
+  },
+  {
+    "id": "sport-010",
+    "type": "multiple_choice",
+    "prompt": "An otherwise legal table tennis serve clips the net and lands correctly. What's the call?",
+    "choices": [
+      "Point to the receiver",
+      "Point to the server",
+      "Switch servers",
+      "Replay the serve"
+    ],
+    "correct_choice": "D"
+  },
+  {
+    "id": "sport-011",
+    "type": "multiple_choice",
+    "prompt": "In cricket, a batter hits the ball over the boundary without a bounce. How many runs from the hit?",
+    "choices": ["Four", "Three", "Six", "Five"],
+    "correct_choice": "C"
+  },
+  {
+    "id": "sport-012",
+    "type": "multiple_choice",
+    "prompt": "Which surface gives the French Open tennis court its rusty orange color?",
+    "choices": ["Grass", "Clay", "Rubber", "Acrylic"],
+    "correct_choice": "B"
+  },
+  {
+    "id": "sport-013",
+    "type": "multiple_choice",
+    "prompt": "In a padel serve, what does the server do with the ball before striking it?",
+    "choices": [
+      "Toss it above the head",
+      "Bounce it on the ground",
+      "Tap it against the glass",
+      "Balance it on the racket"
+    ],
+    "correct_choice": "B"
+  },
+  {
+    "id": "sport-014",
+    "type": "multiple_choice",
+    "prompt": "A keeper picks up a teammate's deliberate kick in their own penalty area. What do the opponents get?",
+    "choices": [
+      "An indirect free kick",
+      "A penalty kick",
+      "A corner kick",
+      "A dropped ball"
+    ],
+    "correct_choice": "A"
+  },
+  {
+    "id": "sport-015",
+    "type": "multiple_choice",
+    "prompt": "Which swimming stroke starts an Olympic race with the swimmers already in the water?",
+    "choices": ["Freestyle", "Butterfly", "Backstroke", "Breaststroke"],
+    "correct_choice": "C"
+  },
+  {
+    "id": "sport-016",
+    "type": "multiple_choice",
+    "prompt": "In rugby union, grounding the ball in the opponents' in-goal area can score what?",
+    "choices": ["A try", "A conversion", "A drop goal", "A penalty goal"],
+    "correct_choice": "A"
+  },
+  {
+    "id": "sport-017",
+    "type": "multiple_choice",
+    "prompt": "In a squash rally, your shot hits the tin low on the front wall. What happens?",
+    "choices": [
+      "You lose the rally",
+      "You replay the rally",
+      "You get a second shot",
+      "You win the rally"
+    ],
+    "correct_choice": "A"
+  },
+  {
+    "id": "sport-018",
+    "type": "multiple_choice",
+    "prompt": "Which athletics relay keeps each runner in their own lane for the entire race?",
+    "choices": ["4 × 400 m outdoors", "4 × 800 m", "4 × 1500 m", "4 × 100 m"],
+    "correct_choice": "D"
+  },
+  {
+    "id": "sport-019",
+    "type": "multiple_choice",
+    "prompt": "What does the chequered flag tell a Formula One driver at the end of a race?",
+    "choices": [
+      "The track is slippery",
+      "The race has finished",
+      "Overtaking is forbidden",
+      "The safety car is out"
+    ],
+    "correct_choice": "B"
+  },
+  {
+    "id": "sport-020",
+    "type": "multiple_choice",
+    "prompt": "In indoor handball, what is the standard distance for a penalty throw?",
+    "choices": ["Six metres", "Nine metres", "Eleven metres", "Seven metres"],
+    "correct_choice": "D"
+  },
+  {
+    "id": "expr-001",
+    "type": "multiple_choice",
+    "prompt": "A friend spills the beans about your surprise party. What did they do?",
+    "choices": [
+      "Got the date wrong",
+      "Forgot to invite someone",
+      "Gave away the secret",
+      "Cancelled the booking"
+    ],
+    "correct_choice": "C"
+  },
+  {
+    "id": "expr-002",
+    "type": "multiple_choice",
+    "prompt": "After a neighbor carries your bags, you say «كتر خيرك». What are you expressing?",
+    "choices": ["Relief", "Congratulations", "Good luck", "Gratitude"],
+    "correct_choice": "D"
+  },
+  {
+    "id": "expr-003",
+    "type": "multiple_choice",
+    "prompt": "At dinner in Cairo, a guest tells the cook «تسلم إيدك». What prompted it?",
+    "choices": [
+      "The bill arrived",
+      "A guest needed seconds",
+      "The food tasted great",
+      "Someone raised a toast"
+    ],
+    "correct_choice": "C"
+  },
+  {
+    "id": "expr-004",
+    "type": "multiple_choice",
+    "prompt": "Your teammate says the ball is in your court. Whose move is it?",
+    "choices": ["Theirs", "Yours", "The referee's", "Nobody's yet"],
+    "correct_choice": "B"
+  },
+  {
+    "id": "expr-005",
+    "type": "multiple_choice",
+    "prompt": "In Egyptian Arabic, «واحدة واحدة» is good advice when someone is doing what?",
+    "choices": [
+      "Keeping everyone waiting",
+      "Rushing through a task",
+      "Speaking too softly",
+      "Forgetting to take a turn"
+    ],
+    "correct_choice": "B"
+  },
+  {
+    "id": "expr-006",
+    "type": "multiple_choice",
+    "prompt": "A friend says a train ticket cost an arm and a leg. What surprised them?",
+    "choices": [
+      "The price",
+      "The distance",
+      "The journey time",
+      "The waiting list"
+    ],
+    "correct_choice": "A"
+  },
+  {
+    "id": "expr-007",
+    "type": "multiple_choice",
+    "prompt": "A colleague tells a joke to break the ice. What are they trying to do?",
+    "choices": [
+      "Get people talking comfortably",
+      "Bring the meeting to an end",
+      "Get everyone to agree",
+      "Change an unpopular decision"
+    ],
+    "correct_choice": "A"
+  },
+  {
+    "id": "expr-008",
+    "type": "multiple_choice",
+    "prompt": "Your Egyptian host opens the door and says «نورتنا». What are they doing?",
+    "choices": [
+      "Welcoming you warmly",
+      "Asking when you'll leave",
+      "Offering you a lift",
+      "Introducing themselves"
+    ],
+    "correct_choice": "A"
+  },
+  {
+    "id": "expr-009",
+    "type": "multiple_choice",
+    "prompt": "Which phrase fits someone who turns a small problem into a huge one?",
+    "choices": [
+      "Read between the lines",
+      "Get the ball rolling",
+      "Go the extra mile",
+      "Make a mountain out of a molehill"
+    ],
+    "correct_choice": "D"
+  },
+  {
+    "id": "expr-010",
+    "type": "multiple_choice",
+    "prompt": "You apologize for stepping on a friend's shoe. They smile and say «معلش». What do they mean here?",
+    "choices": [
+      "It's okay",
+      "Let me through",
+      "I didn't hear you",
+      "Give me a minute"
+    ],
+    "correct_choice": "A"
+  },
+  {
+    "id": "expr-011",
+    "type": "multiple_choice",
+    "prompt": "An Egyptian teammate says «إيد واحدة ما تسقفش». What are they asking for?",
+    "choices": ["Patience", "Teamwork", "Silence", "A round of applause"],
+    "correct_choice": "B"
+  },
+  {
+    "id": "expr-012",
+    "type": "multiple_choice",
+    "prompt": "When a project is back to square one, where does the team stand?",
+    "choices": [
+      "Starting again",
+      "One step from finishing",
+      "Ahead of schedule",
+      "Waiting for a vote"
+    ],
+    "correct_choice": "A"
+  },
+  {
+    "id": "expr-013",
+    "type": "multiple_choice",
+    "prompt": "You ask a friend for a small favor. They smile and say «من عيني». What's their answer?",
+    "choices": [
+      "Let me check first",
+      "I'd be happy to",
+      "Ask me another day",
+      "Someone else is doing it"
+    ],
+    "correct_choice": "B"
+  },
+  {
+    "id": "expr-014",
+    "type": "multiple_choice",
+    "prompt": "Your friend tells you to take a rumor with a grain of salt. How should you treat it?",
+    "choices": [
+      "As a secret",
+      "As urgent news",
+      "As a compliment",
+      "With some doubt"
+    ],
+    "correct_choice": "D"
+  },
+  {
+    "id": "expr-015",
+    "type": "multiple_choice",
+    "prompt": "Someone says “break a leg” before you go on stage. What do they wish you?",
+    "choices": [
+      "A quick recovery",
+      "A short performance",
+      "Good luck",
+      "An encore"
+    ],
+    "correct_choice": "C"
+  },
+  {
+    "id": "expr-016",
+    "type": "multiple_choice",
+    "prompt": "At a party in Cairo, someone describes a guest as «دمه خفيف». What's the compliment?",
+    "choices": [
+      "He's generous",
+      "He's a smooth dancer",
+      "He's funny",
+      "He's a good listener"
+    ],
+    "correct_choice": "C"
+  },
+  {
+    "id": "expr-017",
+    "type": "multiple_choice",
+    "prompt": "A friend offers you a rain check on dinner. What are they suggesting?",
+    "choices": [
+      "Splitting the bill",
+      "Moving to an indoor table",
+      "Inviting another guest",
+      "Meeting another time"
+    ],
+    "correct_choice": "D"
+  },
+  {
+    "id": "expr-018",
+    "type": "multiple_choice",
+    "prompt": "Which animal finishes the Egyptian saying «القرد في عين أمه ...»?",
+    "choices": ["أسد", "حصان", "غزال", "نمر"],
+    "correct_choice": "C"
+  },
+  {
+    "id": "expr-019",
+    "type": "multiple_choice",
+    "prompt": "An Egyptian says two people are «زي السمن على العسل». How are those two getting along?",
+    "choices": [
+      "They're keeping their distance",
+      "They're always competing",
+      "They've only just met",
+      "They're great together"
+    ],
+    "correct_choice": "D"
+  },
+  {
+    "id": "expr-020",
+    "type": "multiple_choice",
+    "prompt": "At the end of a long shift, what does “let's call it a day” suggest?",
+    "choices": [
+      "Pick a date to meet",
+      "Stop working for now",
+      "Review the day's mistakes",
+      "Start the next task"
+    ],
+    "correct_choice": "B"
+  },
+  {
+    "id": "movie-001",
+    "type": "multiple_choice",
+    "prompt": "In Ghazal El Banat (1949), a pasha hires Hamam to tutor his daughter Leila. Which subject does he teach?",
+    "choices": ["French", "Mathematics", "Arabic", "History"],
+    "correct_choice": "C"
+  },
+  {
+    "id": "movie-002",
+    "type": "multiple_choice",
+    "prompt": "Who plays Khalaf, the scholarship student in Saeedi Fil Gameaa Al Amerikeya (1998)?",
+    "choices": [
+      "Ahmed El Sakka",
+      "Alaa Wali El Din",
+      "Tarek Lotfy",
+      "Mohamed Henedy"
+    ],
+    "correct_choice": "D"
+  },
+  {
+    "id": "movie-003",
+    "type": "multiple_choice",
+    "prompt": "In Zaki Chan (2005), what job does Ahmed Helmy's character talk his way into with a wealthy family?",
+    "choices": ["Chauffeur", "Bodyguard", "Private tutor", "Personal trainer"],
+    "correct_choice": "B"
+  },
+  {
+    "id": "movie-004",
+    "type": "multiple_choice",
+    "prompt": "Hanuma sells drinks at the railway station in Bab El Hadid (Cairo Station, 1958). What does Qinawi sell there?",
+    "choices": ["Newspapers", "Train tickets", "Cigarettes", "Sandwiches"],
+    "correct_choice": "A"
+  },
+  {
+    "id": "movie-005",
+    "type": "multiple_choice",
+    "prompt": "Whose novel became Doaa Al Karawan (The Nightingale's Prayer, 1959), the film starring Faten Hamama as Amna?",
+    "choices": [
+      "Naguib Mahfouz",
+      "Yusuf Idris",
+      "Tawfiq al-Hakim",
+      "Taha Hussein"
+    ],
+    "correct_choice": "D"
+  },
+  {
+    "id": "movie-006",
+    "type": "multiple_choice",
+    "prompt": "What does Sheikh Hosni dream of riding through the neighborhood in El Kit Kat (1991)?",
+    "choices": ["A horse", "A motorcycle", "A bicycle", "A camel"],
+    "correct_choice": "B"
+  },
+  {
+    "id": "movie-007",
+    "type": "multiple_choice",
+    "prompt": "In Africano (2001), Badr travels abroad after his uncle dies. In which country does he find the safari park?",
+    "choices": ["Kenya", "Tanzania", "South Africa", "Zimbabwe"],
+    "correct_choice": "C"
+  },
+  {
+    "id": "movie-008",
+    "type": "multiple_choice",
+    "prompt": "Which actor plays Ibrahim, the fugitive who takes shelter with a family in Fi Baytena Ragol (A Man in Our House, 1961)?",
+    "choices": ["Omar Sharif", "Rushdy Abaza", "Ahmed Mazhar", "Farid Shawky"],
+    "correct_choice": "A"
+  },
+  {
+    "id": "movie-009",
+    "type": "multiple_choice",
+    "prompt": "In Merati Modir Aam (1966), Salah Zulfikar's character finds himself working for his wife. Which actress plays his new boss?",
+    "choices": ["Shadia", "Hind Rostom", "Faten Hamama", "Lobna Abdel Aziz"],
+    "correct_choice": "A"
+  },
+  {
+    "id": "movie-010",
+    "type": "multiple_choice",
+    "prompt": "How does Hebba bring women's stories to the public in Ehky Ya Shahrazad (Scheherazade, Tell Me a Story, 2009)?",
+    "choices": [
+      "She writes a newspaper column",
+      "She stages plays",
+      "She hosts a TV talk show",
+      "She runs a radio phone-in"
+    ],
+    "correct_choice": "C"
+  },
+  {
+    "id": "movie-011",
+    "type": "multiple_choice",
+    "prompt": "Which Egyptian comedy from 2000 follows Salah as he takes over his father Ashour's school?",
+    "choices": ["Zaki Chan", "El Nazer", "Africano", "Keda Reda"],
+    "correct_choice": "B"
+  },
+  {
+    "id": "movie-012",
+    "type": "multiple_choice",
+    "prompt": "In Al-Momia (The Night of Counting the Years, 1969), where does Wannis's family get the antiquities it sells?",
+    "choices": [
+      "From a palace storeroom",
+      "From a sunken ship",
+      "From a museum collection",
+      "From ancient royal tombs"
+    ],
+    "correct_choice": "D"
+  },
+  {
+    "id": "movie-013",
+    "type": "multiple_choice",
+    "prompt": "Who plays the university student who also dances at weddings in Khalli Balak Min Zouzou (1972)?",
+    "choices": ["Taheyya Kariokka", "Nadia Lutfi", "Soad Hosny", "Mervat Amin"],
+    "correct_choice": "C"
+  },
+  {
+    "id": "movie-014",
+    "type": "multiple_choice",
+    "prompt": "In El Erhab Wel Kabab (1992), what paperwork brings Adel Imam's character to the Mogamma in Tahrir Square?",
+    "choices": [
+      "A passport renewal",
+      "A school transfer",
+      "A building permit",
+      "A marriage certificate"
+    ],
+    "correct_choice": "B"
+  },
+  {
+    "id": "movie-015",
+    "type": "multiple_choice",
+    "prompt": "Who wrote the novel that Marwan Hamed adapted for the screen as The Yacoubian Building (2006)?",
+    "choices": [
+      "Ihsan Abdel Quddous",
+      "Naguib Mahfouz",
+      "Ibrahim Aslan",
+      "Alaa Al Aswany"
+    ],
+    "correct_choice": "D"
+  },
+  {
+    "id": "movie-016",
+    "type": "multiple_choice",
+    "prompt": "When his father's business faces auction in Sawwaq El Autobis (The Bus Driver, 1982), what is Hassan trying to save?",
+    "choices": [
+      "A carpentry workshop",
+      "A taxi garage",
+      "A print shop",
+      "A bakery"
+    ],
+    "correct_choice": "A"
+  },
+  {
+    "id": "movie-017",
+    "type": "multiple_choice",
+    "prompt": "In El Keif (1985), singer Gamal has a brother named Salah, played by Yehia El Fakharany. What is Salah's profession?",
+    "choices": ["Lawyer", "Chemist", "Journalist", "Accountant"],
+    "correct_choice": "B"
+  },
+  {
+    "id": "movie-018",
+    "type": "multiple_choice",
+    "prompt": "Nagwa comes to Cairo on a school trip in Fi Sha'et Masr El Gedida (In the Heliopolis Flat, 2007). Who is she hoping to find?",
+    "choices": [
+      "Her childhood neighbor",
+      "Her older sister",
+      "Her first music teacher",
+      "Her former headmistress"
+    ],
+    "correct_choice": "C"
+  },
+  {
+    "id": "movie-019",
+    "type": "multiple_choice",
+    "prompt": "What does Durriya spend years trying to obtain in court in Urid Hallan (I Want a Solution, 1975)?",
+    "choices": [
+      "A divorce",
+      "An inheritance",
+      "A business license",
+      "A title deed"
+    ],
+    "correct_choice": "A"
+  },
+  {
+    "id": "movie-020",
+    "type": "multiple_choice",
+    "prompt": "In which 2007 comedy does Ahmed Helmy play Bibo, Semsem and El Prince, three brothers who share one identity?",
+    "choices": ["Mido Mashakel", "Zarf Tarek", "Matab Senaei", "Keda Reda"],
+    "correct_choice": "D"
+  },
+  {
+    "id": "movie-eg-001",
+    "type": "multiple_choice",
+    "prompt": "In Ghazal El Banat (1949), a pasha hires Hamam to tutor his daughter Leila. Which subject does he teach?",
+    "choices": ["French", "Mathematics", "Arabic", "History"],
+    "correct_choice": "C"
+  },
+  {
+    "id": "movie-eg-002",
+    "type": "multiple_choice",
+    "prompt": "Who plays Khalaf, the scholarship student in Saeedi Fil Gameaa Al Amerikeya (1998)?",
+    "choices": [
+      "Ahmed El Sakka",
+      "Alaa Wali El Din",
+      "Tarek Lotfy",
+      "Mohamed Henedy"
+    ],
+    "correct_choice": "D"
+  },
+  {
+    "id": "movie-eg-003",
+    "type": "multiple_choice",
+    "prompt": "In Zaki Chan (2005), what job does Ahmed Helmy's character talk his way into with a wealthy family?",
+    "choices": ["Chauffeur", "Bodyguard", "Private tutor", "Personal trainer"],
+    "correct_choice": "B"
+  },
+  {
+    "id": "movie-eg-004",
+    "type": "multiple_choice",
+    "prompt": "Hanuma sells drinks at the railway station in Bab El Hadid (Cairo Station, 1958). What does Qinawi sell there?",
+    "choices": ["Newspapers", "Train tickets", "Cigarettes", "Sandwiches"],
+    "correct_choice": "A"
+  },
+  {
+    "id": "movie-eg-005",
+    "type": "multiple_choice",
+    "prompt": "Whose novel became Doaa Al Karawan (The Nightingale's Prayer, 1959), the film starring Faten Hamama as Amna?",
+    "choices": [
+      "Naguib Mahfouz",
+      "Yusuf Idris",
+      "Tawfiq al-Hakim",
+      "Taha Hussein"
+    ],
+    "correct_choice": "D"
+  },
+  {
+    "id": "movie-eg-006",
+    "type": "multiple_choice",
+    "prompt": "What does Sheikh Hosni dream of riding through the neighborhood in El Kit Kat (1991)?",
+    "choices": ["A horse", "A motorcycle", "A bicycle", "A camel"],
+    "correct_choice": "B"
+  },
+  {
+    "id": "movie-eg-007",
+    "type": "multiple_choice",
+    "prompt": "In Africano (2001), Badr travels abroad after his uncle dies. In which country does he find the safari park?",
+    "choices": ["Kenya", "Tanzania", "South Africa", "Zimbabwe"],
+    "correct_choice": "C"
+  },
+  {
+    "id": "movie-eg-008",
+    "type": "multiple_choice",
+    "prompt": "Which actor plays Ibrahim, the fugitive who takes shelter with a family in Fi Baytena Ragol (A Man in Our House, 1961)?",
+    "choices": ["Omar Sharif", "Rushdy Abaza", "Ahmed Mazhar", "Farid Shawky"],
+    "correct_choice": "A"
+  },
+  {
+    "id": "movie-eg-009",
+    "type": "multiple_choice",
+    "prompt": "In Merati Modir Aam (1966), Salah Zulfikar's character finds himself working for his wife. Which actress plays his new boss?",
+    "choices": ["Shadia", "Hind Rostom", "Faten Hamama", "Lobna Abdel Aziz"],
+    "correct_choice": "A"
+  },
+  {
+    "id": "movie-eg-010",
+    "type": "multiple_choice",
+    "prompt": "How does Hebba bring women's stories to the public in Ehky Ya Shahrazad (Scheherazade, Tell Me a Story, 2009)?",
+    "choices": [
+      "She writes a newspaper column",
+      "She stages plays",
+      "She hosts a TV talk show",
+      "She runs a radio phone-in"
+    ],
+    "correct_choice": "C"
+  },
+  {
+    "id": "movie-eg-011",
+    "type": "multiple_choice",
+    "prompt": "Which Egyptian comedy from 2000 follows Salah as he takes over his father Ashour's school?",
+    "choices": ["Zaki Chan", "El Nazer", "Africano", "Keda Reda"],
+    "correct_choice": "B"
+  },
+  {
+    "id": "movie-eg-012",
+    "type": "multiple_choice",
+    "prompt": "In Al-Momia (The Night of Counting the Years, 1969), where does Wannis's family get the antiquities it sells?",
+    "choices": [
+      "From a palace storeroom",
+      "From a sunken ship",
+      "From a museum collection",
+      "From ancient royal tombs"
+    ],
+    "correct_choice": "D"
+  },
+  {
+    "id": "movie-eg-013",
+    "type": "multiple_choice",
+    "prompt": "Who plays the university student who also dances at weddings in Khalli Balak Min Zouzou (1972)?",
+    "choices": ["Taheyya Kariokka", "Nadia Lutfi", "Soad Hosny", "Mervat Amin"],
+    "correct_choice": "C"
+  },
+  {
+    "id": "movie-eg-014",
+    "type": "multiple_choice",
+    "prompt": "In El Erhab Wel Kabab (1992), what paperwork brings Adel Imam's character to the Mogamma in Tahrir Square?",
+    "choices": [
+      "A passport renewal",
+      "A school transfer",
+      "A building permit",
+      "A marriage certificate"
+    ],
+    "correct_choice": "B"
+  },
+  {
+    "id": "movie-eg-015",
+    "type": "multiple_choice",
+    "prompt": "Who wrote the novel that Marwan Hamed adapted for the screen as The Yacoubian Building (2006)?",
+    "choices": [
+      "Ihsan Abdel Quddous",
+      "Naguib Mahfouz",
+      "Ibrahim Aslan",
+      "Alaa Al Aswany"
+    ],
+    "correct_choice": "D"
+  },
+  {
+    "id": "movie-eg-016",
+    "type": "multiple_choice",
+    "prompt": "When his father's business faces auction in Sawwaq El Autobis (The Bus Driver, 1982), what is Hassan trying to save?",
+    "choices": [
+      "A carpentry workshop",
+      "A taxi garage",
+      "A print shop",
+      "A bakery"
+    ],
+    "correct_choice": "A"
+  },
+  {
+    "id": "movie-eg-017",
+    "type": "multiple_choice",
+    "prompt": "In El Keif (1985), singer Gamal has a brother named Salah, played by Yehia El Fakharany. What is Salah's profession?",
+    "choices": ["Lawyer", "Chemist", "Journalist", "Accountant"],
+    "correct_choice": "B"
+  },
+  {
+    "id": "movie-eg-018",
+    "type": "multiple_choice",
+    "prompt": "Nagwa comes to Cairo on a school trip in Fi Sha'et Masr El Gedida (In the Heliopolis Flat, 2007). Who is she hoping to find?",
+    "choices": [
+      "Her childhood neighbor",
+      "Her older sister",
+      "Her first music teacher",
+      "Her former headmistress"
+    ],
+    "correct_choice": "C"
+  },
+  {
+    "id": "movie-eg-019",
+    "type": "multiple_choice",
+    "prompt": "What does Durriya spend years trying to obtain in court in Urid Hallan (I Want a Solution, 1975)?",
+    "choices": [
+      "A divorce",
+      "An inheritance",
+      "A business license",
+      "A title deed"
+    ],
+    "correct_choice": "A"
+  },
+  {
+    "id": "movie-eg-020",
+    "type": "multiple_choice",
+    "prompt": "In which 2007 comedy does Ahmed Helmy play Bibo, Semsem and El Prince, three brothers who share one identity?",
+    "choices": ["Mido Mashakel", "Zarf Tarek", "Matab Senaei", "Keda Reda"],
+    "correct_choice": "D"
+  }
+]

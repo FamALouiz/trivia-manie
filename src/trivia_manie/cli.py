@@ -1,0 +1,35 @@
+import argparse
+import sys
+from collections.abc import Callable, Sequence
+from pathlib import Path
+from typing import cast
+
+
+class CommandRegistry:
+    """Top-level argparse groups, each registered by its feature module."""
+
+    def __init__(self, parser: argparse.ArgumentParser) -> None:
+        self._commands = parser.add_subparsers(dest="command")
+
+    def add(self, name: str, description: str) -> argparse.ArgumentParser:
+        return self._commands.add_parser(name, help=description, description=description)
+
+
+def main(argv: Sequence[str] | None = None) -> int:
+    parser = argparse.ArgumentParser(prog="trivia-manie", description="Trivia Manie league host")
+    parser.add_argument("--db", type=Path, default=Path("trivia-manie.sqlite3"), help="database path")
+    CommandRegistry(parser)
+    args = parser.parse_args(argv)
+    handler = cast(Callable[[argparse.Namespace], int] | None, getattr(args, "handler", None))
+    if handler is None:
+        parser.print_help()
+        return 0
+    try:
+        return handler(args)
+    except (ValueError, OSError) as exc:
+        print(str(exc), file=sys.stderr)
+        return 1
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())

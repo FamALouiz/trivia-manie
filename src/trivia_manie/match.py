@@ -6,6 +6,7 @@ from dataclasses import dataclass
 from .attempts import apply_attempt
 from .database import transaction
 from .match_state import MatchState, load_state, reconcile, transition
+from .replacement import replace_question
 from .results import confirm_result
 from .standings import Standing, get_standings
 
@@ -136,6 +137,8 @@ def act(
             apply_attempt(db, state, action, choice, now)
         elif action == "confirm":
             confirm_result(db, state)
+        elif action == "replace":
+            replace_question(db, state, replacement)
         else:
             raise ValueError(f"Unsupported match action {action}")
         return _public_view(db, load_state(db, fixture_id))

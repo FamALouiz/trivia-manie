@@ -42,7 +42,8 @@ def parse_question(value: object, location: str = "Question") -> Question:
     return Question(question_id, prompt, choices, cast(ChoiceLetter, correct))
 
 
-def _read_json(path: Path) -> object:
+def read_question_file(path: Path) -> object:
+    """Decode supplier JSON before opening a database transaction."""
     try:
         return json.loads(path.read_text(encoding="utf-8-sig"))
     except UnicodeDecodeError as exc:
@@ -55,11 +56,11 @@ def _read_json(path: Path) -> object:
 
 def load_question(path: Path) -> Question:
     """Read a single replacement question."""
-    return parse_question(_read_json(path))
+    return parse_question(read_question_file(path))
 
 
 def load_question_set(path: Path, per_team: int) -> tuple[Question, ...]:
-    return parse_question_set(_read_json(path), per_team)
+    return parse_question_set(read_question_file(path), per_team)
 
 
 def parse_question_set(value: object, per_team: int) -> tuple[Question, ...]:

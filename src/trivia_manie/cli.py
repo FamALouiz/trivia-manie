@@ -4,7 +4,13 @@ from collections.abc import Callable, Sequence
 from pathlib import Path
 from typing import cast
 
-from . import league_commands, question_commands
+from . import (
+    fixture_commands,
+    kickoff_commands,
+    league_commands,
+    question_commands,
+    standings_commands,
+)
 
 
 class CommandRegistry:
@@ -19,10 +25,15 @@ class CommandRegistry:
 
 def main(argv: Sequence[str] | None = None) -> int:
     parser = argparse.ArgumentParser(prog="trivia-manie", description="Trivia Manie league host")
-    parser.add_argument("--db", type=Path, default=Path("trivia-manie.sqlite3"), help="database path")
+    parser.add_argument(
+        "--db", type=Path, default=Path("trivia-manie.sqlite3"), help="database path"
+    )
     registry = CommandRegistry(parser)
     league_commands.register(registry)
     question_commands.register(registry)
+    fixture_commands.register(registry)
+    standings_commands.register(registry)
+    kickoff_commands.register(registry)
     args = parser.parse_args(argv)
     handler = cast(Callable[[argparse.Namespace], int] | None, getattr(args, "handler", None))
     if handler is None:

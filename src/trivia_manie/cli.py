@@ -8,6 +8,7 @@ from . import (
     fixture_commands,
     kickoff_commands,
     league_commands,
+    match_commands,
     question_commands,
     standings_commands,
 )
@@ -34,6 +35,7 @@ def main(argv: Sequence[str] | None = None) -> int:
     fixture_commands.register(registry)
     standings_commands.register(registry)
     kickoff_commands.register(registry)
+    match_commands.register(registry)
     args = parser.parse_args(argv)
     handler = cast(Callable[[argparse.Namespace], int] | None, getattr(args, "handler", None))
     if handler is None:

@@ -215,12 +215,19 @@ def test_modal_defers_steal_until_the_host_can_see_it(room: MatchRoom) -> None:
     room.control("show").click()
     room.control("replace").click()
     expect(page.get_by_role("dialog")).to_be_visible()
+    # Force the room to close the dialog before it learns of the expiry.
+    # A delayed poll from the covered opening screen cannot start the steal.
+    delayed: list[Route] = []
+    page.route(room.match_url, lambda route: delayed.append(route), times=1)
+    with page.expect_request(room.match_url):
+        page.clock.run_for(700)
     room.clock.now_ms += 30_000
     assert room.saved()["phase"] == "steal_ready"
     room.clock.now_ms += 60_000
     assert room.saved()["phase"] == "steal_ready"
     assert room.saved()["deadline_ms"] is None
     page.get_by_role("button", name="Cancel").click()
+    delayed[0].continue_()
     room.control("start-steal").click()
     expect(room.control("replace")).to_be_visible()
     expect(room.answer("B")).to_be_enabled()

@@ -82,6 +82,11 @@ const teamName = (id) =>
 const activeFixture = () =>
   state.bundle.fixtures.find((f) => f.status === "active");
 
+// Keep a correction blocking automatic steals through the dialog's close event.
+// The server may have settled the opener before the browser's next poll.
+const roomCanSeeQuestion = () =>
+  !document.hidden && !dialog.open && state.dialogAction?.kind !== "replace";
+
 async function api(path, body) {
   const options =
     body === undefined
@@ -481,8 +486,7 @@ async function present(action, source, generation, continuity) {
     continuity === state.continuity &&
     state.page === "match" &&
     !state.loading &&
-    !document.hidden &&
-    !dialog.open;
+    roomCanSeeQuestion();
   if (!visible()) return;
   const payload = await api(`matches/${source.fixture_id}/prepare`, {
     action,
@@ -551,8 +555,7 @@ async function acceptView(m, previous, generation, continuity) {
   if (state.match && m.revision < state.match.revision) return;
   const continuous =
     continuity === state.continuity &&
-    !document.hidden &&
-    !dialog.open &&
+    roomCanSeeQuestion() &&
     (previous?.phase === "opening_live" ||
       previous?.phase === "presenting_opening") &&
     m.fixture_id === previous.fixture_id &&
@@ -647,10 +650,20 @@ function openDialog(kind, id, m) {
       `<p>${instructions}</p><label>Question file<input type="file" name="file" accept=".json,application/json" required></label>`;
   }
   state.dialogAction = { kind, id, view: m };
+  if (kind === "replace") state.continuity++;
   $("#dialog-error").hidden = true;
   dialog.showModal();
   bell.pause();
 }
+
+dialog.addEventListener("close", () => {
+  const resumeMatch =
+    state.dialogAction?.kind === "replace" && state.page === "match";
+  state.dialogAction = null;
+  if (resumeMatch) {
+    void openPage("match").catch((error) => showError(error.message));
+  }
+});
 
 async function sendMatch(action, view, extra = {}) {
   const generation = state.generation,

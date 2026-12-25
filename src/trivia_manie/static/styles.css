@@ -1,13 +1,13 @@
 :root {
-  color-scheme: light;
-  --paper: #f7f7f1;
-  --white: #fffefa;
-  --ink: #19251f;
-  --muted: #546159;
-  --line: #d6dbd0;
-  --blue: #253dbc;
-  --pale: #eaf0ff;
-  --gold: #ffd047;
+  color-scheme: dark;
+  --paper: #0e221e;
+  --surface: #19352c;
+  --ink: #fff6df;
+  --muted: #bac9bc;
+  --line: #4a6050;
+  --accent: #f2cf8a;
+  --pale: #354336;
+  --gold: #f4d18c;
   --radius: 14px;
   font:
     16px/1.45 "Segoe UI",
@@ -23,6 +23,8 @@
 body {
   margin: 0;
   min-height: 100vh;
+  background:
+    radial-gradient(ellipse at 70% 8%, #203a2e, transparent 65%), var(--paper);
 }
 button,
 input,
@@ -38,7 +40,7 @@ button:disabled {
   opacity: 0.55;
 }
 :focus-visible {
-  outline: 3px solid #b96808;
+  outline: 3px solid #f7bd83;
   outline-offset: 3px;
 }
 button {
@@ -86,11 +88,12 @@ h2 {
   left: 1rem;
   top: 1rem;
   background: white;
+  color: #17241b;
   padding: 0.7rem;
 }
 header {
-  border-bottom: 1px solid var(--line);
-  background: var(--white);
+  border-bottom: 1px solid #675e43;
+  background: #11251f;
 }
 .mast,
 main,
@@ -117,7 +120,8 @@ main,
 .mark {
   width: 35px;
   height: 35px;
-  background: var(--blue);
+  background: #943d40;
+  box-shadow: inset 0 0 0 1px #bc796e;
   border-radius: 9px;
   display: grid;
   grid-template: repeat(2, 8px) / repeat(2, 8px);
@@ -147,8 +151,8 @@ nav button {
   border-bottom: 3px solid transparent;
 }
 nav button[aria-current] {
-  color: var(--blue);
-  border-color: var(--blue);
+  color: var(--accent);
+  border-color: var(--accent);
 }
 .fullscreen,
 .button {
@@ -156,18 +160,26 @@ nav button[aria-current] {
   min-height: 42px;
   border: 1px solid var(--line);
   border-radius: 7px;
-  background: var(--white);
+  background: var(--surface);
   font-weight: 650;
 }
 .fullscreen {
-  margin-left: auto;
   white-space: nowrap;
   font-size: 0.85rem;
 }
+.host-tools {
+  margin-left: auto;
+  display: flex;
+  align-items: center;
+  gap: 0.45rem;
+}
+#sound-toggle[aria-pressed="true"] {
+  color: var(--accent);
+}
 .button.primary {
-  background: var(--blue);
-  color: white;
-  border-color: var(--blue);
+  background: var(--accent);
+  color: #282116;
+  border-color: var(--accent);
 }
 .button.gold {
   background: var(--gold);
@@ -186,7 +198,7 @@ main {
     monospace;
   text-transform: uppercase;
   letter-spacing: 0.12em;
-  color: var(--blue);
+  color: var(--accent);
 }
 .grid {
   display: grid;
@@ -202,7 +214,7 @@ main {
 .panel,
 .board,
 .score {
-  background: var(--white);
+  background: var(--surface);
   border: 1px solid var(--line);
   border-radius: var(--radius);
   min-width: 0;
@@ -250,10 +262,10 @@ main {
 }
 .row.live {
   background: var(--pale);
-  border-left: 3px solid var(--blue);
+  border-left: 3px solid var(--accent);
 }
 .link {
-  color: var(--blue);
+  color: var(--accent);
   font-weight: 680;
   padding: 0.5rem;
 }
@@ -262,13 +274,14 @@ main {
   position: relative;
   overflow: hidden;
   min-height: 320px;
-  background: #253bc3;
-  color: white;
+  background: #103124;
+  color: var(--ink);
   border-radius: var(--radius);
   padding: clamp(1.5rem, 3.3vw, 3.1rem);
   display: grid;
   align-content: center;
-  justify-items: start;
+  justify-items: center;
+  text-align: center;
   gap: 1rem;
 }
 .poster::before {
@@ -276,19 +289,17 @@ main {
   position: absolute;
   z-index: -1;
   inset: 0;
-  background: url("/matchday-cup.png") right center/auto 103% no-repeat;
-  mask-image: linear-gradient(90deg, transparent 19%, black 65%);
+  background: url("/christmas-stage.png") center / cover no-repeat;
 }
 .poster .kicker {
   color: #f5e29b;
 }
 .versus {
   max-width: 63%;
-  font-weight: 850;
-  font-style: italic;
+  font-family: Georgia, serif;
+  font-weight: 500;
   font-size: clamp(2.8rem, 5.3vw, 5.8rem);
   line-height: 0.97;
-  text-transform: uppercase;
   letter-spacing: -0.055em;
   overflow-wrap: anywhere;
 }
@@ -333,7 +344,7 @@ main {
   margin: 0 auto 0 0;
 }
 .turn {
-  color: var(--blue);
+  color: var(--accent);
   margin: 0.6rem 0 1rem;
   font-size: clamp(1.15rem, 2.5vw, 2rem);
   font-weight: 700;
@@ -364,14 +375,14 @@ main {
   padding: 0.85rem;
   border: 1px solid var(--line);
   border-radius: 9px;
-  background: var(--white);
+  background: var(--surface);
   font-size: clamp(1.05rem, 1.8vw, 1.55rem);
   font-weight: 650;
   overflow-wrap: anywhere;
 }
 .answer > b {
   background: var(--pale);
-  color: var(--blue);
+  color: var(--accent);
   border-radius: 6px;
   min-width: 2rem;
   padding: 0.2rem 0.4rem;
@@ -381,12 +392,13 @@ main {
   opacity: 1;
 }
 .answer.correct {
-  border: 2px solid #30704d;
-  background: #e9f4e8;
+  border: 2px solid #edcc83;
+  background: #354b37;
 }
 .answer.missed {
-  color: var(--muted);
-  background: #eeefea;
+  color: #efb5a8;
+  background: #432d2b;
+  border-color: #a66a60;
 }
 .answer small {
   display: block;
@@ -415,7 +427,7 @@ input {
   padding: 0.65rem 0.75rem;
   border: 1px solid #9aa49a;
   border-radius: 6px;
-  background: white;
+  background: #112a21;
   color: var(--ink);
 }
 dialog {
@@ -424,13 +436,126 @@ dialog {
   border: 1px solid var(--line);
   border-radius: var(--radius);
   color: var(--ink);
-  background: var(--white);
+  background: var(--surface);
 }
 dialog::backdrop {
   background: #151c31aa;
 }
 .scroll {
   overflow-x: auto;
+}
+.studio-header h1 {
+  font:
+    500 clamp(2.1rem, 3.8vw, 3.6rem) / 1.07 Georgia,
+    serif;
+  letter-spacing: -0.05em;
+}
+.studio-stage {
+  overflow: hidden;
+  background: #112c24;
+  border: 1px solid #80734f;
+  border-radius: var(--radius);
+}
+.studio-stage > .score {
+  border: 0;
+  border-radius: 0;
+  border-bottom: 3px double #877952;
+  padding: clamp(0.85rem, 2vw, 1.5rem) clamp(1.2rem, 4vw, 4.5rem);
+  background:
+    linear-gradient(90deg, #19372ce8, #19372c 30% 70%, #19372ce8),
+    url("/christmas-stage.png") center 48% / cover;
+}
+.studio-stage .scoreline {
+  gap: clamp(1rem, 3.3vw, 4rem);
+}
+.studio-stage .scoreline b {
+  color: var(--gold);
+  font:
+    500 clamp(2.4rem, 4.8vw, 4.8rem) / 1 Consolas,
+    monospace;
+}
+.studio-stage .scoreline strong:last-child b {
+  color: #f4b2a1;
+}
+.studio-ready {
+  text-align: center;
+  padding: clamp(2.7rem, 6.6vw, 6.5rem) 16%;
+  background: #103124 url("/christmas-stage.png") center / 100% 100% no-repeat;
+}
+.studio-ready h2 {
+  font:
+    500 clamp(2.6rem, 6.1vw, 6rem) / 1.1 Georgia,
+    serif;
+  letter-spacing: -0.055em;
+  margin: 0.4rem auto 1.65rem;
+  overflow-wrap: anywhere;
+}
+.studio-ready em {
+  color: var(--gold);
+  font-weight: 400;
+}
+.studio-ready .button {
+  border-radius: 100px;
+  background: #923c3d;
+  color: #fff3da;
+  border: 1px solid #cf8e73;
+  padding-inline: 1.55rem;
+}
+.studio-stage > .panel {
+  background: transparent;
+  border: 0;
+  padding: clamp(1.1rem, 2.4vw, 2.4rem) clamp(1.1rem, 4vw, 4.5rem);
+}
+.studio-stage .question {
+  text-align: center;
+  font-size: clamp(2rem, 3.8vw, 4rem);
+  margin: 1.1rem auto 1.4rem;
+  max-width: 1100px;
+}
+.studio-stage .answer {
+  min-height: clamp(66px, 6.8vw, 106px);
+  font-size: clamp(1.15rem, 2vw, 2.15rem);
+}
+.clock.low {
+  color: #ffb59d;
+}
+.studio-rules {
+  text-align: center;
+  margin: 1.15rem auto;
+  color: var(--muted);
+  font-size: 0.87rem;
+}
+@media (prefers-reduced-motion: no-preference) {
+  .studio-stage[data-enter="opening"] .question,
+  .studio-stage[data-enter="opening"] .answer {
+    animation: studio-reveal 260ms ease-out both;
+    animation-delay: var(--animation-delay, 0ms);
+  }
+  .studio-stage[data-enter="steal"] .answer.missed {
+    animation: missed-choice 250ms ease-out both;
+    animation-delay: var(--animation-delay, 0ms);
+  }
+}
+@keyframes studio-reveal {
+  from {
+    opacity: 0.74;
+    transform: translateY(6px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+@keyframes missed-choice {
+  25% {
+    transform: translateX(-4px);
+  }
+  60% {
+    transform: translateX(3px);
+  }
+  82% {
+    transform: translateX(-1px);
+  }
 }
 table {
   width: 100%;
@@ -496,6 +621,8 @@ th:nth-child(2) {
   }
   .fullscreen {
     min-height: 34px;
+    font-size: 0.75rem;
+    padding: 0.3rem 0.5rem;
   }
   .answer {
     min-height: 52px;

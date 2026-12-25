@@ -3,8 +3,8 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <meta name="theme-color" content="#263dbe" />
-    <title>Trivia Manie · Matchday</title>
+    <meta name="theme-color" content="#102d25" />
+    <title>Trivia Manie · Christmas Studio</title>
     <link rel="icon" href="data:," />
     <link rel="stylesheet" href="/styles.css" />
     <script type="module" src="/app.js"></script>
@@ -19,7 +19,17 @@
           >Trivia Manie
         </button>
         <nav id="nav" aria-label="League navigation"></nav>
-        <button class="fullscreen" id="fullscreen">Full screen</button>
+        <div class="host-tools">
+          <button
+            class="fullscreen"
+            id="sound-toggle"
+            aria-pressed="true"
+            title="Toggle the last three countdown bells"
+          >
+            Sound on
+          </button>
+          <button class="fullscreen" id="fullscreen">Full screen</button>
+        </div>
       </div>
     </header>
     <p id="error" role="alert" hidden></p>
@@ -42,6 +52,7 @@
       </form>
     </dialog>
     <div id="announce" class="sr" role="status"></div>
+    <audio id="countdown-bell" preload="auto" src="/countdown-bell.wav"></audio>
     <noscript>Enable JavaScript to operate the shared screen.</noscript>
   </body>
 </html>

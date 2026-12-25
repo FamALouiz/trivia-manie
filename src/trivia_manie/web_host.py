@@ -16,7 +16,8 @@ _ASSETS = {
     "/": ("index.html", "text/html; charset=utf-8"),
     "/styles.css": ("styles.css", "text/css; charset=utf-8"),
     "/app.js": ("app.js", "text/javascript; charset=utf-8"),
-    "/matchday-cup.png": ("matchday-cup.png", "image/png"),
+    "/christmas-stage.png": ("christmas-stage.png", "image/png"),
+    "/countdown-bell.wav": ("countdown-bell.wav", "audio/wav"),
 }
 
 

@@ -19,6 +19,8 @@ Start the host from the project directory and open the local address it prints i
 uv run trivia-manie --db game-night.sqlite3 serve
 ```
 
+In the Studio layout, the two teams share a scoreboard above the question. Use the sound control to mute or enable the final three countdown bells.
+
 For a quick first match, create a league, set **questions per team** to **1**, and add two teams. Select their fixture and choose [the two-question example](examples/quick-match.json) as its question file. **Show question** starts the opening timer. Use [the spare question](examples/spare.json) to try a correction. The league is saved in `game-night.sqlite3`. Run the same command to reopen it on another game night.
 
 ## Play a two-team league in the terminal

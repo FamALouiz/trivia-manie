@@ -1,6 +1,32 @@
 const $ = (selector) => document.querySelector(selector);
 const main = $("#main");
 const dialog = $("#dialog");
+const bell = $("#countdown-bell");
+const soundToggle = $("#sound-toggle");
+let reveal = null;
+let beat = null;
+let soundEnabled = true;
+try {
+  soundEnabled = localStorage.getItem("studio-sound") !== "off";
+  beat = JSON.parse(sessionStorage.getItem("studio-last-beat"));
+} catch {
+  /* The host can run without browser storage. */
+}
+function showSoundSetting() {
+  soundToggle.setAttribute("aria-pressed", String(soundEnabled));
+  soundToggle.textContent = soundEnabled ? "Sound on" : "Sound off";
+}
+showSoundSetting();
+soundToggle.addEventListener("click", () => {
+  soundEnabled = !soundEnabled;
+  showSoundSetting();
+  if (!soundEnabled) bell.pause();
+  try {
+    localStorage.setItem("studio-sound", soundEnabled ? "on" : "off");
+  } catch {
+    /* Session-only setting. */
+  }
+});
 const tabs = {
   match: "Match room",
   fixtures: "Fixtures",
@@ -81,6 +107,7 @@ function showError(message) {
   box.hidden = !message;
 }
 function setMatch(m) {
+  if (state.match && token(state.match) !== token(m)) bell.pause();
   state.match = m;
   state.fixtureId = m.fixture_id;
   state.clockOffset = m.server_time_ms - Date.now();
@@ -216,7 +243,7 @@ function standingsTable(rows) {
 function matchPage() {
   const m = state.match;
   if (!m) return fixturesPage();
-  const score = `<section class="score"><h2>Scoreboard</h2><div class="scoreline">${m.teams.map((t) => `<strong>${esc(t.name)}<b>${t.score}</b></strong>`).join("<span>–</span>")}</div></section>`;
+  const score = `<section class="score" aria-label="Scoreboard"><div class="scoreline">${m.teams.map((t) => `<strong>${esc(t.name)}<b>${t.score}</b></strong>`).join("<span>–</span>")}</div></section>`;
   const count = `Question ${m.slot} of ${m.total_slots}`;
   let card;
   const presenting = m.phase.startsWith("presenting_");
@@ -226,11 +253,9 @@ function matchPage() {
       state.presentation?.painted &&
       !state.presentation.submitted);
   if (m.phase === "ready") {
-    card = poster(
-      `${esc(m.teams[0].name)}<br><i>vs</i> ${esc(m.teams[1].name)}`,
-      `${count} · Opens: ${esc(teamName(m.opener_id))}`,
-      control("Show question", "show", m, "gold"),
-    );
+    card = `<section class="studio-ready"><p class="kicker">${count}</p>
+      <h2>${esc(teamName(m.opener_id))} <em>to open.</em></h2>
+      ${control("Show question", "show", m, "gold")}</section>`;
   } else {
     const names = {
       "start-steal": "Start steal",
@@ -278,10 +303,10 @@ function matchPage() {
     m.phase === "confirmed"
       ? `<section class="panel"><h2>League standings</h2>${standingsTable(m.standings)}</section>`
       : "";
-  return (
-    heading(league().name, "Match room") +
-    `<div class="grid"><div class="stack">${card}${score}${finalTable}</div>${fixtureBoard()}</div>`
-  );
+  return `<div class="studio-header">${heading(league().name, "Christmas Studio")}</div>
+    <div class="studio-stage">${score}${card}</div>${finalTable}
+    <p class="studio-rules">${league().rules.questions_per_team} questions per team · ${league().rules.opening_seconds}s opening · ${league().rules.steal_seconds}s steal</p>
+    ${m.phase === "confirmed" ? fixtureBoard() : ""}`;
 }
 function render() {
   $("#nav").innerHTML = state.bundle
@@ -300,8 +325,58 @@ function render() {
       heading(league().name, "Standings") +
       `<section class="panel">${standingsTable(state.bundle.standings)}</section>`;
   else main.innerHTML = matchPage();
+  animatePresentation();
   main.setAttribute("aria-busy", "false");
   updateClock();
+}
+function animatePresentation() {
+  const stage = main.querySelector(".studio-stage");
+  const m = state.match;
+  if (!stage || !m) return;
+  if (m.phase.startsWith("presenting_") && reveal?.token !== token(m)) {
+    reveal = {
+      token: token(m),
+      revision: m.revision,
+      fixture: m.fixture_id,
+      slot: m.slot,
+      role: m.phase === "presenting_steal" ? "steal" : "opening",
+      time: performance.now(),
+    };
+  }
+  if (!reveal || reveal.fixture !== m.fixture_id || reveal.slot !== m.slot)
+    return;
+  const elapsed = performance.now() - reveal.time;
+  if (
+    elapsed < 260 &&
+    (token(m) === reveal.token ||
+      (m.phase === reveal.role + "_live" && m.revision === reveal.revision + 1))
+  ) {
+    stage.dataset.enter = reveal.role;
+    stage.style.setProperty("--animation-delay", `-${elapsed}ms`);
+  }
+}
+function playCountdownBeat(m, seconds) {
+  if (
+    document.hidden ||
+    dialog.open ||
+    state.loading ||
+    state.page !== "match" ||
+    seconds < 1 ||
+    seconds > 3 ||
+    !["opening_live", "steal_live"].includes(m.phase)
+  )
+    return;
+  const key = `${token(m)}:${m.deadline_ms}`;
+  if (beat?.key === key && beat.seconds <= seconds) return;
+  beat = { key, seconds };
+  try {
+    sessionStorage.setItem("studio-last-beat", JSON.stringify(beat));
+  } catch {
+    /* Optional persistence. */
+  }
+  if (!soundEnabled) return;
+  bell.currentTime = 0;
+  bell.play().catch(() => {}); // The countdown stays visible when playback is blocked.
 }
 function updateClock() {
   const clock = $("#clock");
@@ -320,12 +395,15 @@ function updateClock() {
     clock.textContent = Math.max(0, duration - elapsed) + " s";
     return;
   }
-  if (clock && state.match?.deadline_ms)
-    clock.textContent =
-      Math.ceil(
-        Math.max(0, state.match.deadline_ms - Date.now() - state.clockOffset) /
-          1000,
-      ) + " s";
+  if (clock && state.match?.deadline_ms) {
+    const seconds = Math.ceil(
+      Math.max(0, state.match.deadline_ms - Date.now() - state.clockOffset) /
+        1000,
+    );
+    clock.textContent = seconds + " s";
+    clock.classList.toggle("low", seconds <= 3);
+    playCountdownBeat(state.match, seconds);
+  }
 }
 
 async function openPage(
@@ -334,6 +412,7 @@ async function openPage(
   fixtureId = state.fixtureId,
 ) {
   const generation = ++state.generation;
+  bell.pause();
   state.continuity++;
   state.presentation = null;
   state.refreshFixturesAfter = null;
@@ -570,6 +649,7 @@ function openDialog(kind, id, m) {
   state.dialogAction = { kind, id, view: m };
   $("#dialog-error").hidden = true;
   dialog.showModal();
+  bell.pause();
 }
 
 async function sendMatch(action, view, extra = {}) {
@@ -738,6 +818,7 @@ document.addEventListener("fullscreenchange", () => {
     : "Full screen";
 });
 document.addEventListener("visibilitychange", () => {
+  bell.pause();
   state.continuity++;
   if (!document.hidden && state.page === "match" && state.bundle) {
     void openPage("match").catch((error) => showError(error.message));

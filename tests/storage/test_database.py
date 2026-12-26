@@ -94,3 +94,33 @@ def test_failed_upgrade_rolls_back_schema_and_can_retry(tmp_path: Path) -> None:
         old.execute("DROP TRIGGER interrupt_upgrade")
     with open_database(path) as upgraded:
         assert status(upgraded, 21).awarded_team_id == 7
+
+
+def test_sqlite_persists_after_reopening(tmp_path: Path) -> None:
+    database = tmp_path / "smoke.sqlite3"
+    with closing(sqlite3.connect(database)) as connection, connection:
+        connection.execute("CREATE TABLE sample(name TEXT NOT NULL)")
+        connection.execute("INSERT INTO sample VALUES (?)", ("Team A",))
+    with closing(sqlite3.connect(database)) as reopened:
+        assert reopened.execute("SELECT name FROM sample").fetchone() == ("Team A",)
+
+
+def test_existing_setup_gains_fixtures_on_upgrade(tmp_path: Path) -> None:
+    path = tmp_path / "old.db"
+    db = sqlite3.connect(path)
+    try:
+        db.executescript(
+            files("trivia_manie.storage")
+            .joinpath("migrations", "001_leagues.sql")
+            .read_text("utf-8")
+        )
+        db.execute("CREATE TABLE schema_migrations (name TEXT PRIMARY KEY)")
+        db.execute("INSERT INTO schema_migrations VALUES ('001_leagues.sql')")
+        db.execute("INSERT INTO leagues VALUES (12, 'Existing', 'setup', 10, 30, 15)")
+        db.executemany("INSERT INTO teams VALUES (?, 12, ?, ?)", [(5, "A", "a"), (6, "B", "b")])
+        db.commit()
+    finally:
+        db.close()
+    with open_database(path) as current:
+        (first,) = list_fixtures(current, 12)
+        assert (first.team_a_id, first.team_b_id, first.starter_id) == (5, 6, 5)

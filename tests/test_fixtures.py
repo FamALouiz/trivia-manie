@@ -1,6 +1,4 @@
 import json
-import sqlite3
-from importlib.resources import files
 from itertools import combinations
 from pathlib import Path
 
@@ -43,24 +41,3 @@ def test_fixture_ids_survive_roster_edits_and_reopening(
     assert main(["--db", str(path), "fixtures", str(league.id)]) == 0
     result = json.loads(capsys.readouterr().out)
     assert [row["id"] for row in result] == [fixture.id for fixture in original]
-
-
-def test_existing_setup_gains_fixtures_on_upgrade(tmp_path: Path) -> None:
-    path = tmp_path / "old.db"
-    db = sqlite3.connect(path)
-    try:
-        db.executescript(
-            files("trivia_manie.storage")
-            .joinpath("migrations", "001_leagues.sql")
-            .read_text("utf-8")
-        )
-        db.execute("CREATE TABLE schema_migrations (name TEXT PRIMARY KEY)")
-        db.execute("INSERT INTO schema_migrations VALUES ('001_leagues.sql')")
-        db.execute("INSERT INTO leagues VALUES (12, 'Existing', 'setup', 10, 30, 15)")
-        db.executemany("INSERT INTO teams VALUES (?, 12, ?, ?)", [(5, "A", "a"), (6, "B", "b")])
-        db.commit()
-    finally:
-        db.close()
-    with open_database(path) as current:
-        (first,) = list_fixtures(current, 12)
-        assert (first.team_a_id, first.team_b_id, first.starter_id) == (5, 6, 5)

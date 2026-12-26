@@ -1,9 +1,13 @@
+import { activeFixture, matchToken, state } from "./js/game-state.js";
+import { esc, heading } from "./js/html.js";
+import { fixturesPage, leagueHome, setupPage, standingsTable } from "./js/league-views.js";
+import { animatePresentation, matchPage, phases } from "./js/match-view.js";
+
 const $ = (selector) => document.querySelector(selector);
 const main = $("#main");
 const dialog = $("#dialog");
 const bell = $("#countdown-bell");
 const soundToggle = $("#sound-toggle");
-let reveal = null;
 let beat = null;
 let soundEnabled = true;
 try {
@@ -33,54 +37,8 @@ const tabs = {
   standings: "Standings",
   setup: "League setup",
 };
-const letters = ["A", "B", "C", "D"];
-const phases = {
-  ready: "Ready to play",
-  opening_live: "Opening attempt",
-  steal_ready: "Steal ready",
-  steal_live: "Steal",
-  review: "Question review",
-  confirmed: "Confirmed result",
-  presenting_opening: "Opening attempt",
-  presenting_steal: "Steal",
-};
 const hash = new URLSearchParams(location.hash.slice(1));
-const state = {
-  leagues: [],
-  bundle: null,
-  match: null,
-  page: "leagues",
-  fixtureId: null,
-  generation: 0,
-  busy: false,
-  polling: false,
-  loading: false,
-  presentation: null,
-  refreshFixturesAfter: null,
-  clockOffset: 0,
-  dialogAction: null,
-  continuity: 0,
-};
-const esc = (value) =>
-  String(value).replace(
-    /[&<>"']/g,
-    (c) =>
-      ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[
-        c
-      ],
-  );
-const button = (label, attrs, style = "") =>
-  `<button class="button ${style}" ${attrs}>${label}</button>`;
-const action = (label, name, extra = "", style = "") =>
-  button(label, `data-do="${name}" ${extra}`, style);
-const token = (m) => `${m.fixture_id}:${m.slot}:${m.revision}`;
-const control = (label, name, m, style = "") =>
-  button(label, `data-match="${name}" data-token="${token(m)}"`, style);
 const league = () => state.bundle.league;
-const teamName = (id) =>
-  league().teams.find((t) => t.id === id)?.name ?? "Team";
-const activeFixture = () =>
-  state.bundle.fixtures.find((f) => f.status === "active");
 
 // Keep a correction blocking automatic steals through the dialog's close event.
 // The server may have settled the opener before the browser's next poll.
@@ -112,7 +70,7 @@ function showError(message) {
   box.hidden = !message;
 }
 function setMatch(m) {
-  if (state.match && token(state.match) !== token(m)) bell.pause();
+  if (state.match && matchToken(state.match) !== matchToken(m)) bell.pause();
   state.match = m;
   state.fixtureId = m.fixture_id;
   state.clockOffset = m.server_time_ms - Date.now();
@@ -123,196 +81,6 @@ function remember() {
   if (state.fixtureId) params.set("fixture", state.fixtureId);
   history.replaceState(null, "", "#" + params);
 }
-function heading(name, title) {
-  return `<p class="kicker">${esc(name)}</p><h1>${esc(title)}</h1>`;
-}
-function leagueHome() {
-  const rows = state.leagues
-    .map(
-      (
-        l,
-      ) => `<li class="row"><div><b>${esc(l.name)}</b><small>${l.teams.length} teams · ${esc(l.status)}</small></div>
-    ${action("Open", "league", `data-id="${l.id}"`)}</li>`,
-    )
-    .join("");
-  return (
-    heading("Trivia Manie", "Leagues") +
-    `<div class="grid"><section class="poster"><p class="kicker">League setup</p>
-    <h2 class="versus">Start a league</h2><p>Register teams and choose your match rules.</p>
-    ${action("New league", "new-league", "", "gold")}</section><aside class="board"><h2>Your leagues</h2>
-    ${rows ? `<ul class="rows">${rows}</ul>` : '<p class="muted">Your first league will appear here.</p>'}</aside></div>`
-  );
-}
-function fixtureBoard() {
-  const fixtures = state.bundle.fixtures;
-  const current = activeFixture();
-  const rows = fixtures
-    .map((f) => {
-      const live = f.status === "active",
-        complete = f.status === "confirmed";
-      const command = live || complete ? "resume" : "kickoff";
-      return `<li class="row ${live ? "live" : ""}"><div><b>${esc(teamName(f.team_a_id))} vs ${esc(teamName(f.team_b_id))}</b>
-        <small>${live ? "In progress" : complete ? "Final" : "Opens: " + esc(teamName(f.starter_id))}</small></div>
-        ${action(
-          live ? "Resume" : complete ? "Result" : "Start fixture",
-          command,
-          `data-id="${f.id}" ${!live && !complete && current ? "disabled" : ""}`,
-        )}</li>`;
-    })
-    .join("");
-  return `<aside class="board"><h2>Fixture board</h2><p class="muted">${fixtures.filter((f) => f.status === "confirmed").length} of ${fixtures.length} complete</p>
-    ${rows ? `<ol class="rows">${rows}</ol>` : '<div class="row">Register two teams to create the first fixture.</div>'}</aside>`;
-}
-function poster(title, description, buttons) {
-  return `<section class="poster"><p class="kicker">${esc(league().name)}</p><h2 class="versus">${title}</h2><p>${description}</p>${buttons}</section>`;
-}
-function fixturesPage() {
-  const next =
-    activeFixture() ||
-    state.bundle.fixtures.find((f) => f.status === "unplayed");
-  const hero = next
-    ? poster(
-        `${esc(teamName(next.team_a_id))}<br><i>vs</i> ${esc(teamName(next.team_b_id))}`,
-        next.status === "active"
-          ? "Match in progress"
-          : `Opens: ${esc(teamName(next.starter_id))}`,
-        action(
-          next.status === "active" ? "Resume match" : "Start fixture",
-          next.status === "active" ? "resume" : "kickoff",
-          `data-id="${next.id}"`,
-          "gold",
-        ),
-      )
-    : poster(
-        league().status === "complete" ? "League complete" : "Set up teams",
-        league().status === "complete"
-          ? "Every fixture has a confirmed result."
-          : "Register the teams before the first fixture.",
-        button(
-          league().status === "complete" ? "Standings" : "League setup",
-          `data-nav="${league().status === "complete" ? "standings" : "setup"}"`,
-          "gold",
-        ),
-      );
-  return (
-    heading(league().name, tabs[state.page]) +
-    `<div class="grid">${hero}${fixtureBoard()}</div>`
-  );
-}
-function setupPage() {
-  const l = league(),
-    locked = l.status !== "setup";
-  const fields = [
-    ["questions_per_team", "Questions per team"],
-    ["opening_seconds", "Opening time (seconds)"],
-    ["steal_seconds", "Steal time (seconds)"],
-  ];
-  const rows = l.teams
-    .map(
-      (t) =>
-        `<li class="row"><b>${esc(t.name)}</b>${
-          locked
-            ? ""
-            : `<div>
-    ${action("Rename", "rename", `data-id="${t.id}" aria-label="Rename ${esc(t.name)}"`)}
-    ${action("Remove", "remove", `data-id="${t.id}" aria-label="Remove ${esc(t.name)}"`)}</div>`
-        }</li>`,
-    )
-    .join("");
-  return (
-    heading(l.name, "League setup") +
-    `<div class="setup"><section class="panel"><h2>Match rules</h2>
-    <form id="rules-form">${fields.map(([key, label]) => `<label>${label}<input type="number" step="1" min="1" name="${key}" value="${l.rules[key]}" required ${locked ? "readonly" : ""}></label>`).join("")}
-    ${locked ? '<p class="muted">Rules locked at first kickoff.</p>' : '<button class="button primary">Save rules</button>'}</form></section>
-    <section class="panel"><h2>Teams</h2><ul class="rows">${rows}</ul>
-    ${locked ? "" : '<form id="team-form"><label>Team name<input name="name" required autocomplete="off"></label><button class="button primary">Add team</button></form>'}
-    ${l.teams.length >= 2 ? '<div class="actions"><button class="button" data-nav="fixtures">View fixtures →</button></div>' : ""}</section></div>`
-  );
-}
-function standingsTable(rows) {
-  const labels = [
-    "Rank",
-    "Team",
-    "Played",
-    "Wins",
-    "Draws",
-    "Losses",
-    "For",
-    "Against",
-    "Diff.",
-    "League points",
-  ];
-  return `<div class="scroll"><table aria-label="League standings"><thead><tr>${labels.map((l) => `<th scope="col">${l}</th>`).join("")}</tr></thead>
-    <tbody>${rows.map((r) => `<tr><td>${r.rank}</td><th scope="row">${esc(r.name)}</th>${["played", "wins", "draws", "losses", "points_for", "points_against", "difference", "league_points"].map((k) => `<td>${r[k]}</td>`).join("")}</tr>`).join("")}</tbody></table></div>`;
-}
-function matchPage() {
-  const m = state.match;
-  if (!m) return fixturesPage();
-  const score = `<section class="score" aria-label="Scoreboard"><div class="scoreline">${m.teams.map((t) => `<strong>${esc(t.name)}<b>${t.score}</b></strong>`).join("<span>–</span>")}</div></section>`;
-  const count = `Question ${m.slot} of ${m.total_slots}`;
-  let card;
-  const presenting = m.phase.startsWith("presenting_");
-  const canAnswer =
-    m.allowed_actions.includes("answer") ||
-    (presenting &&
-      state.presentation?.painted &&
-      !state.presentation.submitted);
-  if (m.phase === "ready") {
-    card = `<section class="studio-ready"><p class="kicker">${count}</p>
-      <h2>${esc(teamName(m.opener_id))} <em>to open.</em></h2>
-      ${control("Show question", "show", m, "gold")}</section>`;
-  } else {
-    const names = {
-      "start-steal": "Start steal",
-      pass: "Pass",
-      replace: "Void and replace",
-      next: "Next question",
-      confirm: "Confirm result",
-    };
-    const answers = m.choices
-      .map((text, i) => {
-        const letter = letters[i],
-          correct = m.correct_choice === letter,
-          missed = m.disabled_choices.includes(letter);
-        return `<button class="answer ${correct ? "correct" : missed ? "missed" : ""}" data-token="${token(m)}" data-match="answer" data-choice="${letter}" ${!canAnswer || missed ? "disabled" : ""}>
-        <b>${letter}</b><span>${esc(text)}${correct ? "<small>Correct answer</small>" : missed ? "<small>Opening choice · incorrect</small>" : ""}</span></button>`;
-      })
-      .join("");
-    const actor = m.active_team_id
-      ? teamName(m.active_team_id)
-      : m.phase === "steal_ready"
-        ? teamName(m.teams.find((t) => t.id !== m.opener_id).id)
-        : "";
-    card = `<section class="panel"><div class="line"><p class="kicker">${count}</p><strong>${phases[m.phase]}</strong></div>
-      <div class="turn">${esc(actor)} ${m.deadline_ms || presenting ? '<span class="clock" id="clock" role="timer" aria-label="Time remaining"></span>' : ""}</div>
-      ${m.prompt ? `<h2 class="question">${esc(m.prompt)}</h2><div class="answers">${answers}</div>` : ""}
-      ${
-        m.correct_choice
-          ? `<p>${m.awarded_team_id ? `Point for <b>${esc(teamName(m.awarded_team_id))}</b>.` : "Neither team scored."}
-      ${m.next_opener_id ? `Next opener: ${esc(teamName(m.next_opener_id))}.` : ""}</p>`
-          : ""
-      }
-      <div class="actions">${presenting && canAnswer ? control("Pass", "pass", m) : ""}${m.allowed_actions
-        .filter((a) => a !== "answer")
-        .map((a) =>
-          control(
-            names[a],
-            a,
-            m,
-            ["confirm", "next", "start-steal"].includes(a) ? "primary" : "",
-          ),
-        )
-        .join("")}</div></section>`;
-  }
-  const finalTable =
-    m.phase === "confirmed"
-      ? `<section class="panel"><h2>League standings</h2>${standingsTable(m.standings)}</section>`
-      : "";
-  return `<div class="studio-header">${heading(league().name, "Christmas Studio")}</div>
-    <div class="studio-stage">${score}${card}</div>${finalTable}
-    <p class="studio-rules">${league().rules.questions_per_team} questions per team · ${league().rules.opening_seconds}s opening · ${league().rules.steal_seconds}s steal</p>
-    ${m.phase === "confirmed" ? fixtureBoard() : ""}`;
-}
 function render() {
   $("#nav").innerHTML = state.bundle
     ? Object.entries(tabs)
@@ -322,43 +90,18 @@ function render() {
         )
         .join("")
     : "";
-  if (!state.bundle || state.page === "leagues") main.innerHTML = leagueHome();
-  else if (state.page === "setup") main.innerHTML = setupPage();
-  else if (state.page === "fixtures") main.innerHTML = fixturesPage();
+  if (!state.bundle || state.page === "leagues") main.innerHTML = leagueHome(state.leagues);
+  else if (state.page === "setup") main.innerHTML = setupPage(league());
+  else if (state.page === "fixtures" || (state.page === "match" && !state.match))
+    main.innerHTML = fixturesPage(state.bundle, tabs[state.page]);
   else if (state.page === "standings")
     main.innerHTML =
       heading(league().name, "Standings") +
       `<section class="panel">${standingsTable(state.bundle.standings)}</section>`;
-  else main.innerHTML = matchPage();
-  animatePresentation();
+  else main.innerHTML = matchPage(state.bundle, state.match, state.presentation);
+  animatePresentation(main, state.match);
   main.setAttribute("aria-busy", "false");
   updateClock();
-}
-function animatePresentation() {
-  const stage = main.querySelector(".studio-stage");
-  const m = state.match;
-  if (!stage || !m) return;
-  if (m.phase.startsWith("presenting_") && reveal?.token !== token(m)) {
-    reveal = {
-      token: token(m),
-      revision: m.revision,
-      fixture: m.fixture_id,
-      slot: m.slot,
-      role: m.phase === "presenting_steal" ? "steal" : "opening",
-      time: performance.now(),
-    };
-  }
-  if (!reveal || reveal.fixture !== m.fixture_id || reveal.slot !== m.slot)
-    return;
-  const elapsed = performance.now() - reveal.time;
-  if (
-    elapsed < 260 &&
-    (token(m) === reveal.token ||
-      (m.phase === reveal.role + "_live" && m.revision === reveal.revision + 1))
-  ) {
-    stage.dataset.enter = reveal.role;
-    stage.style.setProperty("--animation-delay", `-${elapsed}ms`);
-  }
 }
 function playCountdownBeat(m, seconds) {
   if (
@@ -371,7 +114,7 @@ function playCountdownBeat(m, seconds) {
     !["opening_live", "steal_live"].includes(m.phase)
   )
     return;
-  const key = `${token(m)}:${m.deadline_ms}`;
+  const key = `${matchToken(m)}:${m.deadline_ms}`;
   if (beat?.key === key && beat.seconds <= seconds) return;
   beat = { key, seconds };
   try {
@@ -439,7 +182,7 @@ async function openPage(
       state.bundle = bundle;
       state.page =
         page ||
-        (activeFixture()
+        (activeFixture(state.bundle)
           ? "match"
           : league().teams.length < 2
             ? "setup"
@@ -448,7 +191,7 @@ async function openPage(
         (f) => f.id === fixtureId && f.status !== "unplayed",
       )
         ? fixtureId
-        : (activeFixture()?.id ?? null);
+        : (activeFixture(state.bundle)?.id ?? null);
       state.match = null;
       if (state.page === "match" && state.fixtureId) {
         const m = await api(`matches/${state.fixtureId}`);
@@ -693,7 +436,7 @@ async function submitDialog(form) {
       throw new Error("The question file must contain valid JSON.");
     }
     if (kind === "replace") {
-      if (!state.match || token(view) !== token(state.match))
+      if (!state.match || matchToken(view) !== matchToken(state.match))
         throw new Error(
           "The match has moved on. Close this dialog and select the current question.",
         );
@@ -792,7 +535,7 @@ document.addEventListener("click", (event) => {
     now = performance.now(),
     displayed = b.dataset.token;
   if (
-    displayed !== token(view) ||
+    displayed !== matchToken(view) ||
     (event.detail > 0 && pointerToken !== displayed)
   )
     return;

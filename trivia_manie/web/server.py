@@ -13,12 +13,18 @@ from trivia_manie.storage.database import open_database
 
 from .routes import UnknownRoute, dispatch
 
+_STATIC = files("trivia_manie.web").joinpath("static")
 _ASSETS = {
     "/": ("index.html", "text/html; charset=utf-8"),
     "/styles.css": ("styles.css", "text/css; charset=utf-8"),
     "/app.js": ("app.js", "text/javascript; charset=utf-8"),
     "/christmas-stage.png": ("christmas-stage.png", "image/png"),
     "/countdown-bell.wav": ("countdown-bell.wav", "audio/wav"),
+    **{
+        f"/js/{module.name}": (f"js/{module.name}", "text/javascript; charset=utf-8")
+        for module in _STATIC.joinpath("js").iterdir()
+        if module.is_file() and module.name.endswith(".js")
+    },
 }
 
 
@@ -92,7 +98,7 @@ class _Handler(BaseHTTPRequestHandler):
             self._api(path, {})
         elif path in _ASSETS:
             filename, mime = _ASSETS[path]
-            asset = files("trivia_manie.web").joinpath("static", filename)
+            asset = _STATIC.joinpath(filename)
             self._respond(200, mime, asset.read_bytes())
         else:
             self._json(404, {"error": "Unknown page"})

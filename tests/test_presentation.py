@@ -1,8 +1,8 @@
 import pytest
 from test_match import move, ready
 
-from trivia_manie.database import open_database
 from trivia_manie.match import acknowledge_display, prepare_display, status
+from trivia_manie.storage.database import open_database
 
 
 def test_preparing_a_question_leaves_its_clock_stopped_until_paint_is_acknowledged() -> None:

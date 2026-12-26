@@ -4,12 +4,13 @@ from queue import Empty, Queue
 from threading import Thread
 from typing import TYPE_CHECKING, TextIO
 
-from .clock import epoch_ms
-from .database import open_database
-from .host import HostInput, run_host
+from trivia_manie.clock import epoch_ms
+from trivia_manie.storage.database import open_database
+
+from .terminal import HostInput, run_host
 
 if TYPE_CHECKING:
-    from .cli import CommandRegistry
+    from .app import CommandRegistry
 
 
 def register(registry: "CommandRegistry") -> None:

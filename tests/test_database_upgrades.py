@@ -5,14 +5,14 @@ from pathlib import Path
 
 import pytest
 
-from trivia_manie.database import open_database
-from trivia_manie.fixtures import list_fixtures
+from trivia_manie.league.fixtures import list_fixtures
+from trivia_manie.league.standings import get_standings
 from trivia_manie.match import status
-from trivia_manie.standings import get_standings
+from trivia_manie.storage.database import open_database
 
 
 def populated_predecessor(path: Path, version: int) -> None:
-    migrations = files("trivia_manie").joinpath("migrations")
+    migrations = files("trivia_manie.storage").joinpath("migrations")
     with closing(sqlite3.connect(path, autocommit=True)) as old:
         old.execute("CREATE TABLE schema_migrations (name TEXT PRIMARY KEY)")
         for file in sorted(migrations.iterdir(), key=lambda item: item.name):

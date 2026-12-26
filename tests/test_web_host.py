@@ -6,7 +6,7 @@ from contextlib import contextmanager
 from pathlib import Path
 from typing import Any
 
-from trivia_manie.web_host import HostServer
+from trivia_manie.web.server import HostServer
 
 
 @contextmanager

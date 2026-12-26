@@ -24,7 +24,7 @@ def open_database(path: str | Path) -> Iterator[sqlite3.Connection]:
     db.row_factory = sqlite3.Row
     try:
         db.execute("PRAGMA foreign_keys = ON")
-        migrations = files("trivia_manie").joinpath("migrations")
+        migrations = files("trivia_manie.storage").joinpath("migrations")
         with transaction(db):
             db.execute("CREATE TABLE IF NOT EXISTS schema_migrations (name TEXT PRIMARY KEY)")
             applied = {row["name"] for row in db.execute("SELECT name FROM schema_migrations")}

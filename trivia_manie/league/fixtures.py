@@ -2,7 +2,7 @@ import sqlite3
 from dataclasses import dataclass
 from itertools import combinations
 
-from .database import transaction
+from trivia_manie.storage.database import transaction
 
 
 @dataclass(frozen=True)

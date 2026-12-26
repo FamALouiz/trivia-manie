@@ -4,9 +4,9 @@ from pathlib import Path
 import pytest
 
 from trivia_manie.cli import main
-from trivia_manie.database import open_database
-from trivia_manie.fixtures import list_fixtures
 from trivia_manie.league import add_team, create_league
+from trivia_manie.league.fixtures import list_fixtures
+from trivia_manie.storage.database import open_database
 
 
 def test_standings_include_all_teams_before_any_result(

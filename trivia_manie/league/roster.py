@@ -1,7 +1,8 @@
 import sqlite3
 from dataclasses import dataclass
 
-from .database import transaction
+from trivia_manie.storage.database import transaction
+
 from .fixtures import refresh_draft_fixtures
 
 

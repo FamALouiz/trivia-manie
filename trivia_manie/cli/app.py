@@ -5,14 +5,7 @@ from collections.abc import Callable, Sequence
 from pathlib import Path
 from typing import cast
 
-from . import (
-    host_commands,
-    kickoff_commands,
-    league_commands,
-    match_commands,
-    question_commands,
-    serve_commands,
-)
+from . import host, kickoff, league, match, questions, serve
 
 
 class CommandRegistry:
@@ -31,12 +24,12 @@ def main(argv: Sequence[str] | None = None) -> int:
         "--db", type=Path, default=Path("trivia-manie.sqlite3"), help="database path"
     )
     registry = CommandRegistry(parser)
-    league_commands.register(registry)
-    question_commands.register(registry)
-    kickoff_commands.register(registry)
-    match_commands.register(registry)
-    host_commands.register(registry)
-    serve_commands.register(registry)
+    league.register(registry)
+    questions.register(registry)
+    kickoff.register(registry)
+    match.register(registry)
+    host.register(registry)
+    serve.register(registry)
     args = parser.parse_args(argv)
     handler = cast(Callable[[argparse.Namespace], int] | None, getattr(args, "handler", None))
     if handler is None:
@@ -50,7 +43,3 @@ def main(argv: Sequence[str] | None = None) -> int:
     except (ValueError, OSError) as exc:
         print(str(exc), file=sys.stderr)
         return 1
-
-
-if __name__ == "__main__":
-    raise SystemExit(main())

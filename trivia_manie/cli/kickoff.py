@@ -4,12 +4,12 @@ from dataclasses import asdict
 from pathlib import Path
 from typing import TYPE_CHECKING
 
-from .database import open_database
-from .kickoff import start_fixture
-from .questions import read_question_file
+from trivia_manie.match.kickoff import start_fixture
+from trivia_manie.questions import read_question_file
+from trivia_manie.storage.database import open_database
 
 if TYPE_CHECKING:
-    from .cli import CommandRegistry
+    from .app import CommandRegistry
 
 
 def register(registry: "CommandRegistry") -> None:

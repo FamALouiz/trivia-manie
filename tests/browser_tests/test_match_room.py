@@ -10,7 +10,7 @@ from urllib.parse import parse_qs, urlsplit
 import pytest
 from playwright.sync_api import APIResponse, Browser, Locator, Page, Route, expect, sync_playwright
 
-from trivia_manie.web_host import HostServer
+from trivia_manie.web.server import HostServer
 
 
 @pytest.fixture(scope="session")

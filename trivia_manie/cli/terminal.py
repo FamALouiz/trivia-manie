@@ -3,9 +3,9 @@ from collections.abc import Callable
 from dataclasses import dataclass
 from pathlib import Path
 
-from .clock import epoch_ms
-from .match import MatchView, act, status
-from .questions import read_question_file
+from trivia_manie.clock import epoch_ms
+from trivia_manie.match import MatchView, act, status
+from trivia_manie.questions import read_question_file
 
 
 @dataclass(frozen=True)

@@ -3,9 +3,7 @@ import json
 from dataclasses import asdict
 from typing import TYPE_CHECKING
 
-from .database import open_database
-from .fixtures import list_fixtures
-from .league import (
+from trivia_manie.league import (
     add_team,
     configure_league,
     create_league,
@@ -14,10 +12,12 @@ from .league import (
     remove_team,
     rename_team,
 )
-from .standings import get_standings
+from trivia_manie.league.fixtures import list_fixtures
+from trivia_manie.league.standings import get_standings
+from trivia_manie.storage.database import open_database
 
 if TYPE_CHECKING:
-    from .cli import CommandRegistry
+    from .app import CommandRegistry
 
 
 def register(registry: "CommandRegistry") -> None:

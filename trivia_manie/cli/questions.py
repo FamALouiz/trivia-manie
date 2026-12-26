@@ -2,10 +2,10 @@ import argparse
 from pathlib import Path
 from typing import TYPE_CHECKING
 
-from .questions import load_question_set
+from trivia_manie.questions import load_question_set
 
 if TYPE_CHECKING:
-    from .cli import CommandRegistry
+    from .app import CommandRegistry
 
 
 def register(registry: "CommandRegistry") -> None:

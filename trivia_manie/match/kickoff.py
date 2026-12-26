@@ -3,9 +3,9 @@ import sqlite3
 from dataclasses import dataclass
 from typing import Literal
 
-from .database import transaction
-from .league import get_league
-from .questions import parse_question_set
+from trivia_manie.league import get_league
+from trivia_manie.questions import parse_question_set
+from trivia_manie.storage.database import transaction
 
 
 @dataclass(frozen=True)

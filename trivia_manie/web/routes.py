@@ -2,9 +2,7 @@ import sqlite3
 from collections.abc import Callable
 from dataclasses import asdict
 
-from .fixtures import list_fixtures
-from .kickoff import start_fixture
-from .league import (
+from trivia_manie.league import (
     Rules,
     add_team,
     configure_league,
@@ -14,8 +12,10 @@ from .league import (
     remove_team,
     rename_team,
 )
-from .match import acknowledge_display, act, prepare_display, status
-from .standings import get_standings
+from trivia_manie.league.fixtures import list_fixtures
+from trivia_manie.league.standings import get_standings
+from trivia_manie.match import acknowledge_display, act, prepare_display, status
+from trivia_manie.match.kickoff import start_fixture
 
 
 class UnknownRoute(ValueError):

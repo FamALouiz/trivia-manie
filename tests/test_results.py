@@ -5,12 +5,12 @@ from threading import Barrier
 
 import pytest
 
-from trivia_manie.database import open_database
-from trivia_manie.fixtures import Fixture, list_fixtures
-from trivia_manie.kickoff import start_fixture
 from trivia_manie.league import Rules, add_team, create_league, get_league
+from trivia_manie.league.fixtures import Fixture, list_fixtures
+from trivia_manie.league.standings import get_standings
 from trivia_manie.match import act
-from trivia_manie.standings import get_standings
+from trivia_manie.match.kickoff import start_fixture
+from trivia_manie.storage.database import open_database
 
 
 def create_fixture(db: sqlite3.Connection, team_count: int = 2) -> Fixture:

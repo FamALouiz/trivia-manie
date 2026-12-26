@@ -1,6 +1,6 @@
 import sqlite3
 
-from .match_state import MatchState, transition
+from .state import MatchState, transition
 
 
 def confirm_result(db: sqlite3.Connection, state: MatchState) -> None:

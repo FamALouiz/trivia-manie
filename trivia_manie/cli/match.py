@@ -4,13 +4,13 @@ from dataclasses import asdict
 from pathlib import Path
 from typing import TYPE_CHECKING
 
-from .clock import epoch_ms
-from .database import open_database
-from .match import act, status
-from .questions import read_question_file
+from trivia_manie.clock import epoch_ms
+from trivia_manie.match import act, status
+from trivia_manie.questions import read_question_file
+from trivia_manie.storage.database import open_database
 
 if TYPE_CHECKING:
-    from .cli import CommandRegistry
+    from .app import CommandRegistry
 
 
 def register(registry: "CommandRegistry") -> None:

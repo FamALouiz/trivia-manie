@@ -7,8 +7,8 @@ from pathlib import Path
 from threading import Barrier
 from typing import Any, cast
 
-from trivia_manie.database import open_database
 from trivia_manie.match import status
+from trivia_manie.storage.database import open_database
 
 Row = dict[str, Any]
 EXAMPLES = Path(__file__).resolve().parents[1] / "examples"

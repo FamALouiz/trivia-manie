@@ -4,7 +4,6 @@ from pathlib import Path
 import pytest
 
 from trivia_manie.cli import main
-from trivia_manie.database import open_database
 from trivia_manie.league import (
     Rules,
     add_team,
@@ -14,6 +13,7 @@ from trivia_manie.league import (
     remove_team,
     rename_team,
 )
+from trivia_manie.storage.database import open_database
 
 
 def test_rules_and_roster_survive_reopening_the_league(tmp_path: Path) -> None:

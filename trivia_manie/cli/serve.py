@@ -1,10 +1,10 @@
 import argparse
 from typing import TYPE_CHECKING
 
-from .web_host import HostServer
+from trivia_manie.web.server import HostServer
 
 if TYPE_CHECKING:
-    from .cli import CommandRegistry
+    from .app import CommandRegistry
 
 
 def register(registry: "CommandRegistry") -> None:

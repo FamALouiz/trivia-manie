@@ -1,12 +1,12 @@
 import sqlite3
 from collections.abc import Iterator
 
-from trivia_manie.database import open_database
-from trivia_manie.fixtures import list_fixtures
-from trivia_manie.host import HostInput, run_host
-from trivia_manie.kickoff import start_fixture
+from trivia_manie.cli.terminal import HostInput, run_host
 from trivia_manie.league import Rules, add_team, create_league
+from trivia_manie.league.fixtures import list_fixtures
 from trivia_manie.match import act, status
+from trivia_manie.match.kickoff import start_fixture
+from trivia_manie.storage.database import open_database
 
 
 def new_game(db: sqlite3.Connection) -> int:

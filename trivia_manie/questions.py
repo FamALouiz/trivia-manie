@@ -1,8 +1,8 @@
 import json
+import random
 from dataclasses import dataclass, field
 from pathlib import Path
 from typing import Literal, cast
-import random
 
 ChoiceLetter = Literal["A", "B", "C", "D"]
 

@@ -7,9 +7,9 @@ from pathlib import Path
 import pytest
 
 from trivia_manie.cli import main
-from trivia_manie.database import open_database
-from trivia_manie.fixtures import list_fixtures
 from trivia_manie.league import add_team, create_league, remove_team
+from trivia_manie.league.fixtures import list_fixtures
+from trivia_manie.storage.database import open_database
 
 
 @pytest.mark.parametrize("teams_count", [1, 2, 4, 5])
@@ -50,7 +50,9 @@ def test_existing_setup_gains_fixtures_on_upgrade(tmp_path: Path) -> None:
     db = sqlite3.connect(path)
     try:
         db.executescript(
-            files("trivia_manie").joinpath("migrations", "001_leagues.sql").read_text("utf-8")
+            files("trivia_manie.storage")
+            .joinpath("migrations", "001_leagues.sql")
+            .read_text("utf-8")
         )
         db.execute("CREATE TABLE schema_migrations (name TEXT PRIMARY KEY)")
         db.execute("INSERT INTO schema_migrations VALUES ('001_leagues.sql')")

@@ -1,6 +1,6 @@
 import sqlite3
 
-from .match_state import MatchState, close_slot, transition
+from .state import MatchState, close_slot, transition
 
 
 def apply_attempt(

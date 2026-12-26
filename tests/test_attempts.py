@@ -5,11 +5,11 @@ from threading import Barrier
 
 import pytest
 
-from trivia_manie.database import open_database
-from trivia_manie.fixtures import list_fixtures
-from trivia_manie.kickoff import start_fixture
 from trivia_manie.league import Rules, add_team, create_league
+from trivia_manie.league.fixtures import list_fixtures
 from trivia_manie.match import MatchView, act, status
+from trivia_manie.match.kickoff import start_fixture
+from trivia_manie.storage.database import open_database
 
 
 def opening(db: sqlite3.Connection) -> MatchView:

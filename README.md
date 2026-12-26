@@ -54,10 +54,12 @@ For a larger league, register the additional teams before starting the first fix
 
 ## Development checks
 
+The Python package lives in `trivia_manie/`. League rules, fixtures, and standings live in `league/`. Match play from kickoff through confirmation lives in `match/`. The `cli/` and `web/` folders contain the two hosts. SQLite and its SQL migrations live in `storage/`.
+
 ```powershell
 uv run ruff check .
 uv run ruff format --check .
-uv run mypy src tests --exclude browser_tests
+uv run mypy trivia_manie tests --exclude browser_tests
 uv run pytest
 ```
 

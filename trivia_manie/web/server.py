@@ -7,10 +7,11 @@ from importlib.resources import files
 from pathlib import Path
 from urllib.parse import urlsplit
 
-from .clock import epoch_ms
-from .database import open_database
-from .match import MatchView
-from .web_api import UnknownRoute, dispatch
+from trivia_manie.clock import epoch_ms
+from trivia_manie.match import MatchView
+from trivia_manie.storage.database import open_database
+
+from .routes import UnknownRoute, dispatch
 
 _ASSETS = {
     "/": ("index.html", "text/html; charset=utf-8"),
@@ -91,7 +92,7 @@ class _Handler(BaseHTTPRequestHandler):
             self._api(path, {})
         elif path in _ASSETS:
             filename, mime = _ASSETS[path]
-            asset = files("trivia_manie").joinpath("static", filename)
+            asset = files("trivia_manie.web").joinpath("static", filename)
             self._respond(200, mime, asset.read_bytes())
         else:
             self._json(404, {"error": "Unknown page"})

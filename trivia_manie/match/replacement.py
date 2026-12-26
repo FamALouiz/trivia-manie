@@ -1,8 +1,9 @@
 import json
 import sqlite3
 
-from .match_state import MatchState, transition
-from .questions import parse_question
+from trivia_manie.questions import parse_question
+
+from .state import MatchState, transition
 
 
 def replace_question(db: sqlite3.Connection, state: MatchState, replacement: object) -> None:

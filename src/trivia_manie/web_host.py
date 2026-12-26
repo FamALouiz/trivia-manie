@@ -1,6 +1,5 @@
 import json
 import sqlite3
-import time
 from collections.abc import Callable
 from dataclasses import asdict
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
@@ -8,6 +7,7 @@ from importlib.resources import files
 from pathlib import Path
 from urllib.parse import urlsplit
 
+from .clock import epoch_ms
 from .database import open_database
 from .match import MatchView
 from .web_api import UnknownRoute, dispatch
@@ -21,13 +21,9 @@ _ASSETS = {
 }
 
 
-def _clock_ms() -> int:
-    return time.time_ns() // 1_000_000
-
-
 class HostServer(ThreadingHTTPServer):
     def __init__(
-        self, database: Path, port: int = 8000, clock: Callable[[], int] = _clock_ms
+        self, database: Path, port: int = 8000, clock: Callable[[], int] = epoch_ms
     ) -> None:
         self.database = database
         self.clock = clock

@@ -1,15 +1,11 @@
 import sqlite3
-import time
 from collections.abc import Callable
 from dataclasses import dataclass
 from pathlib import Path
 
+from .clock import epoch_ms
 from .match import MatchView, act, status
 from .questions import read_question_file
-
-
-def epoch_ms() -> int:
-    return time.time_ns() // 1_000_000
 
 
 @dataclass(frozen=True)

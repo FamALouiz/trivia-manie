@@ -1,10 +1,10 @@
 import json
 import sqlite3
-import time
 from collections.abc import Callable
 from dataclasses import dataclass, replace
 
 from .attempts import apply_attempt
+from .clock import epoch_ms
 from .database import transaction
 from .match_state import MatchState, load_state, reconcile, transition
 from .replacement import replace_question
@@ -91,7 +91,7 @@ def _public_view(db: sqlite3.Connection, state: MatchState) -> MatchView:
 
 
 def _host_time(now_ms: int | None) -> int:
-    return time.time_ns() // 1_000_000 if now_ms is None else now_ms
+    return epoch_ms() if now_ms is None else now_ms
 
 
 def status(db: sqlite3.Connection, fixture_id: int, *, now_ms: int | None = None) -> MatchView:

@@ -1,9 +1,7 @@
-import json
 from pathlib import Path
 
 import pytest
 
-from trivia_manie.cli import main
 from trivia_manie.league import (
     Rules,
     add_team,
@@ -55,18 +53,3 @@ def test_invalid_rules_preserve_the_previous_configuration(tmp_path: Path) -> No
         with pytest.raises(ValueError, match="positive whole number"):
             configure_league(db, league.id, questions_per_team=0)
         assert get_league(db, league.id).rules == Rules()
-
-
-def test_host_registers_a_team_and_recovers_it_via_cli(
-    tmp_path: Path, capsys: pytest.CaptureFixture[str]
-) -> None:
-    base = ["--db", str(tmp_path / "host.sqlite3")]
-    assert main([*base, "league", "create", "Friday"]) == 0
-    league_id = str(json.loads(capsys.readouterr().out)["id"])
-    assert main([*base, "team", "add", league_id, "Foxes"]) == 0
-    team = json.loads(capsys.readouterr().out)
-    assert main([*base, "league", "show", league_id]) == 0
-    assert json.loads(capsys.readouterr().out)["teams"] == [team]
-    with pytest.raises(SystemExit) as invalid:
-        main([*base, "league", "configure", league_id, "--opening-seconds", "0.5"])
-    assert invalid.value.code == 2

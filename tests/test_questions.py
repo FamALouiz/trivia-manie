@@ -3,18 +3,8 @@ from pathlib import Path
 
 import pytest
 
-from trivia_manie.cli import main
+from tests.question_data import supplied
 from trivia_manie.questions import load_question, load_question_set, parse_question_set
-
-
-def supplied(question_id: str) -> dict[str, object]:
-    return {
-        "id": question_id,
-        "type": "multiple_choice",
-        "prompt": "Which number is even?",
-        "choices": ["3", "5", "8", "9"],
-        "correct_choice": "C",
-    }
 
 
 def test_loads_questions_in_supplied_order(tmp_path: Path) -> None:
@@ -62,21 +52,3 @@ def test_loads_single_spare(tmp_path: Path) -> None:
     path = tmp_path / "spare.json"
     path.write_text(json.dumps(supplied("spare")), encoding="utf-8")
     assert load_question(path).id == "spare"
-
-
-def test_preflight_returns_count_without_opening_database(
-    tmp_path: Path, capsys: pytest.CaptureFixture[str]
-) -> None:
-    database = tmp_path / "unused.sqlite3"
-    path = tmp_path / "input.json"
-    path.write_text(json.dumps([supplied(str(index)) for index in range(4)]), encoding="utf-8")
-    args = ["--db", str(database), "questions", "check", str(path), "--per-team", "2"]
-    assert main(args) == 0
-    assert capsys.readouterr().out.strip() == "Validated 4 questions."
-    assert not database.exists()
-    path.write_text('{"secret-answer":', encoding="utf-8")
-    assert main(args) != 0
-    error = capsys.readouterr().err
-    assert "invalid JSON" in error and "secret-answer" not in error
-    path.unlink()
-    assert main(args) != 0

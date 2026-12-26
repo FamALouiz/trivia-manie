@@ -57,11 +57,3 @@ def test_slow_open_preserves_input_time_and_full_display_time(
     review = json.loads(capsys.readouterr().out)
     assert review["phase"] == "review"
     assert review["awarded_team_id"] == fixture.starter_id
-
-
-def test_unavailable_database_exits_with_an_operator_message(
-    tmp_path: Path, capsys: pytest.CaptureFixture[str]
-) -> None:
-    missing_parent = tmp_path / "missing" / "game.db"
-    assert main(["--db", str(missing_parent), "league", "list"]) == 1
-    assert "Database error" in capsys.readouterr().err

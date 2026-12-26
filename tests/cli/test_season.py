@@ -11,7 +11,7 @@ from trivia_manie.match import status
 from trivia_manie.storage.database import open_database
 
 Row = dict[str, Any]
-EXAMPLES = Path(__file__).resolve().parents[1] / "examples"
+EXAMPLES = Path(__file__).resolve().parents[2] / "examples"
 
 
 class GameCLI:

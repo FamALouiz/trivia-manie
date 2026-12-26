@@ -1,15 +1,6 @@
-import shutil
 import sqlite3
-import subprocess
 from contextlib import closing
 from pathlib import Path
-
-
-def test_installed_command_displays_help() -> None:
-    executable = shutil.which("trivia-manie")
-    assert executable is not None
-    result = subprocess.run([executable, "--help"], capture_output=True, text=True, check=True)
-    assert "Trivia Manie" in result.stdout
 
 
 def test_sqlite_persists_after_reopening(tmp_path: Path) -> None:

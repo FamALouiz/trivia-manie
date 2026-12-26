@@ -33,5 +33,5 @@ strict = true
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]
-norecursedirs = ["browser_tests"]
+norecursedirs = ["browser"]
 addopts = ["--strict-markers"]

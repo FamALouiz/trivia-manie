@@ -56,10 +56,12 @@ For a larger league, register the additional teams before starting the first fix
 
 The Python package lives in `trivia_manie/`. League rules, fixtures, and standings live in `league/`. Match play from kickoff through confirmation lives in `match/`. The `cli/` and `web/` folders contain the two hosts. SQLite and its SQL migrations live in `storage/`.
 
+The folders under `tests/` follow the same layout. For example, run `uv run pytest tests/match` to check match play. Playwright tests live in `tests/web/browser/` and run separately.
+
 ```powershell
 uv run ruff check .
 uv run ruff format --check .
-uv run mypy trivia_manie tests --exclude browser_tests
+uv run mypy trivia_manie tests --exclude tests/web/browser
 uv run pytest
 ```
 
@@ -70,7 +72,7 @@ The browser suite plays a fixture through the real local server. It checks displ
 ```powershell
 uv sync --locked --group browser
 uv run --locked --group browser playwright install chromium
-uv run --locked --group browser pytest -q tests/browser_tests
+uv run --locked --group browser pytest -q tests/web/browser
 ```
 
 To run with an existing Chrome installation, set `$env:TRIVIA_BROWSER_CHANNEL = 'chrome'` in PowerShell and run the pytest command. The browser CI job uses Playwright’s Chromium build.

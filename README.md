@@ -57,7 +57,7 @@ For a larger league, register the additional teams before starting the first fix
 ```powershell
 uv run ruff check .
 uv run ruff format --check .
-uv run mypy src tests
+uv run mypy src tests --exclude browser_tests
 uv run pytest
 ```
 
@@ -68,7 +68,7 @@ The browser suite plays a fixture through the real local server. It checks displ
 ```powershell
 uv sync --locked --group browser
 uv run --locked --group browser playwright install chromium
-uv run --locked --group browser pytest -q browser_tests
+uv run --locked --group browser pytest -q tests/browser_tests
 ```
 
 To run with an existing Chrome installation, set `$env:TRIVIA_BROWSER_CHANNEL = 'chrome'` in PowerShell and run the pytest command. The browser CI job uses Playwright’s Chromium build.

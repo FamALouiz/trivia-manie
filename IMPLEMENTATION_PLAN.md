@@ -38,7 +38,7 @@ Two agents can begin T01 and T02 immediately after setup. Once fixtures exist, t
 
 **Build.** Target Python 3.12 and verify setup on Windows PowerShell. Use uv with a project-local virtual environment, a committed lockfile, a typed package under `src/`, and an installed `trivia-manie` command. Configure Ruff linting and formatting, strict mypy checks, and pytest. Use Python’s built-in `sqlite3`. Document bootstrap and check commands, ignore local environments, caches, and match databases, and make the same checks runnable in CI.
 
-**Acceptance.** From a clean checkout, `uv sync --locked` succeeds and `uv run trivia-manie --help` works. Run `uv run ruff check .`, `uv run ruff format --check .`, `uv run mypy src tests`, and `uv run pytest`. Smoke tests exercise the installed entry point and open, write, close, and reopen a temporary SQLite database. This task hands off a working environment for T01 and T02.
+**Acceptance.** From a clean checkout, `uv sync --locked` succeeds and `uv run trivia-manie --help` works. Run `uv run ruff check .`, `uv run ruff format --check .`, `uv run mypy src tests --exclude browser_tests`, and `uv run pytest`. Smoke tests exercise the installed entry point and open, write, close, and reopen a temporary SQLite database. This task hands off a working environment for T01 and T02.
 
 ### T01 — Create and configure a league
 

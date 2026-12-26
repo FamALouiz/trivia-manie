@@ -4,6 +4,7 @@ from dataclasses import asdict
 from typing import TYPE_CHECKING
 
 from .database import open_database
+from .fixtures import list_fixtures
 from .league import (
     add_team,
     configure_league,
@@ -13,6 +14,7 @@ from .league import (
     remove_team,
     rename_team,
 )
+from .standings import get_standings
 
 if TYPE_CHECKING:
     from .cli import CommandRegistry
@@ -43,6 +45,14 @@ def register(registry: "CommandRegistry") -> None:
     for edit in (add, rename):
         edit.add_argument("name")
     team.set_defaults(handler=_team_command)
+
+    fixtures = registry.add("fixtures", "List a league's fixtures and opening teams")
+    fixtures.add_argument("league_id", type=int)
+    fixtures.set_defaults(handler=_fixtures)
+
+    standings = registry.add("standings", "Show the league standings")
+    standings.add_argument("league_id", type=int)
+    standings.set_defaults(handler=_standings)
 
 
 def _league_command(args: argparse.Namespace) -> int:
@@ -77,4 +87,18 @@ def _team_command(args: argparse.Namespace) -> int:
         else:
             team = rename_team(db, args.league_id, args.team_id, args.name)
         print(json.dumps(asdict(team)))
+    return 0
+
+
+def _fixtures(args: argparse.Namespace) -> int:
+    with open_database(args.db) as db:
+        rows = list_fixtures(db, args.league_id)
+        print(json.dumps([asdict(row) for row in rows]))
+    return 0
+
+
+def _standings(args: argparse.Namespace) -> int:
+    with open_database(args.db) as db:
+        rows = get_standings(db, args.league_id)
+        print(json.dumps([asdict(row) for row in rows]))
     return 0

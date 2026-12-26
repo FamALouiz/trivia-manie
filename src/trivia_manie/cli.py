@@ -6,14 +6,12 @@ from pathlib import Path
 from typing import cast
 
 from . import (
-    fixture_commands,
     host_commands,
     kickoff_commands,
     league_commands,
     match_commands,
     question_commands,
     serve_commands,
-    standings_commands,
 )
 
 
@@ -35,8 +33,6 @@ def main(argv: Sequence[str] | None = None) -> int:
     registry = CommandRegistry(parser)
     league_commands.register(registry)
     question_commands.register(registry)
-    fixture_commands.register(registry)
-    standings_commands.register(registry)
     kickoff_commands.register(registry)
     match_commands.register(registry)
     host_commands.register(registry)

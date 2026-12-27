@@ -22,6 +22,9 @@ class GameCLI:
         executable = shutil.which("trivia-manie", path=str(Path(sys.executable).parent))
         assert executable, "Install the project with uv sync --locked before running acceptance"
         self.command = [executable, "--db", str(path)]
+        questions = json.loads((EXAMPLES / "quick-match.json").read_text(encoding="utf-8"))
+        spare = json.loads((EXAMPLES / "spare.json").read_text(encoding="utf-8"))
+        self.answers = {q["prompt"]: q["correct_choice"] for q in [*questions, spare]}
 
     def run(self, *args: object, check: bool = True) -> subprocess.CompletedProcess[str]:
         return subprocess.run(
@@ -49,6 +52,9 @@ class GameCLI:
             "--revision",
             view["revision"],
         )
+
+    def answer_correctly(self, view: Row) -> Row:
+        return self.move(view, "answer", self.answers[view["prompt"]])
 
 
 def register(cli: GameCLI, *teams: str) -> int:
@@ -82,12 +88,12 @@ def test_three_team_season_resumes_corrects_and_finishes_from_installed_cli(tmp_
     pending = cli.one("match", bc["id"], "status")
     assert pending["phase"] == "steal_ready" and pending["deadline_ms"] is None
     steal = cli.move(pending, "start-steal")
-    scored = cli.move(steal, "answer", "C")
+    scored = cli.answer_correctly(steal)
     assert scored["awarded_team_id"] == bc["team_b_id"]
     corrected = cli.move(scored, "replace", spare)
     assert [team["score"] for team in corrected["teams"]] == [0, 0]
-    corrected = cli.move(cli.move(corrected, "show"), "answer", "C")
-    final = cli.move(cli.move(corrected, "next"), "answer", "A")
+    corrected = cli.answer_correctly(cli.move(corrected, "show"))
+    final = cli.answer_correctly(cli.move(corrected, "next"))
     assert all(row["played"] == 0 for row in cli.rows("standings", league))
     cli.move(final, "confirm")
 
@@ -97,9 +103,9 @@ def test_three_team_season_resumes_corrects_and_finishes_from_installed_cli(tmp_
     assert rejected.returncode != 0 and "already been shown" in rejected.stderr
     for fixture, label in ((ab, "ab"), (ac, "ac")):
         ready = cli.one("start", fixture["id"], fresh_set(tmp_path, label))
-        opener_wins = cli.move(cli.move(ready, "show"), "answer", "C")
+        opener_wins = cli.answer_correctly(cli.move(ready, "show"))
         passed = cli.move(cli.move(opener_wins, "next"), "pass")
-        final = cli.move(cli.move(passed, "start-steal"), "answer", "A")
+        final = cli.answer_correctly(cli.move(passed, "start-steal"))
         cli.move(final, "confirm")
     assert cli.one("league", "show", league)["status"] == "complete"
     standings = cli.rows("standings", league)
@@ -115,8 +121,8 @@ def test_confirmation_and_replacement_use_one_final_review_revision(tmp_path: Pa
     league = register(cli, "A", "B")
     fixture = cli.rows("fixtures", league)[0]
     recorded = cli.one("start", fixture["id"], EXAMPLES / "quick-match.json")
-    first = cli.move(cli.move(recorded, "show"), "answer", "C")
-    final = cli.move(cli.move(first, "next"), "answer", "A")
+    first = cli.answer_correctly(cli.move(recorded, "show"))
+    final = cli.answer_correctly(cli.move(first, "next"))
     barrier = Barrier(2)
 
     def finish(action: str) -> Row:

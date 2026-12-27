@@ -51,10 +51,11 @@ def test_opening_attempts_play_a_complete_draw_before_confirmation() -> None:
         initial = ready(db)
         assert initial.prompt is None
         first = move(db, initial, "show", 100_000)
-        assert first.prompt == "First?"
+        assert first.prompt in ("First?", "Second?")
+        next_prompt = "Second?" if first.prompt == "First?" else "First?"
         assert first.deadline_ms == 130_000
         assert first.correct_choice is None
-        assert "Second?" not in str(asdict(first))
+        assert next_prompt not in str(asdict(first))
         review = move(db, first, "answer", 129_999, "B")
         assert review.phase == "review"
         assert review.correct_choice == "B"
@@ -62,6 +63,7 @@ def test_opening_attempts_play_a_complete_draw_before_confirmation() -> None:
         assert [team.score for team in review.teams] == [1, 0]
         assert move(db, first, "answer", 129_999, "B") == review
         second = move(db, review, "next", 140_000)
+        assert second.prompt == next_prompt
         assert second.opener_id == review.next_opener_id != first.opener_id
         assert second.deadline_ms == 170_000
         assert move(db, review, "next", 140_001) == second
@@ -86,7 +88,7 @@ def test_preparing_a_question_leaves_its_clock_stopped_until_paint_is_acknowledg
     with open_database(":memory:") as db:
         start = ready(db)
         preview = prepare_display(db, start.fixture_id, "show", slot=1, revision=start.revision)
-        assert preview.prompt == "First?"
+        assert preview.prompt in ("First?", "Second?")
         assert preview.correct_choice is None
         assert preview.deadline_ms is None
         assert preview.allowed_actions == ()
@@ -95,6 +97,7 @@ def test_preparing_a_question_leaves_its_clock_stopped_until_paint_is_acknowledg
         live = acknowledge_display(
             db, start.fixture_id, slot=1, revision=preview.revision, display_clock=lambda: 999_000
         )
+        assert live.prompt == preview.prompt
         assert live.deadline_ms == 1_029_000
         assert (
             acknowledge_display(
@@ -115,7 +118,8 @@ def test_prepared_next_locks_previous_review_and_cli_can_resume_the_pending_disp
         upcoming = prepare_display(
             db, live.fixture_id, "next", slot=1, revision=review.revision, now_ms=100_200
         )
-        assert upcoming.prompt == "Second?" and upcoming.slot == 2
+        assert upcoming.slot == 2
+        assert {live.prompt, upcoming.prompt} == {"First?", "Second?"}
         stale = move(db, review, "replace", 100_300)
         assert stale.phase == "ready" and stale.slot == 2 and stale.deadline_ms is None
         assert move(db, stale, "show", 200_000).deadline_ms == 230_000

@@ -101,11 +101,9 @@ def test_public_http_flow_resumes_a_pending_steal_with_a_fresh_timer(tmp_path: P
             )
 
         view = action("show")
-        assert (view["prompt"], view["correct_choice"], view["deadline_ms"]) == (
-            "Prompt 0",
-            None,
-            130_000,
-        )
+        first_prompt = view["prompt"]
+        assert first_prompt in ("Prompt 0", "Prompt 1")
+        assert (view["correct_choice"], view["deadline_ms"]) == (None, 130_000)
         now = 135_000
         view = json_request(server, path)
         assert (view["phase"], view["deadline_ms"], view["server_time_ms"]) == (
@@ -114,10 +112,12 @@ def test_public_http_flow_resumes_a_pending_steal_with_a_fresh_timer(tmp_path: P
             now,
         )
         view = action("start-steal")
+        assert view["prompt"] == first_prompt
         assert view["deadline_ms"] == 150_000
         view = action("answer", choice="B")
         assert (view["phase"], view["correct_choice"]) == ("review", "B")
         view = action("next")
+        assert {first_prompt, view["prompt"]} == {"Prompt 0", "Prompt 1"}
         view = action("answer", choice="B")
         official = action("confirm")
         assert official["league_status"] == "complete"

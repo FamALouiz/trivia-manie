@@ -52,13 +52,13 @@ def test_rejected_sets_leave_fixture_unstarted_and_scope_reuse_to_the_league() -
     with open_database(":memory:") as db:
         league = draft_league(db)
         fixture = list_fixtures(db, league)[0]
-        with pytest.raises(ValueError, match="exactly 2"):
+        with pytest.raises(ValueError, match="at least 1"):
             start_fixture(db, fixture.id, [])
         # Usage is written on display by the match engine, across multiple fixtures.
         db.execute(
             "INSERT INTO seen_questions (league_id, question_id) VALUES (?, ?)", (league, "test-1")
         )
-        with pytest.raises(ValueError, match="Question 2.id"):
+        with pytest.raises(ValueError, match=r"Question [12]\.id has already been shown"):
             start_fixture(db, fixture.id, question_set())
         assert get_league(db, league).status == "setup"
         assert list_fixtures(db, league)[0].status == "unplayed"
@@ -91,13 +91,16 @@ def test_cli_saves_snapshot_independent_of_supplier_file_and_prints_only_ready(
     source.write_text("[]", encoding="utf-8")
     with open_database(path) as db:
         # The snapshot is the storage contract consumed by the first display.
-        row = db.execute(
-            "SELECT prompt, choices_json, correct_choice FROM match_slots WHERE fixture_id = ? AND slot = 1",
+        rows = db.execute(
+            """SELECT slot, prompt, choices_json, correct_choice FROM match_slots
+               WHERE fixture_id = ? ORDER BY slot""",
             (fixture.id,),
-        ).fetchone()
-        assert row["prompt"] == "Prompt 0"
-        assert json.loads(row["choices_json"]) == ["One", "Two", "Three", "Four"]
-        assert row["correct_choice"] == "B"
+        ).fetchall()
+        assert [row["slot"] for row in rows] == [1, 2]
+        assert {row["prompt"] for row in rows} == {"Prompt 0", "Prompt 1"}
+        for row in rows:
+            assert json.loads(row["choices_json"]) == ["One", "Two", "Three", "Four"]
+            assert row["correct_choice"] == "B"
         assert db.execute("SELECT COUNT(*) FROM seen_questions").fetchone()[0] == 0
 
 

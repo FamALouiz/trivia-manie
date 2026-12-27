@@ -128,8 +128,10 @@ def test_worked_match_renders_confirmation_and_recovers_standings(room: MatchRoo
     expect(room.control("replace")).to_be_visible()
     room.clock.now_ms += 15_000
     expect(room.control("next")).to_be_visible()
-    room.control("next").click()
-    expect(page.get_by_text("Prompt 4?", exact=True)).to_be_visible()
+    with page.expect_response(room.match_url + "/display"):
+        room.control("next").click()
+    expect(page.get_by_text("Question 4 of 4", exact=True)).to_be_visible()
+    expect(page.get_by_role("heading", name=room.saved()["prompt"], exact=True)).to_be_visible()
     expect(room.control("replace")).to_be_visible()
     room.clock.now_ms += 30_000
     expect(page.get_by_text("Steal", exact=True)).to_be_visible()
@@ -161,18 +163,21 @@ def test_worked_match_renders_confirmation_and_recovers_standings(room: MatchRoo
 def test_preparing_a_question_never_spends_time_before_visible_display(room: MatchRoom) -> None:
     page = room.page
     order = []
+    prepared_prompt = ""
 
     def delay_question(route: Route) -> None:
+        nonlocal prepared_prompt
         response = route.fetch()
         assert response.ok
-        expect(page.get_by_text("Prompt 1?", exact=True)).to_have_count(0)
+        prepared_prompt = response.json()["prompt"]
+        expect(page.get_by_role("heading", name=prepared_prompt, exact=True)).to_have_count(0)
         room.clock.now_ms += 45_000
         assert room.saved()["deadline_ms"] is None
         order.append("prepared")
         route.fulfill(response=response)
 
     def acknowledge_display(route: Route) -> None:
-        expect(page.get_by_text("Prompt 1?", exact=True)).to_be_visible()
+        expect(page.get_by_role("heading", name=prepared_prompt, exact=True)).to_be_visible()
         assert room.saved()["deadline_ms"] is None
         order.append("visible")
         route.continue_()
@@ -228,7 +233,8 @@ def test_modal_defers_steal_until_the_host_can_see_it(room: MatchRoom) -> None:
     assert room.saved()["deadline_ms"] is None
     page.get_by_role("button", name="Cancel").click()
     delayed[0].continue_()
-    room.control("start-steal").click()
+    with page.expect_response(room.match_url + "/display"):
+        room.control("start-steal").click()
     expect(room.control("replace")).to_be_visible()
     expect(room.answer("B")).to_be_enabled()
     assert room.saved()["deadline_ms"] == room.clock.now_ms + 15_000
@@ -263,7 +269,8 @@ def test_visibility_restore_keeps_expired_opener_pending_during_delayed_reload(
     assert room.saved()["deadline_ms"] is None
     pending[0].continue_()
     expect(room.control("start-steal")).to_be_visible()
-    room.control("start-steal").click()
+    with page.expect_response(room.match_url + "/display"):
+        room.control("start-steal").click()
     expect(room.control("replace")).to_be_visible()
     expect(room.answer("A")).to_be_enabled()
     assert room.saved()["deadline_ms"] == room.clock.now_ms + 15_000
@@ -320,8 +327,9 @@ def test_studio_scores_above_prompt_and_countdown_bell_can_be_muted(room: MatchR
             sound.click()
             expect(sound).to_have_attribute("aria-pressed", "false")
             room.answer("B").click()
-            room.control("next").click()
-            expect(page.get_by_text("Prompt 2?", exact=True)).to_be_visible()
+            with page.expect_response(room.match_url + "/display"):
+                room.control("next").click()
+            expect(page.get_by_text("Question 2 of 4", exact=True)).to_be_visible()
             expect(room.control("replace")).to_be_visible()
         deadline = room.saved()["deadline_ms"]
         for remaining in (4, 3, 2, 1):

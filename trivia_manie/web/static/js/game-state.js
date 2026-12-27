@@ -6,13 +6,10 @@ export const state = {
   fixtureId: null,
   generation: 0,
   busy: false,
-  polling: false,
   loading: false,
   presentation: null,
-  refreshFixturesAfter: null,
   clockOffset: 0,
   dialogAction: null,
-  continuity: 0,
 };
 
 export function matchToken(match) {
